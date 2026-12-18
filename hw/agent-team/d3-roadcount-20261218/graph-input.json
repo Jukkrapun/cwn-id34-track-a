@@ -1,0 +1,17 @@
+{
+  "goal": "D3 cross-vendor review of TEST-PLAN.md (ข้อ 1 RoadCount)",
+  "defaults": {
+    "difficulty": 3,
+    "timeout": 1200
+  },
+  "nodes": [
+    {
+      "id": "D3",
+      "account": "cyolo",
+      "difficulty": 4,
+      "cwd": "/workspace/d3a",
+      "timeout": 1200,
+      "prompt": "คุณเป็นผู้ตรวจ Test Plan ไขว้ค่าย (ระยะ D3 ของแบบทดสอบ Teaching CWN) ผู้เขียน Test Plan คือ Claude ส่วนคุณคือ Codex\nไฟล์ที่ต้องตรวจ: /workspace/d3a/test/TEST-PLAN.md (อ่าน /workspace/d3a/test/CHARTERS.md และ /workspace/d3a/test/EXPLORATION.md ประกอบได้)\nข้อกำหนดอ้างอิง (อ่านเอง):\n- /workspace/d3a/spec/README.md: ระยะ D (D2: ≥ 30 Test Case รหัส TC-…, มี Test Case ขั้นต่ำของไฟล์โจทย์ครบ, ทุก FR และ BR มี Test Case, Exit Criteria เป็นตัวเลข), เกณฑ์ D2a–D2d, กติกากลาง G1–G12, สัญญาหน้าเว็บ data-testid, การตรวจของผู้สอน V1–V17\n- /workspace/d3a/spec/PROBLEM.md (ข้อ 1 RoadCount): หัวข้อ 5 กติกา R1–R4 และหัวข้อ 9 Test Case ขั้นต่ำ\n- /workspace/d3a/docs/REQUIREMENTS.md (FR/BR), /workspace/d3a/docs/DESIGN.md, /workspace/d3a/docs/TEST-DATA.md\nตรวจหา: Test Case ขั้นต่ำที่ขาดหรือรหัสไม่ตรง · ค่าที่คาดหวังผิดจากกติกา (คำนวณค่าขอบเองทุกข้อ) · ค่าขอบที่ไม่ได้ทดสอบทั้งสองฝั่ง · FR/BR ที่ traceability อ้างแต่ไม่ได้ทดสอบจริง · ขั้นตอนที่ทำซ้ำไม่ได้หรือไม่เป็นอิสระต่อกัน · Exit Criteria ที่ไม่เป็นตัวเลข · ความเสี่ยงที่ GIF จะเกิน 3 MB/20 วินาที\nห้ามแก้ไฟล์ใด ๆ ตอบเป็น Markdown ภาษาไทยเท่านั้น รูปแบบ:\n## สรุป (จำนวนข้อค้นพบแยกตามความรุนแรง)\n## ข้อค้นพบ\nตาราง | รหัส (RV-1…) | ความรุนแรง (สูง/กลาง/ต่ำ) | Test Case/ส่วนที่เกี่ยวข้อง | ปัญหา | ข้อเสนอแก้ |\nความรุนแรงสูง = ทำให้เกณฑ์ D2a–D2d ไม่ผ่าน หรือค่าที่คาดหวังผิดจากกติกา หรือขาด Test Case ขั้นต่ำ\n"
+    }
+  ]
+}

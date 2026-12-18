@@ -1,0 +1,18 @@
+▶ run d3-roadcount-20261218 · run directory /workspace/.agent-team/d3-roadcount-20261218
+· บัญชีที่อนุญาต: cyolo1
+· ใช้ผลตรวจความพร้อม (เรียกจริง) จาก cache ≤10 นาที: cyolo1=พร้อม@15:55:28
+· แผน: D3→cyolo1
+▶ D3 → cyolo1 (gpt-6.3-astra/xhigh)
+✔ D3 ← cyolo1 235.8s in=1130541 out=9314 
+
+## สรุป run d3-roadcount-20261218
+run directory: /workspace/.agent-team/d3-roadcount-20261218
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| D3 | cyolo1 | gpt-6.3-astra/xhigh | 235.8 | 1130541 | 9314 | ok |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | session 2% · week 12% (ข้อมูล 2026-12-18 10:07) |
