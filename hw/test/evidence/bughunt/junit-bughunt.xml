@@ -1,0 +1,1026 @@
+<testsuites id="" name="" tests="61" failures="19" skipped="0" errors="0" time="565.265843">
+<testsuite name="access.spec.ts" timestamp="2026-12-18T10:00:13.528Z" hostname="chromium" tests="6" failures="2" skipped="0" time="24.45" errors="0">
+<testcase name="login and G12 permissions › TC-LOGIN-1 ล็อกอินครบ 4 บัญชี" classname="access.spec.ts" time="4.242">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\attachments\rec-00-c2765df449cdec71740d77b513ba4f262ae99187.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\attachments\rec-01-3f45413390c8d316dd929007558ff0033c57a6a3.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\attachments\rec-02-4aad4342be04c42516bac35567150675240225b3.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\attachments\rec-03-78c99504951f5e3a2750159e234a8d257345d5b2.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="login and G12 permissions › TC-LOGIN-2 รหัสผิด · ผู้ใช้ไม่มีอยู่ · ยังไม่ล็อกอิน" classname="access.spec.ts" time="2.76">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\access-login-and-G12-permi-6dcc6-ช้ไม่มีอยู่-·-ยังไม่ล็อกอิน-chromium\attachments\rec-00-82fc85cb09bd6a07386a4cb39f84568d9746c0b2.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="login and G12 permissions › TC-G12-1 staff2 ไม่เห็นงานของ U1" classname="access.spec.ts" time="5.179">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\access-login-and-G12-permi-bbfea-2-1-staff2-ไม่เห็นงานของ-U1-chromium\attachments\rec-00-41ee45760a4fc3318e8685dba74e79d3f038c6fa.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="login and G12 permissions › TC-G12-2 admin1 ส่งงาน ดูผล แก้ผล ดูรายงานไม่ได้" classname="access.spec.ts" time="3.032">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\access-login-and-G12-permi-6fffc-น-ดูผล-แก้ผล-ดูรายงานไม่ได้-chromium\attachments\rec-00-927bb3e936243f96e4b5cc3aa2d87f757c5e791b.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\access-login-and-G12-permi-6fffc-น-ดูผล-แก้ผล-ดูรายงานไม่ได้-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › access.spec.ts:94:3 › login and G12 permissions › TC-G12-2 admin1 ส่งงาน ดูผล แก้ผล ดูรายงานไม่ได้ 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "WARN"
+    Received: "OK"
+
+      108 |     const items = await apiItems(rv.page);
+      109 |     expect(items.length).toBe(1);
+    > 110 |     expect(byItem((await openResults(rv.page)), 'c16_b0_t0_w.jpg').status).toBe('WARN');
+          |                                                                            ^
+      111 |     const [[ovrRows]] = sql('SELECT count(*) FROM overrides');
+      112 |     expect(ovrRows).toBe('0');
+      113 |     await ad.page.goto('/telemetry');
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\access.spec.ts:110:76
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\access-login-and-G12-permi-6fffc-น-ดูผล-แก้ผล-ดูรายงานไม่ได้-chromium\attachments\rec-00-927bb3e936243f96e4b5cc3aa2d87f757c5e791b.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\access-login-and-G12-permi-6fffc-น-ดูผล-แก้ผล-ดูรายงานไม่ได้-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="login and G12 permissions › TC-G12-3 staff1 เปิด /telemetry /report และแก้ผลไม่ได้" classname="access.spec.ts" time="3.369">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\access-login-and-G12-permi-2f43f-metry-report-และแก้ผลไม่ได้-chromium\attachments\rec-00-25c37445d3fc481a9dd830152fab8fb18239cf75.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\access-login-and-G12-permi-2f43f-metry-report-และแก้ผลไม่ได้-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [chromium] › access.spec.ts:121:3 › login and G12 permissions › TC-G12-3 staff1 เปิด /telemetry /report และแก้ผลไม่ได้ 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 2
+    + Received  + 2
+
+      Array [
+    -   "WARN",
+    -   "WARN",
+    +   "OK",
+    +   "OK",
+      ]
+
+      140 |     expect(codes).toEqual([403, 403, 403, 403]);
+      141 |     const row = byItem(await openResults(rv.page), 'c16_b0_t0_w.jpg');
+    > 142 |     expect([row.status, row.originalStatus]).toEqual(['WARN', 'WARN']);
+          |                                              ^
+      143 |     await openResults(s1.page);
+      144 |     await showResult(s1.page, 'TC-G12-3 PASS', [
+      145 |       `staff1 /telemetry→${tel} · /report→${rep} · override-open=${opens}`,
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\access.spec.ts:142:46
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\access-login-and-G12-permi-2f43f-metry-report-และแก้ผลไม่ได้-chromium\attachments\rec-00-25c37445d3fc481a9dd830152fab8fb18239cf75.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\access-login-and-G12-permi-2f43f-metry-report-และแก้ผลไม่ได้-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="login and G12 permissions › TC-G12-4 reviewer1 เห็นทุกหน่วยงาน · ส่งงานไม่ได้" classname="access.spec.ts" time="5.868">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\access-login-and-G12-permi-4d000-นทุกหน่วยงาน-·-ส่งงานไม่ได้-chromium\attachments\rec-00-b6c5c48e873df8f44b166a38237ac606e13662bb.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="batch-validation.spec.ts" timestamp="2026-12-18T10:00:13.528Z" hostname="chromium" tests="8" failures="1" skipped="0" time="42.547" errors="0">
+<testcase name="G1 · G2 · G3 batch validation › TC-G1-1 ชุด 0 ภาพ (หน้าเว็บและ API) → 400" classname="batch-validation.spec.ts" time="4.009">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\batch-validation-G1-·-G2-·-b196b-0-ภาพ-หน้าเว็บและ-API-→-400-chromium\attachments\rec-00-43ae2cde176ef7b2f92cb86e03c3c5e4859eb43c.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G1-2 ชุด 29 และ 30 ภาพ · /results ≥ 300 แถวหน้าเดียว ใหม่อยู่บน" classname="batch-validation.spec.ts" time="20.218">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\batch-validation-G1-·-G2-·-1988e-300-แถวหน้าเดียว-ใหม่อยู่บน-chromium\attachments\rec-00-083293d0409f93c21797d5ba506bbb73acad363d.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G1-3 ชุด 31 ภาพ → ปฏิเสธทั้งชุด" classname="batch-validation.spec.ts" time="3.111">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\batch-validation-G1-·-G2-·-a220e--ชุด-31-ภาพ-→-ปฏิเสธทั้งชุด-chromium\attachments\rec-00-eb38e14b260a520b56e07a64410d2d97bffe9c0e.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G2-1 ไฟล์ 5,242,879 และ 5,242,880 ไบต์ → รับ" classname="batch-validation.spec.ts" time="3.338">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\batch-validation-G1-·-G2-·-ccd92-79-และ-5-242-880-ไบต์-→-รับ-chromium\attachments\rec-00-daca4fccdaec3a685921fda2780742c3f1ce52a4.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G2-2 ไฟล์ 5,242,881 ไบต์ → ปฏิเสธทั้งชุด" classname="batch-validation.spec.ts" time="3.142">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\batch-validation-G1-·-G2-·-fd0c4-42-881-ไบต์-→-ปฏิเสธทั้งชุด-chromium\attachments\rec-00-60ce431633d755d6982dd74f2d636b70ebf0ffc8.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G2-3 ชนิดไฟล์ผิด (ข้อความ .jpg และ GIF) → ปฏิเสธ" classname="batch-validation.spec.ts" time="3.169">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\batch-validation-G1-·-G2-·-bc30e-้อความ-jpg-และ-GIF-→-ปฏิเสธ-chromium\attachments\rec-00-003cdd9b89b8c7babe568a1643043896e156359c.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G3-1 ชุดด่วน 4 และ 5 ภาพ → รับ data-urgent=true" classname="batch-validation.spec.ts" time="3.923">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\batch-validation-G1-·-G2-·-db363--ภาพ-→-รับ-data-urgent-true-chromium\attachments\rec-00-cfab4ee68881baa5045243066f28852473c07a0d.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G3-2 ชุดด่วน 6 ภาพ → ปฏิเสธทั้งชุด" classname="batch-validation.spec.ts" time="1.637">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\batch-validation-G1-·-G2-·-9ba9a-ดด่วน-6-ภาพ-→-ปฏิเสธทั้งชุด-chromium\attachments\rec-00-2dc90141dc03f91c17fa10e6a887a62fa6b82571.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\batch-validation-G1-·-G2-·-9ba9a-ดด่วน-6-ภาพ-→-ปฏิเสธทั้งชุด-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › batch-validation.spec.ts:118:3 › G1 · G2 · G3 batch validation › TC-G3-2 ชุดด่วน 6 ภาพ → ปฏิเสธทั้งชุด 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 201
+
+      119 |     const s = await as('staff1');
+      120 |     const r = await submit(s.page, names('c5_b0_t0_u', 1, 6, 2), { urgent: true });
+    > 121 |     expect(r.status).toBe(400);
+          |                      ^
+      122 |     expect(r.error).not.toBe('');
+      123 |     expect((await openResults(s.page)).length).toBe(0);
+      124 |     await showResult(s.page, 'TC-G3-2 PASS', [`urgent 6: HTTP ${r.status} submit-error="${r.error}"`, 'result-row=0']);
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\batch-validation.spec.ts:121:22
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\batch-validation-G1-·-G2-·-9ba9a-ดด่วน-6-ภาพ-→-ปฏิเสธทั้งชุด-chromium\attachments\rec-00-2dc90141dc03f91c17fa10e6a887a62fa6b82571.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\batch-validation-G1-·-G2-·-9ba9a-ดด่วน-6-ภาพ-→-ปฏิเสธทั้งชุด-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="capacity.spec.ts" timestamp="2026-12-18T10:00:13.528Z" hostname="chromium" tests="4" failures="0" skipped="0" time="65.964" errors="0">
+<testcase name="G6 capacity › TC-G6-1 P นับ QUEUED+PROCESSING ทุกหน่วยงาน · 199 รับ · 201 ปฏิเสธทั้งชุด · 200 รับ" classname="capacity.spec.ts" time="27.984">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\attachments\rec-00-a70e18a7f55f36c64771a52f18ae1be016d1bdfd.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\attachments\rec-01-6246f13873e33f3fd1d0b5778bf1fdb19ec95a9c.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\attachments\rec-02-a44b33857006a5e1f823b042058174a332ed00e6.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\attachments\rec-03-e15a4ea9fcc4da5184cb3ff656703a296d39a65a.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G6 capacity › TC-G6-2 P+n = 201 · 208 · 209 → 429 + Retry-After" classname="capacity.spec.ts" time="9.141">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\capacity-G6-capacity-TC-G6-d9e7e-208-·-209-→-429-Retry-After-chromium\attachments\rec-00-a2d7519badb39187b3c2365eda453c704b9efdc7.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\capacity-G6-capacity-TC-G6-d9e7e-208-·-209-→-429-Retry-After-chromium\attachments\rec-01-5e76dc6d84ccd0b5731f169a79c146fbda98d159.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G6 capacity › TC-G6-3 ชุดด่วนยังรับเมื่อ P = 200" classname="capacity.spec.ts" time="17.185">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\capacity-G6-capacity-TC-G6-3-ชุดด่วนยังรับเมื่อ-P-200-chromium\attachments\rec-00-731ebf1ccfa0630f1c18a7ee91de07b0cbb55d93.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\capacity-G6-capacity-TC-G6-3-ชุดด่วนยังรับเมื่อ-P-200-chromium\attachments\rec-01-7f60e9040ebd9fe1f8adefbe903ba158fd6d0208.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G6 capacity › TC-G6-4 งานด่วนที่ค้างไม่ถูกนับใน P" classname="capacity.spec.ts" time="11.654">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\capacity-G6-capacity-TC-G6-4-งานด่วนที่ค้างไม่ถูกนับใน-P-chromium\attachments\rec-00-66f374107e2d16668add063df803fed13e3c637f.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\capacity-G6-capacity-TC-G6-4-งานด่วนที่ค้างไม่ถูกนับใน-P-chromium\attachments\rec-01-6e7b1eeae60e6539a99639610b351244cc49b4cc.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="contract.spec.ts" timestamp="2026-12-18T10:00:13.528Z" hostname="chromium" tests="1" failures="1" skipped="0" time="5.325" errors="0">
+<testcase name="model API contract › TC-CONTRACT-1 สัญญา API ของบริการโมเดลผ่าน NGINX และ answer คำนวณซ้ำจาก raw ได้" classname="contract.spec.ts" time="5.325">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\contract-model-API-contrac-b27d5--answer-คำนวณซ้ำจาก-raw-ได้-chromium\attachments\rec-00-d37029b9ee99f31ae9530fe20a75d066c888abac.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\contract-model-API-contrac-b27d5--answer-คำนวณซ้ำจาก-raw-ได้-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [chromium] › contract.spec.ts:57:3 › model API contract › TC-CONTRACT-1 สัญญา API ของบริการโมเดลผ่าน NGINX และ answer คำนวณซ้ำจาก raw ได้ 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Array [
+        "12",
+        "1",
+        "3",
+    -   "WARN",
+    +   "OK",
+      ]
+
+      78 |     const row = byItem(await waitFinal(s.page, 1), FILE);
+      79 |     await highlight(s.page, `[data-testid=result-row][data-item="${FILE}"]`);
+    > 80 |     expect([row.car, row.bus, row.truck, row.status]).toEqual(['12', '1', '3', 'WARN']);
+         |                                                       ^
+      81 |     const [[rawText, answerText, rid, upstream]] = sql(
+      82 |       `SELECT raw::text, answer::text, request_id, upstream FROM items WHERE item_name = '${FILE}'`,
+      83 |     );
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\contract.spec.ts:80:55
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\contract-model-API-contrac-b27d5--answer-คำนวณซ้ำจาก-raw-ได้-chromium\attachments\rec-00-d37029b9ee99f31ae9530fe20a75d066c888abac.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\contract-model-API-contrac-b27d5--answer-คำนวณซ้ำจาก-raw-ได้-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="dispatcher.spec.ts" timestamp="2026-12-18T10:00:13.528Z" hostname="chromium" tests="6" failures="0" skipped="0" time="269.697" errors="0">
+<testcase name="G4 · G5 dispatcher › TC-G4-1 ลำดับ 4:1 ปกติ 10 + ด่วน 5+5 (V9) · ลำดับแสดงตามเวลารับ" classname="dispatcher.spec.ts" time="7.624">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\dispatcher-G4-·-G5-dispatc-bd049--5-V9-·-ลำดับแสดงตามเวลารับ-chromium\attachments\rec-00-e9bb0bfafaec7162d44b26b75f4411e662a1796a.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G4 · G5 dispatcher › TC-G4-2 ด่วนติดกัน 3→ด่วน · 4→ปกติ · ปกติหมด→ด่วนต่อได้" classname="dispatcher.spec.ts" time="5.768">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\dispatcher-G4-·-G5-dispatc-0e3e3-4→ปกติ-·-ปกติหมด→ด่วนต่อได้-chromium\attachments\rec-00-e86d20b479e00d266f69d88768d334875a8a259a.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G4 · G5 dispatcher › TC-G4-3 ไม่มีปกติรอ ด่วนติดกันไม่จำกัด" classname="dispatcher.spec.ts" time="5.074">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\dispatcher-G4-·-G5-dispatc-4f73d-มีปกติรอ-ด่วนติดกันไม่จำกัด-chromium\attachments\rec-00-0254a832c873416b19cbfe0c31229132e59f5c3e.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G4 · G5 dispatcher › TC-G5-1 fail2 สำเร็จครั้งที่ 3" classname="dispatcher.spec.ts" time="4.78">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\dispatcher-G4-·-G5-dispatcher-TC-G5-1-fail2-สำเร็จครั้งที่-3-chromium\attachments\rec-00-b666a2d713a0bab549bdf0f6a64883d858332e20.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G4 · G5 dispatcher › TC-G5-2 poison ล้มเหลว 3 ครั้ง → ERROR ไม่มีครั้งที่ 4 · ส่งใหม่ได้" classname="dispatcher.spec.ts" time="11.53">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\dispatcher-G4-·-G5-dispatc-4bc91-ม่มีครั้งที่-4-·-ส่งใหม่ได้-chromium\attachments\rec-00-fb0025ff1eff8ff18c608f3daa9c9a477d96238b.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G4 · G5 dispatcher › TC-G5-3 ไม่ได้คำตอบภายใน 60 วินาที (ใต้เส้น · เกินเส้น)" classname="dispatcher.spec.ts" time="234.921">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\dispatcher-G4-·-G5-dispatc-730fe--วินาที-ใต้เส้น-·-เกินเส้น--chromium\attachments\rec-00-12175a03d77fc426ee3aa32644fececcfbe7571e.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="failover.spec.ts" timestamp="2026-12-18T10:00:13.528Z" hostname="chromium" tests="1" failures="0" skipped="0" time="32.235" errors="0">
+<testcase name="failover › TC-FO-1 หยุด mock-ai-1 แล้วงานยังสำเร็จ (V16) และกลับมาได้" classname="failover.spec.ts" time="32.235">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\failover-failover-TC-FO-1--2e981-นยังสำเร็จ-V16-และกลับมาได้-chromium\attachments\rec-00-845d9a6d580a3484d3ccbf2a818b53e3382eb701.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\failover-failover-TC-FO-1--2e981-นยังสำเร็จ-V16-และกลับมาได้-chromium\attachments\rec-01-c3e3afe3bd685744a8bd16225e2896711b84c732.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="override.spec.ts" timestamp="2026-12-18T10:00:13.528Z" hostname="chromium" tests="4" failures="4" skipped="0" time="6.669" errors="0">
+<testcase name="G8 override › TC-G8-1 เหตุผล 9 ตัวอักษร (รวมช่องว่างหัวท้าย) → ปฏิเสธ" classname="override.spec.ts" time="1.76">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\override-G8-override-TC-G8-b33f0-รวมช่องว่างหัวท้าย-→-ปฏิเสธ-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › override.spec.ts:32:3 › G8 override › TC-G8-1 เหตุผล 9 ตัวอักษร (รวมช่องว่างหัวท้าย) → ปฏิเสธ 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "WARN"
+    Received: "OK"
+
+      15 |   const s = await as('staff1', { record: false });
+      16 |   expect((await submit(s.page, [ITEM])).status).toBeLessThan(300);
+    > 17 |   expect(byItem(await waitFinal(s.page, 1), ITEM).status).toBe('WARN');
+         |                                                           ^
+      18 |   return as('reviewer1');
+      19 | }
+      20 |
+        at prepare (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\override.spec.ts:17:59)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\override.spec.ts:33:16
+
+    Error Context: ..\..\.work\test-results\override-G8-override-TC-G8-b33f0-รวมช่องว่างหัวท้าย-→-ปฏิเสธ-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="G8 override › TC-G8-2 เหตุผล 10 ตัวอักษร · เก็บสถานะเดิม ผู้แก้ เวลา" classname="override.spec.ts" time="1.651">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\override-G8-override-TC-G8-1b21e-·-เก็บสถานะเดิม-ผู้แก้-เวลา-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › override.spec.ts:49:3 › G8 override › TC-G8-2 เหตุผล 10 ตัวอักษร · เก็บสถานะเดิม ผู้แก้ เวลา 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "WARN"
+    Received: "OK"
+
+      15 |   const s = await as('staff1', { record: false });
+      16 |   expect((await submit(s.page, [ITEM])).status).toBeLessThan(300);
+    > 17 |   expect(byItem(await waitFinal(s.page, 1), ITEM).status).toBe('WARN');
+         |                                                           ^
+      18 |   return as('reviewer1');
+      19 | }
+      20 |
+        at prepare (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\override.spec.ts:17:59)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\override.spec.ts:50:16
+
+    Error Context: ..\..\.work\test-results\override-G8-override-TC-G8-1b21e-·-เก็บสถานะเดิม-ผู้แก้-เวลา-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="G8 override › TC-G8-3 เหตุผล 11 ตัวอักษร · แก้ซ้ำได้ · ประวัติครบ" classname="override.spec.ts" time="1.624">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\override-G8-override-TC-G8-858c0-ษร-·-แก้ซ้ำได้-·-ประวัติครบ-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › override.spec.ts:65:3 › G8 override › TC-G8-3 เหตุผล 11 ตัวอักษร · แก้ซ้ำได้ · ประวัติครบ 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "WARN"
+    Received: "OK"
+
+      15 |   const s = await as('staff1', { record: false });
+      16 |   expect((await submit(s.page, [ITEM])).status).toBeLessThan(300);
+    > 17 |   expect(byItem(await waitFinal(s.page, 1), ITEM).status).toBe('WARN');
+         |                                                           ^
+      18 |   return as('reviewer1');
+      19 | }
+      20 |
+        at prepare (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\override.spec.ts:17:59)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\override.spec.ts:66:16
+
+    Error Context: ..\..\.work\test-results\override-G8-override-TC-G8-858c0-ษร-·-แก้ซ้ำได้-·-ประวัติครบ-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="G8 override › TC-G8-4 เหตุผลภาษาไทย 10 code point → รับ" classname="override.spec.ts" time="1.634">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\override-G8-override-TC-G8-7b8aa-ภาษาไทย-10-code-point-→-รับ-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › override.spec.ts:79:3 › G8 override › TC-G8-4 เหตุผลภาษาไทย 10 code point → รับ ─────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "WARN"
+    Received: "OK"
+
+      15 |   const s = await as('staff1', { record: false });
+      16 |   expect((await submit(s.page, [ITEM])).status).toBeLessThan(300);
+    > 17 |   expect(byItem(await waitFinal(s.page, 1), ITEM).status).toBe('WARN');
+         |                                                           ^
+      18 |   return as('reviewer1');
+      19 | }
+      20 |
+        at prepare (D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\override.spec.ts:17:59)
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\override.spec.ts:80:16
+
+    Error Context: ..\..\.work\test-results\override-G8-override-TC-G8-7b8aa-ภาษาไทย-10-code-point-→-รับ-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="report.spec.ts" timestamp="2026-12-18T10:00:13.528Z" hostname="chromium" tests="8" failures="7" skipped="0" time="31.988" errors="0">
+<testcase name="G9 · G10 · G11 report › TC-G10-1 อัตรา 69.9 → แดง" classname="report.spec.ts" time="5.697">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G10-1-อัตรา-69-9-→-แดง-chromium\attachments\rec-00-6eb0e5b2684cf4570aef4c52e0ae93c17f34ea8a.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G10-1-อัตรา-69-9-→-แดง-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [chromium] › report.spec.ts:38:3 › G9 · G10 · G11 report › TC-G10-1 อัตรา 69.9 → แดง ─────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 4
+    + Received  + 4
+
+      Array [
+    -   "69.9",
+    -   "red",
+    +   "100.0",
+    +   "none",
+    +   "73",
+        "73",
+    -   "51",
+    -   "22",
+    +   "0",
+      ]
+
+      41 |     const rv = await as('reviewer1');
+      42 |     const u1 = (await reportRows(rv.page)).U1;
+    > 43 |     expect([u1.okRate, u1.alert, u1.total, u1.nOk, u1.nWarn]).toEqual(['69.9', 'red', '73', '51', '22']);
+         |                                                               ^
+      44 |     await showReport(rv.page, 'TC-G10-1 PASS', [summary(u1)]);
+      45 |   });
+      46 |
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\report.spec.ts:43:63
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G10-1-อัตรา-69-9-→-แดง-chromium\attachments\rec-00-6eb0e5b2684cf4570aef4c52e0ae93c17f34ea8a.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G10-1-อัตรา-69-9-→-แดง-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G10-2 อัตรา 70.0 → ไม่แดง (ลงตัว และ 69.95 ปัดขึ้น)" classname="report.spec.ts" time="2.389">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-repo-36c3f-ดง-ลงตัว-และ-69-95-ปัดขึ้น--chromium\attachments\rec-00-762a0bde01557b0e6942a8bb1565123f55ce02bb.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-repo-36c3f-ดง-ลงตัว-และ-69-95-ปัดขึ้น--chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [chromium] › report.spec.ts:47:3 › G9 · G10 · G11 report › TC-G10-2 อัตรา 70.0 → ไม่แดง (ลงตัว และ 69.95 ปัดขึ้น) 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Array [
+    -   "70.0",
+    +   "100.0",
+        "none",
+        "10",
+      ]
+
+      51 |     const rv = await as('reviewer1');
+      52 |     const a = (await reportRows(rv.page)).U1;
+    > 53 |     expect([a.okRate, a.alert, a.total]).toEqual(['70.0', 'none', '10']);
+         |                                          ^
+      54 |     await showReport(rv.page, 'TC-G10-2 step 1 (7/10)', [summary(a)]);
+      55 |     await submitMany(s.page, [...OK(8, 142), ...WARN(4, 61)]);
+      56 |     const b = (await reportRows(rv.page)).U1;
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\report.spec.ts:53:42
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\report-G9-·-G10-·-G11-repo-36c3f-ดง-ลงตัว-และ-69-95-ปัดขึ้น--chromium\attachments\rec-00-762a0bde01557b0e6942a8bb1565123f55ce02bb.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\report-G9-·-G10-·-G11-repo-36c3f-ดง-ลงตัว-และ-69-95-ปัดขึ้น--chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G10-3 อัตรา 70.1 → ไม่แดง" classname="report.spec.ts" time="5.374">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G10-3-อัตรา-70-1-→-ไม่แดง-chromium\attachments\rec-00-fe8004ac0e2b4db86a31d7731c45077613b0845e.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G10-3-อัตรา-70-1-→-ไม่แดง-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [chromium] › report.spec.ts:61:3 › G9 · G10 · G11 report › TC-G10-3 อัตรา 70.1 → ไม่แดง ──────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Array [
+    -   "70.1",
+    +   "100.0",
+        "none",
+        "67",
+      ]
+
+      64 |     const rv = await as('reviewer1');
+      65 |     const u1 = (await reportRows(rv.page)).U1;
+    > 66 |     expect([u1.okRate, u1.alert, u1.total]).toEqual(['70.1', 'none', '67']);
+         |                                             ^
+      67 |     await showReport(rv.page, 'TC-G10-3 PASS', [summary(u1)]);
+      68 |   });
+      69 |
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\report.spec.ts:66:45
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G10-3-อัตรา-70-1-→-ไม่แดง-chromium\attachments\rec-00-fe8004ac0e2b4db86a31d7731c45077613b0845e.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G10-3-อัตรา-70-1-→-ไม่แดง-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G9-1 ไม่นับ INVALID และ ERROR · วันตามเวลาส่ง Asia/Bangkok" classname="report.spec.ts" time="4.627">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-repo-244f4--วันตามเวลาส่ง-Asia-Bangkok-chromium\attachments\rec-00-223797507744bd101499e3f65bb8f4fbe416a8b0.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-repo-244f4--วันตามเวลาส่ง-Asia-Bangkok-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [chromium] › report.spec.ts:70:3 › G9 · G10 · G11 report › TC-G9-1 ไม่นับ INVALID และ ERROR · วันตามเวลาส่ง Asia/Bangkok 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 3
+    + Received  + 3
+
+      Array [
+    -   "72.7",
+    +   "90.9",
+        "none",
+        "17",
+    -   "8",
+    -   "2",
+    +   "10",
+    +   "0",
+        "1",
+        "5",
+        "1",
+      ]
+
+      76 |     const u1 = today.U1;
+      77 |     expect([u1.okRate, u1.alert, u1.total, u1.nOk, u1.nWarn, u1.nAlert, u1.nInvalid, u1.nError])
+    > 78 |       .toEqual(['72.7', 'none', '17', '8', '2', '1', '5', '1']);
+         |        ^
+      79 |     expect([today.U2.total, today.U2.okRate]).toEqual(['0', 'NA']);
+      80 |     await showReport(rv.page, `report ${d}`, [summary(u1), summary(today.U2)]);
+      81 |     await rv.page.getByTestId('report-date').fill(dm1);
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\report.spec.ts:78:8
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\report-G9-·-G10-·-G11-repo-244f4--วันตามเวลาส่ง-Asia-Bangkok-chromium\attachments\rec-00-223797507744bd101499e3f65bb8f4fbe416a8b0.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\report-G9-·-G10-·-G11-repo-244f4--วันตามเวลาส่ง-Asia-Bangkok-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G9-2 ตัวหาร 0 → NA" classname="report.spec.ts" time="4.679">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-2-ตัวหาร-0-→-NA-chromium\attachments\rec-00-585f11ec98bf79f40267037a59367ccb475932bd.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G9-3 ปัดครึ่งขึ้น 6.25 → 6.3" classname="report.spec.ts" time="2.068">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-3-ปัดครึ่งขึ้น-6-25-→-6-3-chromium\attachments\rec-00-3adb62f193bf75ace2ff5dcc0599641e81949a5c.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-3-ปัดครึ่งขึ้น-6-25-→-6-3-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [chromium] › report.spec.ts:103:3 › G9 · G10 · G11 report › TC-G9-3 ปัดครึ่งขึ้น 6.25 → 6.3 ──────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 2
+    + Received  + 2
+
+      Array [
+    -   "6.3",
+    -   "red",
+    +   "100.0",
+    +   "none",
+      ]
+
+      106 |     const rv = await as('reviewer1');
+      107 |     const u1 = (await reportRows(rv.page)).U1;
+    > 108 |     expect([u1.okRate, u1.alert]).toEqual(['6.3', 'red']);
+          |                                   ^
+      109 |     await showReport(rv.page, 'TC-G9-3 PASS', [summary(u1), '1/16 = 6.25 → 6.3 (half-up)']);
+      110 |   });
+      111 |
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\report.spec.ts:108:35
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-3-ปัดครึ่งขึ้น-6-25-→-6-3-chromium\attachments\rec-00-3adb62f193bf75ace2ff5dcc0599641e81949a5c.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-3-ปัดครึ่งขึ้น-6-25-→-6-3-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G9-4 อัตราเปลี่ยนตามการแก้ผล" classname="report.spec.ts" time="2.2">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-4-อัตราเปลี่ยนตามการแก้ผล-chromium\attachments\rec-00-332f30b2fb7bbab1e1e55998eb214bfcf47a5f85.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-4-อัตราเปลี่ยนตามการแก้ผล-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [chromium] › report.spec.ts:112:3 › G9 · G10 · G11 report › TC-G9-4 อัตราเปลี่ยนตามการแก้ผล ──────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Array [
+    -   "70.0",
+    +   "100.0",
+        "none",
+      ]
+
+      115 |     const rv = await as('reviewer1');
+      116 |     const before = (await reportRows(rv.page)).U1;
+    > 117 |     expect([before.okRate, before.alert]).toEqual(['70.0', 'none']);
+          |                                           ^
+      118 |     await showReport(rv.page, 'before override', [summary(before)]);
+      119 |     expect(await override(rv.page, 'c5_b0_t0_k001.jpg', 'WARN', 'recount shows 16')).toBe('');
+      120 |     const after = (await reportRows(rv.page)).U1;
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\report.spec.ts:117:43
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-4-อัตราเปลี่ยนตามการแก้ผล-chromium\attachments\rec-00-332f30b2fb7bbab1e1e55998eb214bfcf47a5f85.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-4-อัตราเปลี่ยนตามการแก้ผล-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G11-1 CSV คอลัมน์และตัวเลขตรงกับ report-row" classname="report.spec.ts" time="4.954">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-repo-21705-์และตัวเลขตรงกับ-report-row-chromium\attachments\rec-00-be1b0c13f65c2fc7ab5989d4f7b6f53520f3fc3c.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\report-G9-·-G10-·-G11-repo-21705-์และตัวเลขตรงกับ-report-row-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › report.spec.ts:125:3 › G9 · G10 · G11 report › TC-G11-1 CSV คอลัมน์และตัวเลขตรงกับ report-row 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "2026-12-18,U1,17,8,2,1,5,1,72.7"
+    Received: "2026-12-18,U1,17,10,0,1,5,1,90.9"
+
+      134 |     expect(lines[0]).toBe('date,unit,total,ok,warn,alert,invalid,error,ok_rate');
+      135 |     const byUnit = Object.fromEntries(lines.slice(1).map((l) => [l.split(',')[1], l]));
+    > 136 |     expect(byUnit.U1).toBe(`${d},U1,17,8,2,1,5,1,72.7`);
+          |                       ^
+      137 |     for (const unit of ['U1', 'U2']) {
+      138 |       const r = rows[unit];
+      139 |       expect(byUnit[unit], `CSV row ${unit} = report-row`).toBe(
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\report.spec.ts:136:23
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\report-G9-·-G10-·-G11-repo-21705-์และตัวเลขตรงกับ-report-row-chromium\attachments\rec-00-be1b0c13f65c2fc7ab5989d4f7b6f53520f3fc3c.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\report-G9-·-G10-·-G11-repo-21705-์และตัวเลขตรงกับ-report-row-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="rules.spec.ts" timestamp="2026-12-18T10:00:13.528Z" hostname="chromium" tests="20" failures="3" skipped="0" time="62.786" errors="0">
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-1 R1 ใต้เส้น T=16 (c15) → OK" classname="rules.spec.ts" time="3.389">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-ee345--1-R1-ใต้เส้น-T-16-c15-→-OK-chromium\attachments\rec-00-6399a8c4f399f316a1d7016d61ae5ee4cfdaeae8.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-2 R1 เท่าเส้น T=16 → WARN" classname="rules.spec.ts" time="1.629">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-a2dc1-1-2-R1-เท่าเส้น-T-16-→-WARN-chromium\attachments\rec-00-da4cbd92f21b0954428984b30fa4863bc6022911.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-a2dc1-1-2-R1-เท่าเส้น-T-16-→-WARN-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="c16_b0_t0.jpg data-status" type="expect.toBe">
+<![CDATA[  [chromium] › rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R1-2 R1 เท่าเส้น T=16 → WARN ──────
+
+    Error: c16_b0_t0.jpg data-status
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "WARN"
+    Received: "OK"
+
+      76 |         await highlight(s.page, `[data-testid=result-row][data-item="${st.file}"]`);
+      77 |         lines.push(`${st.file}: data-status=${row.status} (expected ${st.status}) car/bus/truck=${row.car}/${row.bus}/${row.truck}`);
+    > 78 |         expect(row.status, `${st.file} data-status`).toBe(st.status);
+         |                                                      ^
+      79 |         expect(row.seq, `${st.file} data-seq set (sent to model)`).not.toBe('');
+      80 |       }
+      81 |
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\rules.spec.ts:78:54
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-a2dc1-1-2-R1-เท่าเส้น-T-16-→-WARN-chromium\attachments\rec-00-da4cbd92f21b0954428984b30fa4863bc6022911.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-a2dc1-1-2-R1-เท่าเส้น-T-16-→-WARN-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-3 R1 เหนือเส้น T=17 → WARN" classname="rules.spec.ts" time="3.286">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-18665--3-R1-เหนือเส้น-T-17-→-WARN-chromium\attachments\rec-00-a334dc8aae91b6d810a7b7ebde1feb7b97672af8.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-4 R1 ใต้เส้น T=30 → WARN" classname="rules.spec.ts" time="3.17">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-mock-TC-R1-4-R1-ใต้เส้น-T-30-→-WARN-chromium\attachments\rec-00-2c25550eefd45d2e7d86677e8e99a23e3e8d1399.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-5 R1 เท่าเส้น T=31 → ALERT" classname="rules.spec.ts" time="3.145">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-cdefe--5-R1-เท่าเส้น-T-31-→-ALERT-chromium\attachments\rec-00-1f0683058d7f3b186b70968120c7b7602ed1151c.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-6 R1 เหนือเส้น T=32 → ALERT" classname="rules.spec.ts" time="3.142">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-849fe-6-R1-เหนือเส้น-T-32-→-ALERT-chromium\attachments\rec-00-fedce2f7bd8bf2a537ad632ddb2037b2c34c745f.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R2-1 R2 ใต้เส้น 30% → OK" classname="rules.spec.ts" time="3.142">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-mock-TC-R2-1-R2-ใต้เส้น-30-→-OK-chromium\attachments\rec-00-a6dc9432c6a8616a003c618bdeff6826ed9d2da9.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R2-2 R2 เท่าเส้น 40% → OK" classname="rules.spec.ts" time="3.124">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-mock-TC-R2-2-R2-เท่าเส้น-40-→-OK-chromium\attachments\rec-00-66948eadbfc3f3d547ae988860d56eaac8f611db.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R2-3 R2 เหนือเส้น 50% → WARN" classname="rules.spec.ts" time="3.104">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-mock-TC-R2-3-R2-เหนือเส้น-50-→-WARN-chromium\attachments\rec-00-90aeec14bfedfc27be31e75c3a0e2a26a0e297ba.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R2-4 R2 เงื่อนไข T≥1 (T=0 → OK · T=1 → WARN)" classname="rules.spec.ts" time="3.873">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-d9b61--T≥1-T-0-→-OK-·-T-1-→-WARN--chromium\attachments\rec-00-96d833941d67ccc48d57e095b100b7d775e8bb8a.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R3-1 R3 ใต้เส้น truck=7 → WARN" classname="rules.spec.ts" time="3.158">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-2080e-1-R3-ใต้เส้น-truck-7-→-WARN-chromium\attachments\rec-00-bbdfbd118e280e527021fcf79855f2d99292b00b.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R3-2 R3 เท่าเส้น truck=8 → ALERT" classname="rules.spec.ts" time="1.668">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-725b2-R3-เท่าเส้น-truck-8-→-ALERT-chromium\attachments\rec-00-c60a36aabcd30afdd09487972c9d123f80f3f403.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-725b2-R3-เท่าเส้น-truck-8-→-ALERT-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="c8_b0_t8.jpg data-status" type="expect.toBe">
+<![CDATA[  [chromium] › rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R3-2 R3 เท่าเส้น truck=8 → ALERT ──
+
+    Error: c8_b0_t8.jpg data-status
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "ALERT"
+    Received: "WARN"
+
+      76 |         await highlight(s.page, `[data-testid=result-row][data-item="${st.file}"]`);
+      77 |         lines.push(`${st.file}: data-status=${row.status} (expected ${st.status}) car/bus/truck=${row.car}/${row.bus}/${row.truck}`);
+    > 78 |         expect(row.status, `${st.file} data-status`).toBe(st.status);
+         |                                                      ^
+      79 |         expect(row.seq, `${st.file} data-seq set (sent to model)`).not.toBe('');
+      80 |       }
+      81 |
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\rules.spec.ts:78:54
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-725b2-R3-เท่าเส้น-truck-8-→-ALERT-chromium\attachments\rec-00-c60a36aabcd30afdd09487972c9d123f80f3f403.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-725b2-R3-เท่าเส้น-truck-8-→-ALERT-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R3-3 R3 เหนือเส้น truck=9 → ALERT" classname="rules.spec.ts" time="3.256">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-09931-3-เหนือเส้น-truck-9-→-ALERT-chromium\attachments\rec-00-db88cdc126a844353980c52a928643b10b2f954b.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R4-1 R4 ด้านสั้น 319 → INVALID (รวมชื่อไฟล์หลอก)" classname="rules.spec.ts" time="4.415">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-f49c7--→-INVALID-รวมชื่อไฟล์หลอก--chromium\attachments\rec-00-e163039422731b533bdad21cbc72e18fdc6ea6ae.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R4-2 R4 ด้านสั้น 320 → OK (รวมชื่อไฟล์หลอก)" classname="rules.spec.ts" time="4.382">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-58009-น-320-→-OK-รวมชื่อไฟล์หลอก--chromium\attachments\rec-00-5873de664736ed339e7a58201eed285ff479de80.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R4-3 R4 ด้านสั้น 321 → OK" classname="rules.spec.ts" time="3.147">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-mock-TC-R4-3-R4-ด้านสั้น-321-→-OK-chromium\attachments\rec-00-6ec97ca3fb198c006e2fbacadaa4fc6295ae1b91.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R4-4 R4 ด้านสั้นเป็นความกว้าง 319 → INVALID" classname="rules.spec.ts" time="3.553">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-c4245-เป็นความกว้าง-319-→-INVALID-chromium\attachments\rec-00-6fddb7acce1a56c9674969fea700208f05ace743.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-PRI-1 G7 INVALID ชนะ ALERT (640×319 c2_b0_t8)" classname="rules.spec.ts" time="3.199">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-c7a56-ชนะ-ALERT-640×319-c2-b0-t8--chromium\attachments\rec-00-39c6ed27f297e45020e90e9f56b2a42846355629.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-G7-2 G7 ALERT ชนะ WARN ที่ T ต่ำ (c0_b0_t8)" classname="rules.spec.ts" time="1.588">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-2ef4a-นะ-WARN-ที่-T-ต่ำ-c0-b0-t8--chromium\attachments\rec-00-50dfab3c7d39e920fa82f7c35a9a58dbf27624f1.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-2ef4a-นะ-WARN-ที่-T-ต่ำ-c0-b0-t8--chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="c0_b0_t8.jpg data-status" type="expect.toBe">
+<![CDATA[  [chromium] › rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-G7-2 G7 ALERT ชนะ WARN ที่ T ต่ำ (c0_b0_t8) 
+
+    Error: c0_b0_t8.jpg data-status
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "ALERT"
+    Received: "WARN"
+
+      76 |         await highlight(s.page, `[data-testid=result-row][data-item="${st.file}"]`);
+      77 |         lines.push(`${st.file}: data-status=${row.status} (expected ${st.status}) car/bus/truck=${row.car}/${row.bus}/${row.truck}`);
+    > 78 |         expect(row.status, `${st.file} data-status`).toBe(st.status);
+         |                                                      ^
+      79 |         expect(row.seq, `${st.file} data-seq set (sent to model)`).not.toBe('');
+      80 |       }
+      81 |
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\rules.spec.ts:78:54
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-2ef4a-นะ-WARN-ที่-T-ต่ำ-c0-b0-t8--chromium\attachments\rec-00-50dfab3c7d39e920fa82f7c35a9a58dbf27624f1.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-2ef4a-นะ-WARN-ที่-T-ต่ำ-c0-b0-t8--chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-MOCK-1 ชื่อไฟล์ไม่ตรงรูปแบบ photo.jpg → OK (c5_b0_t0)" classname="rules.spec.ts" time="3.416">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-64949-บบ-photo-jpg-→-OK-c5-b0-t0--chromium\attachments\rec-00-d89aa977b96c1d3d2177d324a94fc84d10e4343d.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="system.spec.ts" timestamp="2026-12-18T10:00:13.528Z" hostname="chromium" tests="3" failures="1" skipped="0" time="14.222" errors="0">
+<testcase name="system › TC-SYS-1 /api/health และ build-stamp" classname="system.spec.ts" time="4.057">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\attachments\rec-00-f76648bcf4c4495973587f69190240219d0aeb7a.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\attachments\rec-01-526ab3b225fc93654553153d83fbb24a9cebae21.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="build-stamp format on /login: hw-34a-5rrb19 · AI_MODE=mock · unknown · 2026-12-18T10:09:24.247Z" type="expect.not.toBeNull">
+<![CDATA[  [chromium] › system.spec.ts:16:3 › system › TC-SYS-1 /api/health และ build-stamp ─────────────────
+
+    Error: build-stamp format on /login: hw-34a-5rrb19 · AI_MODE=mock · unknown · 2026-12-18T10:09:24.247Z
+
+    expect(received).not.toBeNull()
+
+    Received: null
+
+      36 |       const stamp = line.slice(line.indexOf(': ') + 2);
+      37 |       const m = stamp.match(STAMP);
+    > 38 |       expect(m, `build-stamp format on ${line}`).not.toBeNull();
+         |                                                      ^
+      39 |       expect(Math.abs(Date.parse(m![1]) - Date.now())).toBeLessThanOrEqual(120_000);
+      40 |     }
+      41 |   });
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\system.spec.ts:38:54
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\attachments\rec-00-f76648bcf4c4495973587f69190240219d0aeb7a.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: rec-01 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\attachments\rec-01-526ab3b225fc93654553153d83fbb24a9cebae21.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="system › TC-SYS-2 NGINX ตรวจ API key · API ทดสอบต้องมี key" classname="system.spec.ts" time="4.013">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\system-system-TC-SYS-2-NGI-0e13d-I-key-·-API-ทดสอบต้องมี-key-chromium\attachments\rec-00-8f427034bc0b546326b1025316b2a1bb7cfebb32.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="system › TC-LB-1 ชุด 30 ภาพ กระจาย 2 upstream ภายใน 60 วินาที (V15)" classname="system.spec.ts" time="6.152">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\.work\test-results\system-system-TC-LB-1-ชุด--ec689-stream-ภายใน-60-วินาที-V15--chromium\attachments\rec-00-ddce4764231116af146d8349b3ad86d2bf696a34.webm]]
+
+[[ATTACHMENT|..\..\.work\test-results\system-system-TC-LB-1-ชุด--ec689-stream-ภายใน-60-วินาที-V15--chromium\attachments\rec-01-1ca9bc4549ca3544937142dcd19dd4f16a7d82f4.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

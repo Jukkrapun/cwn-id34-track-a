@@ -1,0 +1,504 @@
+<testsuites id="" name="" tests="61" failures="1" skipped="0" errors="0" time="608.651415">
+<testsuite name="access.spec.ts" timestamp="2026-12-18T09:46:39.380Z" hostname="chromium" tests="6" failures="0" skipped="0" time="28.472" errors="0">
+<testcase name="login and G12 permissions › TC-LOGIN-1 ล็อกอินครบ 4 บัญชี" classname="access.spec.ts" time="4.333">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\attachments\rec-00-58dc951e56a9ff0aa58203c6d1f6e99179cc0226.webm]]
+
+[[ATTACHMENT|..\.work\test-results\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\attachments\rec-01-c595a60fe7fa7558f2b236a6973851668bc44ee6.webm]]
+
+[[ATTACHMENT|..\.work\test-results\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\attachments\rec-02-645669392e7527418840f536616922020fe28359.webm]]
+
+[[ATTACHMENT|..\.work\test-results\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\attachments\rec-03-d7755dc7297a3b579c35f3af412f7c1074c78c30.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="login and G12 permissions › TC-LOGIN-2 รหัสผิด · ผู้ใช้ไม่มีอยู่ · ยังไม่ล็อกอิน" classname="access.spec.ts" time="2.772">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\access-login-and-G12-permi-6dcc6-ช้ไม่มีอยู่-·-ยังไม่ล็อกอิน-chromium\attachments\rec-00-209d0a878a8ea19d1f6a3089b589ca6d9cf71578.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="login and G12 permissions › TC-G12-1 staff2 ไม่เห็นงานของ U1" classname="access.spec.ts" time="5.284">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\access-login-and-G12-permi-bbfea-2-1-staff2-ไม่เห็นงานของ-U1-chromium\attachments\rec-00-27270afa2d62a9cc089c961bd86c0d662312dff4.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="login and G12 permissions › TC-G12-2 admin1 ส่งงาน ดูผล แก้ผล ดูรายงานไม่ได้" classname="access.spec.ts" time="5.017">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\access-login-and-G12-permi-6fffc-น-ดูผล-แก้ผล-ดูรายงานไม่ได้-chromium\attachments\rec-00-2e3349f241ddbbe044ed966408092f96ddff445a.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="login and G12 permissions › TC-G12-3 staff1 เปิด /telemetry /report และแก้ผลไม่ได้" classname="access.spec.ts" time="5.247">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\access-login-and-G12-permi-2f43f-metry-report-และแก้ผลไม่ได้-chromium\attachments\rec-00-5f31f79ab73500a2ae3738e563151ff8bf4a60d4.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="login and G12 permissions › TC-G12-4 reviewer1 เห็นทุกหน่วยงาน · ส่งงานไม่ได้" classname="access.spec.ts" time="5.819">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\access-login-and-G12-permi-4d000-นทุกหน่วยงาน-·-ส่งงานไม่ได้-chromium\attachments\rec-00-58bd972b27b207b2712de6d57163b706a29b9cc4.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="batch-validation.spec.ts" timestamp="2026-12-18T09:46:39.380Z" hostname="chromium" tests="8" failures="0" skipped="0" time="45.3" errors="0">
+<testcase name="G1 · G2 · G3 batch validation › TC-G1-1 ชุด 0 ภาพ (หน้าเว็บและ API) → 400" classname="batch-validation.spec.ts" time="4.01">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\batch-validation-G1-·-G2-·-b196b-0-ภาพ-หน้าเว็บและ-API-→-400-chromium\attachments\rec-00-86879a7a47ef1a0db08bebe0ee80a374fc4431b3.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G1-2 ชุด 29 และ 30 ภาพ · /results ≥ 300 แถวหน้าเดียว ใหม่อยู่บน" classname="batch-validation.spec.ts" time="20.502">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\batch-validation-G1-·-G2-·-1988e-300-แถวหน้าเดียว-ใหม่อยู่บน-chromium\attachments\rec-00-c9bfe7d1901c07f58c82491e8685fff06950082d.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G1-3 ชุด 31 ภาพ → ปฏิเสธทั้งชุด" classname="batch-validation.spec.ts" time="3.164">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\batch-validation-G1-·-G2-·-a220e--ชุด-31-ภาพ-→-ปฏิเสธทั้งชุด-chromium\attachments\rec-00-10288be88ff8ba2fcbd903551c1b828d7753332d.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G2-1 ไฟล์ 5,242,879 และ 5,242,880 ไบต์ → รับ" classname="batch-validation.spec.ts" time="3.51">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\batch-validation-G1-·-G2-·-ccd92-79-และ-5-242-880-ไบต์-→-รับ-chromium\attachments\rec-00-00c390d4ac3c7fe6d4287dc066e88d49e90e3694.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G2-2 ไฟล์ 5,242,881 ไบต์ → ปฏิเสธทั้งชุด" classname="batch-validation.spec.ts" time="3.251">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\batch-validation-G1-·-G2-·-fd0c4-42-881-ไบต์-→-ปฏิเสธทั้งชุด-chromium\attachments\rec-00-d702400ebb94b24ff22598a545c9abc26f004a7c.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G2-3 ชนิดไฟล์ผิด (ข้อความ .jpg และ GIF) → ปฏิเสธ" classname="batch-validation.spec.ts" time="3.368">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\batch-validation-G1-·-G2-·-bc30e-้อความ-jpg-และ-GIF-→-ปฏิเสธ-chromium\attachments\rec-00-37b3928debf66b752c3321fcd0d1656e615ce349.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G3-1 ชุดด่วน 4 และ 5 ภาพ → รับ data-urgent=true" classname="batch-validation.spec.ts" time="4.371">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\batch-validation-G1-·-G2-·-db363--ภาพ-→-รับ-data-urgent-true-chromium\attachments\rec-00-e045b7c810afaec177c1483c9ec495e4ec6b2129.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G1 · G2 · G3 batch validation › TC-G3-2 ชุดด่วน 6 ภาพ → ปฏิเสธทั้งชุด" classname="batch-validation.spec.ts" time="3.124">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\batch-validation-G1-·-G2-·-9ba9a-ดด่วน-6-ภาพ-→-ปฏิเสธทั้งชุด-chromium\attachments\rec-00-55f54859b1e6153e9bfa183f6035722ee647c501.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="capacity.spec.ts" timestamp="2026-12-18T09:46:39.380Z" hostname="chromium" tests="4" failures="0" skipped="0" time="65.024" errors="0">
+<testcase name="G6 capacity › TC-G6-1 P นับ QUEUED+PROCESSING ทุกหน่วยงาน · 199 รับ · 201 ปฏิเสธทั้งชุด · 200 รับ" classname="capacity.spec.ts" time="28.027">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\attachments\rec-00-f950d0f746a659737ed48951349a9015e4a9a687.webm]]
+
+[[ATTACHMENT|..\.work\test-results\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\attachments\rec-01-f1936c65bc95c6211526cf7703a215ac679a4d26.webm]]
+
+[[ATTACHMENT|..\.work\test-results\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\attachments\rec-02-f7f7aa1fb3f229807d70746f209c253129d5cee2.webm]]
+
+[[ATTACHMENT|..\.work\test-results\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\attachments\rec-03-0ce90ed2fb967fdd37aa307eebf9d7d20ae1f9af.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G6 capacity › TC-G6-2 P+n = 201 · 208 · 209 → 429 + Retry-After" classname="capacity.spec.ts" time="8.942">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\capacity-G6-capacity-TC-G6-d9e7e-208-·-209-→-429-Retry-After-chromium\attachments\rec-00-1cbb43335a1f7b884defdb64481bb8e8bc3482a1.webm]]
+
+[[ATTACHMENT|..\.work\test-results\capacity-G6-capacity-TC-G6-d9e7e-208-·-209-→-429-Retry-After-chromium\attachments\rec-01-090c8bd00b1ec17c37502e21c41e32c2dce12f14.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G6 capacity › TC-G6-3 ชุดด่วนยังรับเมื่อ P = 200" classname="capacity.spec.ts" time="16.591">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\capacity-G6-capacity-TC-G6-3-ชุดด่วนยังรับเมื่อ-P-200-chromium\attachments\rec-00-b5a9604999900d17ad08986932a6d47e393e3aef.webm]]
+
+[[ATTACHMENT|..\.work\test-results\capacity-G6-capacity-TC-G6-3-ชุดด่วนยังรับเมื่อ-P-200-chromium\attachments\rec-01-d791777db8419c9fe45903d9664177f775d21e3a.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G6 capacity › TC-G6-4 งานด่วนที่ค้างไม่ถูกนับใน P" classname="capacity.spec.ts" time="11.464">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\capacity-G6-capacity-TC-G6-4-งานด่วนที่ค้างไม่ถูกนับใน-P-chromium\attachments\rec-00-209e78977d1dcf0749b1afc4d112befcadb80a9a.webm]]
+
+[[ATTACHMENT|..\.work\test-results\capacity-G6-capacity-TC-G6-4-งานด่วนที่ค้างไม่ถูกนับใน-P-chromium\attachments\rec-01-1a30ff320e7e94360861954967f9d26b95c63ae8.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="contract.spec.ts" timestamp="2026-12-18T09:46:39.380Z" hostname="chromium" tests="1" failures="0" skipped="0" time="7.292" errors="0">
+<testcase name="model API contract › TC-CONTRACT-1 สัญญา API ของบริการโมเดลผ่าน NGINX และ answer คำนวณซ้ำจาก raw ได้" classname="contract.spec.ts" time="7.292">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\contract-model-API-contrac-b27d5--answer-คำนวณซ้ำจาก-raw-ได้-chromium\attachments\rec-00-f46b8f45db141a2e19652f17e70c6971b1eaa2a8.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="dispatcher.spec.ts" timestamp="2026-12-18T09:46:39.380Z" hostname="chromium" tests="6" failures="0" skipped="0" time="268.768" errors="0">
+<testcase name="G4 · G5 dispatcher › TC-G4-1 ลำดับ 4:1 ปกติ 10 + ด่วน 5+5 (V9) · ลำดับแสดงตามเวลารับ" classname="dispatcher.spec.ts" time="7.511">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\dispatcher-G4-·-G5-dispatc-bd049--5-V9-·-ลำดับแสดงตามเวลารับ-chromium\attachments\rec-00-cc016ec09c927fc0590739945ef07e848dc374e9.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G4 · G5 dispatcher › TC-G4-2 ด่วนติดกัน 3→ด่วน · 4→ปกติ · ปกติหมด→ด่วนต่อได้" classname="dispatcher.spec.ts" time="5.641">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\dispatcher-G4-·-G5-dispatc-0e3e3-4→ปกติ-·-ปกติหมด→ด่วนต่อได้-chromium\attachments\rec-00-eb42ba02a2182b0b103cb109515a80ec1b863246.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G4 · G5 dispatcher › TC-G4-3 ไม่มีปกติรอ ด่วนติดกันไม่จำกัด" classname="dispatcher.spec.ts" time="5.008">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\dispatcher-G4-·-G5-dispatc-4f73d-มีปกติรอ-ด่วนติดกันไม่จำกัด-chromium\attachments\rec-00-fb91eb4563c48d2ff1cc60777995d05db63b47bd.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G4 · G5 dispatcher › TC-G5-1 fail2 สำเร็จครั้งที่ 3" classname="dispatcher.spec.ts" time="4.73">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\dispatcher-G4-·-G5-dispatcher-TC-G5-1-fail2-สำเร็จครั้งที่-3-chromium\attachments\rec-00-374cc120b5a2429a35359bbd29789b05d2cebaf3.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G4 · G5 dispatcher › TC-G5-2 poison ล้มเหลว 3 ครั้ง → ERROR ไม่มีครั้งที่ 4 · ส่งใหม่ได้" classname="dispatcher.spec.ts" time="11.549">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\dispatcher-G4-·-G5-dispatc-4bc91-ม่มีครั้งที่-4-·-ส่งใหม่ได้-chromium\attachments\rec-00-2f1e8971388a5a06d6873dc487f24e261f33a638.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G4 · G5 dispatcher › TC-G5-3 ไม่ได้คำตอบภายใน 60 วินาที (ใต้เส้น · เกินเส้น)" classname="dispatcher.spec.ts" time="234.329">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\dispatcher-G4-·-G5-dispatc-730fe--วินาที-ใต้เส้น-·-เกินเส้น--chromium\attachments\rec-00-3abde9465edb55abb39f06839dc26b564e35741c.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="failover.spec.ts" timestamp="2026-12-18T09:46:39.380Z" hostname="chromium" tests="1" failures="0" skipped="0" time="32.221" errors="0">
+<testcase name="failover › TC-FO-1 หยุด mock-ai-1 แล้วงานยังสำเร็จ (V16) และกลับมาได้" classname="failover.spec.ts" time="32.221">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\failover-failover-TC-FO-1--2e981-นยังสำเร็จ-V16-และกลับมาได้-chromium\attachments\rec-00-6edee3ce61a936dd6b4120228568f9b0f6ba86eb.webm]]
+
+[[ATTACHMENT|..\.work\test-results\failover-failover-TC-FO-1--2e981-นยังสำเร็จ-V16-และกลับมาได้-chromium\attachments\rec-01-4156d3f16f32b2f87ff9fd7383f6d98738878d89.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="override.spec.ts" timestamp="2026-12-18T09:46:39.380Z" hostname="chromium" tests="4" failures="0" skipped="0" time="23.061" errors="0">
+<testcase name="G8 override › TC-G8-1 เหตุผล 9 ตัวอักษร (รวมช่องว่างหัวท้าย) → ปฏิเสธ" classname="override.spec.ts" time="6.552">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\override-G8-override-TC-G8-b33f0-รวมช่องว่างหัวท้าย-→-ปฏิเสธ-chromium\attachments\rec-00-3f725d9a7b971df70be69952c6d07d1734a0e127.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G8 override › TC-G8-2 เหตุผล 10 ตัวอักษร · เก็บสถานะเดิม ผู้แก้ เวลา" classname="override.spec.ts" time="5.15">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\override-G8-override-TC-G8-1b21e-·-เก็บสถานะเดิม-ผู้แก้-เวลา-chromium\attachments\rec-00-92364a9024fe9c7f2c0ed0ca2a6551b24ca3e763.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G8 override › TC-G8-3 เหตุผล 11 ตัวอักษร · แก้ซ้ำได้ · ประวัติครบ" classname="override.spec.ts" time="6.464">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\override-G8-override-TC-G8-858c0-ษร-·-แก้ซ้ำได้-·-ประวัติครบ-chromium\attachments\rec-00-0a9ff165f46ecb86f94ec342a610d0d777b684bb.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G8 override › TC-G8-4 เหตุผลภาษาไทย 10 code point → รับ" classname="override.spec.ts" time="4.895">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\override-G8-override-TC-G8-7b8aa-ภาษาไทย-10-code-point-→-รับ-chromium\attachments\rec-00-baba20d6c6b44834ca24a194935bd9e1c23bc60c.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="report.spec.ts" timestamp="2026-12-18T09:46:39.380Z" hostname="chromium" tests="8" failures="0" skipped="0" time="55.232" errors="0">
+<testcase name="G9 · G10 · G11 report › TC-G10-1 อัตรา 69.9 → แดง" classname="report.spec.ts" time="6.677">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G10-1-อัตรา-69-9-→-แดง-chromium\attachments\rec-00-18cdcc7752f1a6bd810527066df534702e99f106.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G10-2 อัตรา 70.0 → ไม่แดง (ลงตัว และ 69.95 ปัดขึ้น)" classname="report.spec.ts" time="14.124">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\report-G9-·-G10-·-G11-repo-36c3f-ดง-ลงตัว-และ-69-95-ปัดขึ้น--chromium\attachments\rec-00-4267867fb0f66cd9ba7a670a126c5aa54b472f3b.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G10-3 อัตรา 70.1 → ไม่แดง" classname="report.spec.ts" time="6.098">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G10-3-อัตรา-70-1-→-ไม่แดง-chromium\attachments\rec-00-15a72e16a8e01dfeae3175608eddb7c55329587a.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G9-1 ไม่นับ INVALID และ ERROR · วันตามเวลาส่ง Asia/Bangkok" classname="report.spec.ts" time="7.669">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\report-G9-·-G10-·-G11-repo-244f4--วันตามเวลาส่ง-Asia-Bangkok-chromium\attachments\rec-00-89daa20aca2bd48303f3f84d67b38dbccbb7e21e.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G9-2 ตัวหาร 0 → NA" classname="report.spec.ts" time="4.575">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-2-ตัวหาร-0-→-NA-chromium\attachments\rec-00-57883b4aeb4fead59ec671098f9a3a91b6e55a21.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G9-3 ปัดครึ่งขึ้น 6.25 → 6.3" classname="report.spec.ts" time="4.055">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-3-ปัดครึ่งขึ้น-6-25-→-6-3-chromium\attachments\rec-00-08fe744bbb1e13791e68292edb203bb43cf085f2.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G9-4 อัตราเปลี่ยนตามการแก้ผล" classname="report.spec.ts" time="5.812">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\report-G9-·-G10-·-G11-report-TC-G9-4-อัตราเปลี่ยนตามการแก้ผล-chromium\attachments\rec-00-5d4a87de6c13fa9ce0fee2dbe63404d1dc659386.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="G9 · G10 · G11 report › TC-G11-1 CSV คอลัมน์และตัวเลขตรงกับ report-row" classname="report.spec.ts" time="6.222">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\report-G9-·-G10-·-G11-repo-21705-์และตัวเลขตรงกับ-report-row-chromium\attachments\rec-00-c216e2fdcd0d5e7ceede00d185c633a405debc3b.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="rules.spec.ts" timestamp="2026-12-18T09:46:39.380Z" hostname="chromium" tests="20" failures="0" skipped="0" time="67.531" errors="0">
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-1 R1 ใต้เส้น T=16 (c15) → OK" classname="rules.spec.ts" time="3.309">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-ee345--1-R1-ใต้เส้น-T-16-c15-→-OK-chromium\attachments\rec-00-ef93ca88a12cd59c381ff17070c12aa2d2f2af22.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-2 R1 เท่าเส้น T=16 → WARN" classname="rules.spec.ts" time="3.164">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-a2dc1-1-2-R1-เท่าเส้น-T-16-→-WARN-chromium\attachments\rec-00-447a84b6e63c399254ef5b35cff6825e3aa815c9.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-3 R1 เหนือเส้น T=17 → WARN" classname="rules.spec.ts" time="3.361">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-18665--3-R1-เหนือเส้น-T-17-→-WARN-chromium\attachments\rec-00-0c94be0d314babc92ec4ca1b044e91f912b37c84.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-4 R1 ใต้เส้น T=30 → WARN" classname="rules.spec.ts" time="3.098">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-mock-TC-R1-4-R1-ใต้เส้น-T-30-→-WARN-chromium\attachments\rec-00-5a22e041c3355acfc3c445f3b85991f296823dc2.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-5 R1 เท่าเส้น T=31 → ALERT" classname="rules.spec.ts" time="3.24">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-cdefe--5-R1-เท่าเส้น-T-31-→-ALERT-chromium\attachments\rec-00-6dc58c2ace54719cb2bd5cf86833943739c0e96e.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R1-6 R1 เหนือเส้น T=32 → ALERT" classname="rules.spec.ts" time="3.134">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-849fe-6-R1-เหนือเส้น-T-32-→-ALERT-chromium\attachments\rec-00-88acbdceb9a91b93dd667e4a9111dc72e2e4f69b.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R2-1 R2 ใต้เส้น 30% → OK" classname="rules.spec.ts" time="3.295">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-mock-TC-R2-1-R2-ใต้เส้น-30-→-OK-chromium\attachments\rec-00-8e215dac8fef854dfc9ab05b6093507bbf44bef9.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R2-2 R2 เท่าเส้น 40% → OK" classname="rules.spec.ts" time="3.427">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-mock-TC-R2-2-R2-เท่าเส้น-40-→-OK-chromium\attachments\rec-00-2d818cd74997c3712d1b6c580375e38a1b19ccf3.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R2-3 R2 เหนือเส้น 50% → WARN" classname="rules.spec.ts" time="3.21">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-mock-TC-R2-3-R2-เหนือเส้น-50-→-WARN-chromium\attachments\rec-00-4f8b13a235a413d239bc607660fe45f007df69d4.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R2-4 R2 เงื่อนไข T≥1 (T=0 → OK · T=1 → WARN)" classname="rules.spec.ts" time="4.035">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-d9b61--T≥1-T-0-→-OK-·-T-1-→-WARN--chromium\attachments\rec-00-f10ee6a5a53cf3707387585ef995ea6f578bca99.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R3-1 R3 ใต้เส้น truck=7 → WARN" classname="rules.spec.ts" time="3.149">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-2080e-1-R3-ใต้เส้น-truck-7-→-WARN-chromium\attachments\rec-00-4e5fc15304e9de7cf4942523cb193576868011db.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R3-2 R3 เท่าเส้น truck=8 → ALERT" classname="rules.spec.ts" time="3.105">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-725b2-R3-เท่าเส้น-truck-8-→-ALERT-chromium\attachments\rec-00-e3edf78a0435b3c4152b98725862e81741da601d.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R3-3 R3 เหนือเส้น truck=9 → ALERT" classname="rules.spec.ts" time="3.079">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-09931-3-เหนือเส้น-truck-9-→-ALERT-chromium\attachments\rec-00-d45ba33958f504ccb1cf7a56cc571f63437d5b88.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R4-1 R4 ด้านสั้น 319 → INVALID (รวมชื่อไฟล์หลอก)" classname="rules.spec.ts" time="4.371">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-f49c7--→-INVALID-รวมชื่อไฟล์หลอก--chromium\attachments\rec-00-be5948c450aa4eb143855d05e60543704ee1508f.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R4-2 R4 ด้านสั้น 320 → OK (รวมชื่อไฟล์หลอก)" classname="rules.spec.ts" time="4.24">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-58009-น-320-→-OK-รวมชื่อไฟล์หลอก--chromium\attachments\rec-00-d03c81f5bf6be6ddcb32cdf4a8c57dedbf12c56b.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R4-3 R4 ด้านสั้น 321 → OK" classname="rules.spec.ts" time="3.228">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-mock-TC-R4-3-R4-ด้านสั้น-321-→-OK-chromium\attachments\rec-00-54892bf00e9f192c598500d2a9e3877baa2636e3.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-R4-4 R4 ด้านสั้นเป็นความกว้าง 319 → INVALID" classname="rules.spec.ts" time="3.592">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-c4245-เป็นความกว้าง-319-→-INVALID-chromium\attachments\rec-00-a9dd18e196346c46a98c23cf0873a4570aa2fa43.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-PRI-1 G7 INVALID ชนะ ALERT (640×319 c2_b0_t8)" classname="rules.spec.ts" time="3.175">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-c7a56-ชนะ-ALERT-640×319-c2-b0-t8--chromium\attachments\rec-00-7f4b6bf89e71ac99ceb3dcd9c83dcc200eba4c2c.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-G7-2 G7 ALERT ชนะ WARN ที่ T ต่ำ (c0_b0_t8)" classname="rules.spec.ts" time="3.119">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-2ef4a-นะ-WARN-ที่-T-ต่ำ-c0-b0-t8--chromium\attachments\rec-00-eb6e3cf8a46931137094f627dd2760ca07bb14b6.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="rules R1–R4 · G7 · mock › TC-MOCK-1 ชื่อไฟล์ไม่ตรงรูปแบบ photo.jpg → OK (c5_b0_t0)" classname="rules.spec.ts" time="3.2">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\rules-rules-R1–R4-·-G7-·-m-64949-บบ-photo-jpg-→-OK-c5-b0-t0--chromium\attachments\rec-00-1f582ab1799763e69bd598e9d466f98cc5b24fdb.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="system.spec.ts" timestamp="2026-12-18T09:46:39.380Z" hostname="chromium" tests="3" failures="1" skipped="0" time="14.234" errors="0">
+<testcase name="system › TC-SYS-1 /api/health และ build-stamp" classname="system.spec.ts" time="4.042">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\attachments\rec-00-ecfd56cb9af7a71c000d44e8c6ccf0e01c7d6e51.webm]]
+
+[[ATTACHMENT|..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\attachments\rec-01-825d7325718b84cdbb5a3e8ce31d008aa7149826.webm]]
+
+[[ATTACHMENT|..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="build-stamp format on /login: hw-34a-5rrb19 · AI_MODE=mock · unknown · 2026-12-18T09:56:33.410Z" type="expect.not.toBeNull">
+<![CDATA[  [chromium] › system.spec.ts:16:3 › system › TC-SYS-1 /api/health และ build-stamp ─────────────────
+
+    Error: build-stamp format on /login: hw-34a-5rrb19 · AI_MODE=mock · unknown · 2026-12-18T09:56:33.410Z
+
+    expect(received).not.toBeNull()
+
+    Received: null
+
+      36 |       const stamp = line.slice(line.indexOf(': ') + 2);
+      37 |       const m = stamp.match(STAMP);
+    > 38 |       expect(m, `build-stamp format on ${line}`).not.toBeNull();
+         |                                                      ^
+      39 |       expect(Math.abs(Date.parse(m![1]) - Date.now())).toBeLessThanOrEqual(120_000);
+      40 |     }
+      41 |   });
+        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\system.spec.ts:38:54
+
+    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\attachments\rec-00-ecfd56cb9af7a71c000d44e8c6ccf0e01c7d6e51.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: rec-01 (video/webm) ─────────────────────────────────────────────────────────────
+    ..\..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\attachments\rec-01-825d7325718b84cdbb5a3e8ce31d008aa7149826.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="system › TC-SYS-2 NGINX ตรวจ API key · API ทดสอบต้องมี key" classname="system.spec.ts" time="4.045">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\system-system-TC-SYS-2-NGI-0e13d-I-key-·-API-ทดสอบต้องมี-key-chromium\attachments\rec-00-cfecda1703759f6634fa4d539ca6dd9d546831fe.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="system › TC-LB-1 ชุด 30 ภาพ กระจาย 2 upstream ภายใน 60 วินาที (V15)" classname="system.spec.ts" time="6.147">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\.work\test-results\system-system-TC-LB-1-ชุด--ec689-stream-ภายใน-60-วินาที-V15--chromium\attachments\rec-00-2f27dda1e4b50566b5d8dfc23fc6e88116749ede.webm]]
+
+[[ATTACHMENT|..\.work\test-results\system-system-TC-LB-1-ชุด--ec689-stream-ภายใน-60-วินาที-V15--chromium\attachments\rec-01-e399e1b99178f3be0b7a5fb3afd8c299f57d2a57.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

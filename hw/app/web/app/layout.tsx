@@ -2,13 +2,14 @@ import Link from "next/link";
 import { cookies } from "next/headers";
 import { can, homeFor, type SessionUser } from "../lib/access";
 import { readSessionToken, SESSION_COOKIE } from "../lib/auth";
+import { shortCommit } from "../lib/git-commit";
 import "./style.css";
 
 export const metadata = { title: "RoadCount · ระบบนับรถ" };
 
 function buildStamp(): string {
   const mode = process.env.AI_MODE || "mock";
-  const sha = (process.env.GIT_SHA || "unknown").slice(0, 7);
+  const sha = shortCommit();
   const parts = [process.env.STUDENT_TAG || "hw-34a-5rrb19", `AI_MODE=${mode}`, sha, new Date().toISOString()];
   if (mode === "gpu") parts.push(`vast:${process.env.VAST_INSTANCE_ID ?? ""}`);
   return parts.join(" · ");

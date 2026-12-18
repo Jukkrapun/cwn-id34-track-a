@@ -4,7 +4,7 @@
 
 | สรุป | ค่า |
 |---|---|
-| รุ่นของแผน | v2 (2026-12-18) · v1 มี 58 Test Case → v2 มี **61** Test Case (เพิ่ม TC-R2-4 · TC-G5-3 · TC-CONTRACT-1) |
+| รุ่นของแผน | v2.1 (2026-12-18 · ปรับรายละเอียดตอนเขียนสคริปต์ D4 ดู `TEST-REPORT.md` ข้อ "การแก้ระหว่าง D4") · v2 (2026-12-18) · v1 มี 58 Test Case → v2 มี **61** Test Case (เพิ่ม TC-R2-4 · TC-G5-3 · TC-CONTRACT-1) |
 | จำนวน Test Case | **61** (Test Case ขั้นต่ำของโจทย์หัวข้อ 9 ครบ **17** ข้อ · R2/R4 เพิ่ม **2** ข้อ · กติกากลาง G1–G12 **35** ข้อ · ล็อกอิน/ระบบ/สัญญา API/กระจายงาน/Failover **7** ข้อ) |
 | Priority | P1 = 55 · P2 = 6 |
 | Traceability | FR 20/20 · BR 16/16 มี Test Case ≥ 1 ข้อ (ไม่มีข้อที่ไม่ครอบคลุม) |
@@ -44,13 +44,13 @@
 | service | `web` (127.0.0.1:3430) · `db` · `nginx` (8080 ภายใน network) · `mock-ai-0` (:8101) · `mock-ai-1` (:8201) |
 | บัญชี | `staff1` (U1) · `staff2` (U2) · `reviewer1` · `admin1` · รหัส `Hw-test-pass` |
 | ล็อก NGINX | `hw/app/logs/nginx_access.log` (ไฟล์ต่อเนื่อง ไม่หมุน → สคริปต์จำจำนวนบรรทัดก่อนเริ่ม TC แล้วอ่านเฉพาะบรรทัดใหม่) · 9 ช่องคั่นด้วยขีดตั้ง (ASCII 124): `request_id` `msec` `upstream_addr` `upstream_response_time` `request_time` `status` `method` `uri` `tag` |
-| เบราว์เซอร์ | Playwright Chromium · viewport 960 × 600 (ตรงกับความกว้าง GIF) · `workers: 1` (ทุก TC ใช้ระบบเดียวกันและ reset ทั้งระบบ จึงรันขนานไม่ได้) |
+| เบราว์เซอร์ | Playwright Chromium · viewport 960 × 540 (ตรงกับความกว้าง GIF · ตาม brief D4) · `workers: 1` (ทุก TC ใช้ระบบเดียวกันและ reset ทั้งระบบ จึงรันขนานไม่ได้) |
 | พอร์ตร่วม | พอร์ต 3430 ใช้ร่วมกับแทร็ก B → ต้องถือ lock `D:\Project\track-4-ai-vibe-codeing\final-homework\.stack-lock` ก่อน `up` และปล่อยหลัง `down` |
 | เวลา | ห้ามรันชุด report (G9–G11) ช่วง 23:55–00:05 Asia/Bangkok (วันของรายการอาจข้ามวัน) |
 
 ## 3. ข้อมูลทดสอบ
 
-สร้างด้วย `hw/test/fixtures/make_fixtures.py` (Pillow · ตามสคริปต์ใน `TEST-DATA.md` ข้อ 1 + ไฟล์เพิ่มด้านล่าง) ลงที่ `hw/test/fixtures/files/` (ไม่ commit ไฟล์ใหญ่ · สร้างใหม่ใน `globalSetup` ของ Playwright)
+สร้างด้วย `hw/test/e2e/tools/make_fixtures.py` (Pillow · ตามสคริปต์ใน `TEST-DATA.md` ข้อ 1 + ไฟล์เพิ่มด้านล่าง) ลงที่ `hw/test/.work/fixtures/` (git-ignored · ไม่ commit ไฟล์ใหญ่ · สร้างใหม่ใน `globalSetup` ของ Playwright)
 
 **การตรวจไฟล์หลังสร้าง (ข้อ D3 RV-15)** แยก 2 กลุ่ม
 - ภาพจริง (`.jpg` `.png`): เปิดด้วย Pillow ได้ · ขนาดพิกเซลตรงตามตาราง · ไฟล์ G2 มีขนาดไบต์พอดี
@@ -149,7 +149,7 @@
 | TC-G4-3 | ไม่มีปกติรอ ด่วนติดกันไม่จำกัด | BR-G4 · FR-05 | R · L:staff1 · PZ | 1) staff1 ส่งด่วน `u01` … `u05` 2) ด่วน `u06` … `u10` 3) เปิด 4) รอผล | seq 1–10 = `u01` … `u10` ทั้งหมด `data-urgent="true"` ตามลำดับรับ | P1 |
 | TC-G5-1 | `fail2` สำเร็จครั้งที่ 3 | BR-G5 · FR-06 · FR-16 | R · L:staff1 | staff1 ส่งชุด `c5_b0_t0_fail2.jpg` + `c5_b0_t0_01.jpg` → รอผล | `fail2`: `data-status="OK"` `data-attempts="3"` `data-original-status="OK"` · `_01`: `OK` `data-attempts="1"` · บรรทัดใหม่ใน `nginx_access.log` = 4 (500 × 2 · 200 × 2) | P1 |
 | TC-G5-2 | `poison` ล้มเหลว 3 ครั้ง → ERROR ไม่มีครั้งที่ 4 · ส่งใหม่ได้ | BR-G5 · FR-06 · FR-16 | R · L:staff1 | 1) staff1 ส่งชุด `c5_b0_t0_poison.jpg` + `c5_b0_t0_02.jpg` → รอผล 2) รออีก 5 วินาที 3) staff1 ส่ง `c5_b0_t0_poison.jpg` ใหม่ → รอผล | ขั้น 1: `poison` `data-status="ERROR"` `data-attempts="3"` · `_02` `OK` `data-attempts="1"` · บรรทัดใหม่ในล็อก: status 500 = 3 พอดี · ขั้น 2: ไม่มีบรรทัด 500 เพิ่ม · ขั้น 3: ชุดถูกรับ (2xx) เป็นแถวใหม่อีก 1 แถว `ERROR` `data-attempts="3"` (`result-row` รวม 3) | P1 |
-| TC-G5-3 | ไม่ได้คำตอบภายใน 60 วินาที (ใต้เส้น · เกินเส้น) | BR-G5 · FR-06 | R · L:staff1 · ปลดทุกอย่างใน `finally`: `docker compose -p roadcount34 unpause mock-ai-0 mock-ai-1` | 1) `docker compose -p roadcount34 pause mock-ai-0 mock-ai-1` 2) staff1 ส่ง `c5_b0_t0_t1.jpg` 3) รอ 10 วินาที (แถว `PROCESSING` `data-attempts="1"`) แล้ว `unpause` ทั้งคู่ 4) รอผล 5) `pause` ทั้งคู่อีกครั้ง 6) staff1 ส่ง `c5_b0_t0_t2.jpg` 7) poll ≤ 240 วินาที 8) `unpause` แล้วรออีก 70 วินาที | ขั้น 4: `t1` `data-status="OK"` `data-attempts="1"` (คำตอบมาที่ราว 10 s · ต่ำกว่า 60 s ไม่นับเป็นล้มเหลว) · ขั้น 7: `t2` ผ่าน `data-attempts` 1 → 2 → 3 และจบที่ `data-status="ERROR"` `data-attempts="3"` ภายใน 240 s (หมดเวลา 60 s × 3) · ขั้น 8: ยัง `ERROR` `data-attempts="3"` (ไม่มีครั้งที่ 4) · (ระยะห่างจากเส้น 60 s เป็นสิบวินาที ไม่ขึ้นกับเวลาระดับมิลลิวินาที) | P2 |
+| TC-G5-3 | ไม่ได้คำตอบภายใน 60 วินาที (ใต้เส้น · เกินเส้น) | BR-G5 · FR-06 | R · L:staff1 · ปลดทุกอย่างใน `finally`: `docker compose -p roadcount34 unpause mock-ai-0 mock-ai-1` | 1) รอ 8 วินาทีให้ keep-alive ระหว่าง NGINX กับ mock หมดอายุ แล้ว `docker compose -p roadcount34 pause mock-ai-0 mock-ai-1` 2) staff1 ส่ง `c5_b0_t0_t1.jpg` 3) รอ 10 วินาที (แถว `PROCESSING` `data-attempts="1"`) แล้ว `unpause` ทั้งคู่ 4) รอผล 5) รอ 8 วินาที แล้ว `pause` ทั้งคู่อีกครั้ง 6) staff1 ส่ง `c5_b0_t0_t2.jpg` 7) poll ≤ 240 วินาที 8) `unpause` แล้วรออีก 20 วินาที | ขั้น 4: `t1` `data-status="OK"` `data-attempts="1"` (คำตอบมาที่ราว 10 s · ต่ำกว่า 60 s ไม่นับเป็นล้มเหลว) · ขั้น 7: `t2` ผ่าน `data-attempts` 1 → 2 → 3 และจบที่ `data-status="ERROR"` `data-attempts="3"` ภายใน 240 s (หมดเวลา 60 s × 3) · ขั้น 7 (ที่ 30 s): `t2` ยัง `PROCESSING` `data-attempts="1"` · ขั้น 8: ยัง `ERROR` `data-attempts="3"` (ไม่มีครั้งที่ 4) · (ระยะห่างจากเส้น 60 s เป็นสิบวินาที ไม่ขึ้นกับเวลาระดับมิลลิวินาที) | P2 |
 
 ### 4.4 G6 เพดาน 429 — `e2e/capacity.spec.ts`
 
@@ -157,7 +157,7 @@
 
 | รหัส | ชื่อ | Req | Preconditions | ขั้นตอน | ผลที่คาด | P |
 |---|---|---|---|---|---|---|
-| TC-G6-1 | P นับ `QUEUED` + `PROCESSING` ทุกหน่วยงาน · 199 รับ · 201 ปฏิเสธทั้งชุด · 200 รับ | BR-G6 · FR-03 · FR-13 | R · L:staff1 · L:staff2 · L:reviewer1 · L:admin1 · Dispatcher ทำงาน · `finally`: `unpause` mock ทั้งคู่ | 1) `docker compose -p roadcount34 pause mock-ai-0 mock-ai-1` (Dispatcher หยิบได้แต่ไม่มีคำตอบ → รายการค้าง `PROCESSING`) 2) staff1 ส่งปกติ 30 ภาพ 6 ชุด + 19 ภาพ (P = 199 · U1) 3) reviewer1 เปิด `/results` 4) admin1 เปิด `/telemetry` 5) staff2 ส่งปกติ `n01` + `n02` (P + n = 201) 6) staff2 ส่งปกติ `n03` (P + n = 200) 7) admin1 รีโหลด `/telemetry` · ขั้น 2–7 ต้องจบภายใน 120 s หลังเริ่มขั้น 2 (ก่อนรายการที่ค้างหมดเวลา 3 ครั้ง) | ขั้น 2: ทุกชุด 2xx · ขั้น 3: 199 แถว · `data-status="PROCESSING"` ≥ 1 แถว ที่เหลือ `QUEUED` · ขั้น 4: `telemetry-pending` = `199` (นับ `PROCESSING` ด้วย) · ขั้น 5: **429** · `Retry-After: 60` · `submit-error` ไม่ว่าง · ไม่มีแถว `n01` `n02` ของ U2 (ปฏิเสธทั้งชุดแม้เหลือที่ 1) · ขั้น 6: 2xx · ขั้น 7: `telemetry-pending` = `200` | P1 |
+| TC-G6-1 | P นับ `QUEUED` + `PROCESSING` ทุกหน่วยงาน · 199 รับ · 201 ปฏิเสธทั้งชุด · 200 รับ | BR-G6 · FR-03 · FR-13 | R · L:staff1 · L:staff2 · L:reviewer1 · L:admin1 · Dispatcher ทำงาน · `finally`: `unpause` mock ทั้งคู่ | 1) **PZ** แล้ว staff1 ส่งปกติ 30 ภาพ 6 ชุด + 19 ภาพ (P = 199 · U1) 2) `docker compose -p roadcount34 pause mock-ai-0 mock-ai-1` แล้วเปิด Dispatcher (หยิบได้แต่ไม่มีคำตอบ → รายการค้าง `PROCESSING`) 3) reviewer1 เปิด `/results` 4) admin1 เปิด `/telemetry` 5) staff2 ส่งปกติ `n01` + `n02` (P + n = 201) 6) staff2 ส่งปกติ `n03` (P + n = 200) 7) admin1 รีโหลด `/telemetry` · ขั้น 3–7 ต้องจบภายใน 55 s หลังเปิด Dispatcher (ก่อนครบเวลา 60 s ของคำขอแรก) | ขั้น 1: ทุกชุด 2xx · ขั้น 3: 199 แถว · `data-status="PROCESSING"` ≥ 1 แถว ที่เหลือ `QUEUED` · ขั้น 4: `telemetry-pending` = `199` (นับ `PROCESSING` ด้วย) · ขั้น 5: **429** · `Retry-After: 60` · `submit-error` ไม่ว่าง · ไม่มีแถว `n01` `n02` ของ U2 (ปฏิเสธทั้งชุดแม้เหลือที่ 1) · ขั้น 6: 2xx · ขั้น 7: `telemetry-pending` = `200` | P1 |
 | TC-G6-2 | P + n = 201 · 208 · 209 → 429 + `Retry-After` | BR-G6 · FR-03 · NFR-08 | R · L:staff1 · L:admin1 · PZ · context เตรียมของ staff1 ส่ง 30 × 6 + 19 + 1 (P = 200) | 1) staff1 ส่ง `n02` (201) 2) staff1 ส่ง `n01`…`n08` (208) 3) staff1 ส่ง `n01`…`n09` (209) 4) admin1 เปิด `/telemetry` | ขั้น 1: HTTP **429** · `Retry-After: 60` · `submit-error` ไม่ว่างและมี `60` · ขั้น 2: 429 · `Retry-After: 60` · ขั้น 3: 429 · `Retry-After: 120` · ขั้น 4: `telemetry-pending` = `200` (ไม่มีรายการใดของ 3 ชุดถูกบันทึก) | P1 |
 | TC-G6-3 | ชุดด่วนยังรับเมื่อ P = 200 | BR-G6 · BR-G3 | R · L:staff1 · L:admin1 · PZ · context เตรียมของ staff1 ทำ P = 200 | 1) staff1 ส่งด่วน `u01`…`u05` 2) admin1 เปิด `/telemetry` 3) เปิด Dispatcher → staff1 รอผล | ขั้น 1: 2xx · 5 แถว `data-urgent="true"` · ขั้น 2: `telemetry-pending` = `200` · ขั้น 3: ทุกแถว (205) ได้สถานะสุดท้าย ไม่มี `ERROR` | P1 |
 | TC-G6-4 | งานด่วนที่ค้างไม่ถูกนับใน P | BR-G6 | R · L:staff1 · L:admin1 · PZ | 1) staff1 ส่งชุดด่วน 5 ภาพ 4 ครั้ง (ด่วนค้าง 20) 2) context เตรียมของ staff1 ส่งปกติ 30 × 6 ชุด 3) staff1 ส่งปกติ 20 ภาพ (P + n = 200) 4) admin1 เปิด `/telemetry` 5) staff1 ส่งปกติ 1 ภาพ | ขั้น 3: 2xx (ถ้านับด่วน ชุดนี้จะเป็น 429) · ขั้น 4: `telemetry-pending` = `200` · ขั้น 5: 429 `Retry-After: 60` | P1 |
@@ -329,11 +329,11 @@ SQL ประวัติ (**DB** · ขั้นบังคับ): `SELECT u.
 
 | เรื่อง | ค่า |
 |---|---|
-| วิธีบันทึก | Playwright `recordVideo` (`size: { width: 960, height: 600 }`) ต่อ context ที่บันทึกของ 1 Test Case · สคริปต์จดเวลา (วินาทีจากเริ่มวิดีโอ) ของแต่ละช่วง "การกระทำ" และ "ผลสุดท้าย" ลงไฟล์ `segments.json` |
-| คำสั่งแปลง | เลือกเฉพาะช่วงที่จดไว้ (ตัดช่วงรอที่ไม่มีอะไรเปลี่ยน) ด้วย `ffmpeg -vf "select='between(t,a1,b1)+between(t,a2,b2)+…',setpts=N/FRAME_RATE/TB,fps=10,scale=960:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:diff_mode=rectangle"` → `hw/evidence/gif/TC-<id>.gif` |
+| วิธีบันทึก | Playwright `recordVideo` (`size: { width: 960, height: 540 }`) ต่อ context ที่บันทึกของ 1 Test Case · context เตรียมข้อมูลไม่บันทึก · วิดีโอแนบใน report ตามลำดับ (`rec-00`, `rec-01`, …) |
+| คำสั่งแปลง | `hw/test/e2e/tools/make-gifs.mjs`: ต่อวิดีโอทุกไฟล์ของ TC ตามลำดับ (`concat`) → ถ้ายาวเกิน 19.5 s **เร่งด้วย `setpts`** (ไม่ตัดช่วงสำคัญทิ้ง · ตาม brief D4) → `fps=10,scale=960:-2` → `palettegen=max_colors=64…16:stats_mode=diff` + `paletteuse=diff_mode=rectangle` → `hw/evidence/gif/TC-<id>.gif` |
 | fps และความกว้าง | **10 fps และกว้าง 960 px เสมอ** (ไม่ลด fps · ไม่ลดความกว้าง) |
-| ความยาว | ≤ 20 วินาที โดยตัดช่วงรอ ไม่ใช้ `-t 20` ตัดท้าย · ช่วงผลสุดท้ายอยู่ในคลิปเสมอ (≥ 2 วินาทีท้าย) |
-| ขนาด | ≤ 3 MB ต่อไฟล์ · งบเฉลี่ย ≤ 1.25 MB × 61 ≈ 76 MB (≤ 80 MB) · ถ้าเกิน: ลด `max_colors` 128 → 64 → 32 · ใช้ `diff_mode=rectangle` · ลดช่วงการกระทำที่ซ้ำ (เช่นการเลือกไฟล์หลายชุด) |
+| ความยาว | ≤ 20 วินาที ด้วยการเร่งความเร็วทั้งคลิป · ช่วงผลสุดท้าย (กล่อง overlay ค้าง ≥ 1.5 s) อยู่ท้ายคลิปเสมอ |
+| ขนาด | ≤ 3 MB ต่อไฟล์ · งบเฉลี่ย ≤ 1.2 MB × 61 ≈ 73 MB (≤ 80 MB) · ถ้าเกิน 1.4 MB: ลด `max_colors` 64 → 48 → 32 → 24 → 16 · ใช้ `diff_mode=rectangle` · ลดช่วงการกระทำที่ซ้ำ (เช่นการเลือกไฟล์หลายชุด) |
 | ตรวจอัตโนมัติหลังแปลง | `ffprobe` ระยะเวลา ≤ 20.0 s และ fps = 10 · ความกว้าง = 960 · ขนาดไฟล์ ≤ 3,145,728 ไบต์ · เฟรมสุดท้ายแสดงกล่อง overlay ผลการตรวจ (ตรวจว่ามีช่วง "ผลสุดท้าย" อยู่ในคลิป) · รวมทุกไฟล์ ≤ 80 MB |
 | สิ่งที่ต้องเห็นใน GIF | การกระทำของผู้ใช้ (เลือกไฟล์ · กดส่ง · แก้ผล) และหน้าผลสุดท้าย โดยสคริปต์ highlight แถวที่ตรวจ และแสดงกล่อง overlay ของค่า `data-*` / HTTP / `Retry-After` / ผล SQL ที่ assert |
 | Test Case ที่ขั้นเตรียมยาว | TC-G1-2 · TC-G6-* · TC-G10-* · TC-G9-1 · TC-G5-3 · TC-FO-1: เตรียมใน context ที่ไม่บันทึก หรือตัดช่วงรอออก · TC-SYS-2 · TC-CONTRACT-1: แสดงผลคำสั่ง (ไม่มีค่า key) ในหน้า HTML ชั่วคราวที่บันทึกได้ |

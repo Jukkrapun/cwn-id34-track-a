@@ -1,0 +1,2822 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\JukkrapunMaikam\\AppData\\Local\\nvm\\v24.22.1\\node.exe",
+      "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\e2e\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\e2e\\playwright.config.ts",
+    "rootDir": "D:/Project/track-4-ai-vibe-codeing/final-homework/cwn-id34-track-a/hw/test/e2e/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\e2e\\global-setup.ts",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Project/track-4-ai-vibe-codeing/final-homework/cwn-id34-track-a/hw/test/.work/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/Project/track-4-ai-vibe-codeing/final-homework/cwn-id34-track-a/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\e2e\\tests",
+        "snapshotDir": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\e2e\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 180000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "viewport": {
+            "width": 960,
+            "height": 540
+          },
+          "video": {
+            "mode": "on",
+            "size": {
+              "width": 960,
+              "height": 540
+            }
+          },
+          "trace": "off",
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../evidence/results-d4.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "../evidence/junit-d4.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "access.spec.ts",
+      "file": "access.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "login and G12 permissions",
+          "file": "access.spec.ts",
+          "line": 21,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-LOGIN-1 ล็อกอินครบ 4 บัญชี",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4333,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:46:39.674Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\\attachments\\rec-00-58dc951e56a9ff0aa58203c6d1f6e99179cc0226.webm"
+                        },
+                        {
+                          "name": "rec-01",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\\attachments\\rec-01-c595a60fe7fa7558f2b236a6973851668bc44ee6.webm"
+                        },
+                        {
+                          "name": "rec-02",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\\attachments\\rec-02-645669392e7527418840f536616922020fe28359.webm"
+                        },
+                        {
+                          "name": "rec-03",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\access-login-and-G12-permi-c1fef--LOGIN-1-ล็อกอินครบ-4-บัญชี-chromium\\attachments\\rec-03-d7755dc7297a3b579c35f3af412f7c1074c78c30.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e7a053a61b60e2af93d-3cdcce5b31a5c953a9af",
+              "file": "access.spec.ts",
+              "line": 26,
+              "column": 3
+            },
+            {
+              "title": "TC-LOGIN-2 รหัสผิด · ผู้ใช้ไม่มีอยู่ · ยังไม่ล็อกอิน",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2772,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:46:44.094Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\access-login-and-G12-permi-6dcc6-ช้ไม่มีอยู่-·-ยังไม่ล็อกอิน-chromium\\attachments\\rec-00-209d0a878a8ea19d1f6a3089b589ca6d9cf71578.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e7a053a61b60e2af93d-036816ac101e364693f0",
+              "file": "access.spec.ts",
+              "line": 42,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-1 staff2 ไม่เห็นงานของ U1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5284,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:46:46.871Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\access-login-and-G12-permi-bbfea-2-1-staff2-ไม่เห็นงานของ-U1-chromium\\attachments\\rec-00-27270afa2d62a9cc089c961bd86c0d662312dff4.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e7a053a61b60e2af93d-de7e37744755647ed573",
+              "file": "access.spec.ts",
+              "line": 74,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-2 admin1 ส่งงาน ดูผล แก้ผล ดูรายงานไม่ได้",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5017,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:46:52.159Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\access-login-and-G12-permi-6fffc-น-ดูผล-แก้ผล-ดูรายงานไม่ได้-chromium\\attachments\\rec-00-2e3349f241ddbbe044ed966408092f96ddff445a.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e7a053a61b60e2af93d-4531b15c3582bed26906",
+              "file": "access.spec.ts",
+              "line": 94,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-3 staff1 เปิด /telemetry /report และแก้ผลไม่ได้",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5247,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:46:57.179Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\access-login-and-G12-permi-2f43f-metry-report-และแก้ผลไม่ได้-chromium\\attachments\\rec-00-5f31f79ab73500a2ae3738e563151ff8bf4a60d4.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e7a053a61b60e2af93d-e3c35d42f9a9d989bc20",
+              "file": "access.spec.ts",
+              "line": 121,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-4 reviewer1 เห็นทุกหน่วยงาน · ส่งงานไม่ได้",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5819,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:47:02.429Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\access-login-and-G12-permi-4d000-นทุกหน่วยงาน-·-ส่งงานไม่ได้-chromium\\attachments\\rec-00-58bd972b27b207b2712de6d57163b706a29b9cc4.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e7a053a61b60e2af93d-91a28a81858810976935",
+              "file": "access.spec.ts",
+              "line": 151,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "batch-validation.spec.ts",
+      "file": "batch-validation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "G1 · G2 · G3 batch validation",
+          "file": "batch-validation.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G1-1 ชุด 0 ภาพ (หน้าเว็บและ API) → 400",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4010,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:47:08.262Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\batch-validation-G1-·-G2-·-b196b-0-ภาพ-หน้าเว็บและ-API-→-400-chromium\\attachments\\rec-00-86879a7a47ef1a0db08bebe0ee80a374fc4431b3.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e04b7db747d3553cec4b-267a2ad2426dd0cd2096",
+              "file": "batch-validation.spec.ts",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "TC-G1-2 ชุด 29 และ 30 ภาพ · /results ≥ 300 แถวหน้าเดียว ใหม่อยู่บน",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 300000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20502,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:47:12.276Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\batch-validation-G1-·-G2-·-1988e-300-แถวหน้าเดียว-ใหม่อยู่บน-chromium\\attachments\\rec-00-c9bfe7d1901c07f58c82491e8685fff06950082d.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e04b7db747d3553cec4b-1aad34a7773b4af77abe",
+              "file": "batch-validation.spec.ts",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "TC-G1-3 ชุด 31 ภาพ → ปฏิเสธทั้งชุด",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3164,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:47:32.781Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\batch-validation-G1-·-G2-·-a220e--ชุด-31-ภาพ-→-ปฏิเสธทั้งชุด-chromium\\attachments\\rec-00-10288be88ff8ba2fcbd903551c1b828d7753332d.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e04b7db747d3553cec4b-c3c437154c4667c1d66d",
+              "file": "batch-validation.spec.ts",
+              "line": 59,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-1 ไฟล์ 5,242,879 และ 5,242,880 ไบต์ → รับ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3510,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:47:35.950Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\batch-validation-G1-·-G2-·-ccd92-79-และ-5-242-880-ไบต์-→-รับ-chromium\\attachments\\rec-00-00c390d4ac3c7fe6d4287dc066e88d49e90e3694.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e04b7db747d3553cec4b-6fa2c8b35159de086d64",
+              "file": "batch-validation.spec.ts",
+              "line": 69,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-2 ไฟล์ 5,242,881 ไบต์ → ปฏิเสธทั้งชุด",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3251,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:47:39.463Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\batch-validation-G1-·-G2-·-fd0c4-42-881-ไบต์-→-ปฏิเสธทั้งชุด-chromium\\attachments\\rec-00-d702400ebb94b24ff22598a545c9abc26f004a7c.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e04b7db747d3553cec4b-15653243aabe0d787349",
+              "file": "batch-validation.spec.ts",
+              "line": 81,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-3 ชนิดไฟล์ผิด (ข้อความ .jpg และ GIF) → ปฏิเสธ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3368,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:47:42.717Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\batch-validation-G1-·-G2-·-bc30e-้อความ-jpg-และ-GIF-→-ปฏิเสธ-chromium\\attachments\\rec-00-37b3928debf66b752c3321fcd0d1656e615ce349.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e04b7db747d3553cec4b-9d348e828abbd0f31c47",
+              "file": "batch-validation.spec.ts",
+              "line": 90,
+              "column": 3
+            },
+            {
+              "title": "TC-G3-1 ชุดด่วน 4 และ 5 ภาพ → รับ data-urgent=true",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4371,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:47:46.089Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\batch-validation-G1-·-G2-·-db363--ภาพ-→-รับ-data-urgent-true-chromium\\attachments\\rec-00-e045b7c810afaec177c1483c9ec495e4ec6b2129.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e04b7db747d3553cec4b-b453e12b389417644b9b",
+              "file": "batch-validation.spec.ts",
+              "line": 106,
+              "column": 3
+            },
+            {
+              "title": "TC-G3-2 ชุดด่วน 6 ภาพ → ปฏิเสธทั้งชุด",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3124,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:47:50.463Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\batch-validation-G1-·-G2-·-9ba9a-ดด่วน-6-ภาพ-→-ปฏิเสธทั้งชุด-chromium\\attachments\\rec-00-55f54859b1e6153e9bfa183f6035722ee647c501.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e04b7db747d3553cec4b-ef039b5cb068af0d0110",
+              "file": "batch-validation.spec.ts",
+              "line": 118,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "capacity.spec.ts",
+      "file": "capacity.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "G6 capacity",
+          "file": "capacity.spec.ts",
+          "line": 23,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G6-1 P นับ QUEUED+PROCESSING ทุกหน่วยงาน · 199 รับ · 201 ปฏิเสธทั้งชุด · 200 รับ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 300000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 28027,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:47:53.595Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\\attachments\\rec-00-f950d0f746a659737ed48951349a9015e4a9a687.webm"
+                        },
+                        {
+                          "name": "rec-01",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\\attachments\\rec-01-f1936c65bc95c6211526cf7703a215ac679a4d26.webm"
+                        },
+                        {
+                          "name": "rec-02",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\\attachments\\rec-02-f7f7aa1fb3f229807d70746f209c253129d5cee2.webm"
+                        },
+                        {
+                          "name": "rec-03",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\capacity-G6-capacity-TC-G6-99674-201-ปฏิเสธทั้งชุด-·-200-รับ-chromium\\attachments\\rec-03-0ce90ed2fb967fdd37aa307eebf9d7d20ae1f9af.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "65b6a4de6fbf056e5da4-e6a76838b332b8c1a600",
+              "file": "capacity.spec.ts",
+              "line": 28,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-2 P+n = 201 · 208 · 209 → 429 + Retry-After",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8942,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:48:21.626Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\capacity-G6-capacity-TC-G6-d9e7e-208-·-209-→-429-Retry-After-chromium\\attachments\\rec-00-1cbb43335a1f7b884defdb64481bb8e8bc3482a1.webm"
+                        },
+                        {
+                          "name": "rec-01",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\capacity-G6-capacity-TC-G6-d9e7e-208-·-209-→-429-Retry-After-chromium\\attachments\\rec-01-090c8bd00b1ec17c37502e21c41e32c2dce12f14.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "65b6a4de6fbf056e5da4-3c73acb68f505443e5c1",
+              "file": "capacity.spec.ts",
+              "line": 83,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-3 ชุดด่วนยังรับเมื่อ P = 200",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16591,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:48:30.571Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\capacity-G6-capacity-TC-G6-3-ชุดด่วนยังรับเมื่อ-P-200-chromium\\attachments\\rec-00-b5a9604999900d17ad08986932a6d47e393e3aef.webm"
+                        },
+                        {
+                          "name": "rec-01",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\capacity-G6-capacity-TC-G6-3-ชุดด่วนยังรับเมื่อ-P-200-chromium\\attachments\\rec-01-d791777db8419c9fe45903d9664177f775d21e3a.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "65b6a4de6fbf056e5da4-4192caf67d075795be93",
+              "file": "capacity.spec.ts",
+              "line": 110,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-4 งานด่วนที่ค้างไม่ถูกนับใน P",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11464,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:48:47.165Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\capacity-G6-capacity-TC-G6-4-งานด่วนที่ค้างไม่ถูกนับใน-P-chromium\\attachments\\rec-00-209e78977d1dcf0749b1afc4d112befcadb80a9a.webm"
+                        },
+                        {
+                          "name": "rec-01",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\capacity-G6-capacity-TC-G6-4-งานด่วนที่ค้างไม่ถูกนับใน-P-chromium\\attachments\\rec-01-1a30ff320e7e94360861954967f9d26b95c63ae8.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "65b6a4de6fbf056e5da4-d1579593fdc33fb7999a",
+              "file": "capacity.spec.ts",
+              "line": 136,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "contract.spec.ts",
+      "file": "contract.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "model API contract",
+          "file": "contract.spec.ts",
+          "line": 52,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-CONTRACT-1 สัญญา API ของบริการโมเดลผ่าน NGINX และ answer คำนวณซ้ำจาก raw ได้",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7292,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:48:58.639Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\contract-model-API-contrac-b27d5--answer-คำนวณซ้ำจาก-raw-ได้-chromium\\attachments\\rec-00-f46b8f45db141a2e19652f17e70c6971b1eaa2a8.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "90a218284ea7aefb289c-43eb2b50064617e68025",
+              "file": "contract.spec.ts",
+              "line": 57,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "dispatcher.spec.ts",
+      "file": "dispatcher.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "G4 · G5 dispatcher",
+          "file": "dispatcher.spec.ts",
+          "line": 15,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G4-1 ลำดับ 4:1 ปกติ 10 + ด่วน 5+5 (V9) · ลำดับแสดงตามเวลารับ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7511,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:49:05.942Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\dispatcher-G4-·-G5-dispatc-bd049--5-V9-·-ลำดับแสดงตามเวลารับ-chromium\\attachments\\rec-00-cc016ec09c927fc0590739945ef07e848dc374e9.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "75fe437a91623c53596b-4c90909f64fe41ce61ae",
+              "file": "dispatcher.spec.ts",
+              "line": 20,
+              "column": 3
+            },
+            {
+              "title": "TC-G4-2 ด่วนติดกัน 3→ด่วน · 4→ปกติ · ปกติหมด→ด่วนต่อได้",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5641,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:49:13.457Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\dispatcher-G4-·-G5-dispatc-0e3e3-4→ปกติ-·-ปกติหมด→ด่วนต่อได้-chromium\\attachments\\rec-00-eb42ba02a2182b0b103cb109515a80ec1b863246.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "75fe437a91623c53596b-7681f9f174ad70781324",
+              "file": "dispatcher.spec.ts",
+              "line": 43,
+              "column": 3
+            },
+            {
+              "title": "TC-G4-3 ไม่มีปกติรอ ด่วนติดกันไม่จำกัด",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5008,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:49:19.101Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\dispatcher-G4-·-G5-dispatc-4f73d-มีปกติรอ-ด่วนติดกันไม่จำกัด-chromium\\attachments\\rec-00-fb91eb4563c48d2ff1cc60777995d05db63b47bd.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "75fe437a91623c53596b-4adad8ef2b6915ca9998",
+              "file": "dispatcher.spec.ts",
+              "line": 55,
+              "column": 3
+            },
+            {
+              "title": "TC-G5-1 fail2 สำเร็จครั้งที่ 3",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4730,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:49:24.112Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\dispatcher-G4-·-G5-dispatcher-TC-G5-1-fail2-สำเร็จครั้งที่-3-chromium\\attachments\\rec-00-374cc120b5a2429a35359bbd29789b05d2cebaf3.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "75fe437a91623c53596b-021467800209a4f63b9e",
+              "file": "dispatcher.spec.ts",
+              "line": 68,
+              "column": 3
+            },
+            {
+              "title": "TC-G5-2 poison ล้มเหลว 3 ครั้ง → ERROR ไม่มีครั้งที่ 4 · ส่งใหม่ได้",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11549,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:49:28.844Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\dispatcher-G4-·-G5-dispatc-4bc91-ม่มีครั้งที่-4-·-ส่งใหม่ได้-chromium\\attachments\\rec-00-2f1e8971388a5a06d6873dc487f24e261f33a638.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "75fe437a91623c53596b-57040c8ef97bd1f3481b",
+              "file": "dispatcher.spec.ts",
+              "line": 86,
+              "column": 3
+            },
+            {
+              "title": "TC-G5-3 ไม่ได้คำตอบภายใน 60 วินาที (ใต้เส้น · เกินเส้น)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 480000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 234329,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:49:40.396Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\dispatcher-G4-·-G5-dispatc-730fe--วินาที-ใต้เส้น-·-เกินเส้น--chromium\\attachments\\rec-00-3abde9465edb55abb39f06839dc26b564e35741c.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "75fe437a91623c53596b-0674038482aa3f79f0ab",
+              "file": "dispatcher.spec.ts",
+              "line": 112,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "failover.spec.ts",
+      "file": "failover.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "failover",
+          "file": "failover.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-FO-1 หยุด mock-ai-1 แล้วงานยังสำเร็จ (V16) และกลับมาได้",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 300000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 32221,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:53:34.735Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\failover-failover-TC-FO-1--2e981-นยังสำเร็จ-V16-และกลับมาได้-chromium\\attachments\\rec-00-6edee3ce61a936dd6b4120228568f9b0f6ba86eb.webm"
+                        },
+                        {
+                          "name": "rec-01",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\failover-failover-TC-FO-1--2e981-นยังสำเร็จ-V16-และกลับมาได้-chromium\\attachments\\rec-01-4156d3f16f32b2f87ff9fd7383f6d98738878d89.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "53cb901d5eed43942eeb-c57adca9ba25d04b6a81",
+              "file": "failover.spec.ts",
+              "line": 11,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "override.spec.ts",
+      "file": "override.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "G8 override",
+          "file": "override.spec.ts",
+          "line": 27,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G8-1 เหตุผล 9 ตัวอักษร (รวมช่องว่างหัวท้าย) → ปฏิเสธ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6552,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:54:06.962Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\override-G8-override-TC-G8-b33f0-รวมช่องว่างหัวท้าย-→-ปฏิเสธ-chromium\\attachments\\rec-00-3f725d9a7b971df70be69952c6d07d1734a0e127.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d31ac5f25f02774c0bc4-f36abce419efb726bb88",
+              "file": "override.spec.ts",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-2 เหตุผล 10 ตัวอักษร · เก็บสถานะเดิม ผู้แก้ เวลา",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5150,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:54:13.516Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\override-G8-override-TC-G8-1b21e-·-เก็บสถานะเดิม-ผู้แก้-เวลา-chromium\\attachments\\rec-00-92364a9024fe9c7f2c0ed0ca2a6551b24ca3e763.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d31ac5f25f02774c0bc4-c7df4e462d0a3c2f6e8e",
+              "file": "override.spec.ts",
+              "line": 49,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-3 เหตุผล 11 ตัวอักษร · แก้ซ้ำได้ · ประวัติครบ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6464,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:54:18.668Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\override-G8-override-TC-G8-858c0-ษร-·-แก้ซ้ำได้-·-ประวัติครบ-chromium\\attachments\\rec-00-0a9ff165f46ecb86f94ec342a610d0d777b684bb.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d31ac5f25f02774c0bc4-95339572527136b874eb",
+              "file": "override.spec.ts",
+              "line": 65,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-4 เหตุผลภาษาไทย 10 code point → รับ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4895,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:54:25.135Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\override-G8-override-TC-G8-7b8aa-ภาษาไทย-10-code-point-→-รับ-chromium\\attachments\\rec-00-baba20d6c6b44834ca24a194935bd9e1c23bc60c.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d31ac5f25f02774c0bc4-dfe02665b8156ddac703",
+              "file": "override.spec.ts",
+              "line": 79,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "report.spec.ts",
+      "file": "report.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "G9 · G10 · G11 report",
+          "file": "report.spec.ts",
+          "line": 33,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G10-1 อัตรา 69.9 → แดง",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6677,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:54:30.038Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\report-G9-·-G10-·-G11-report-TC-G10-1-อัตรา-69-9-→-แดง-chromium\\attachments\\rec-00-18cdcc7752f1a6bd810527066df534702e99f106.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-2fd2c9fd6dee953bec19",
+              "file": "report.spec.ts",
+              "line": 38,
+              "column": 3
+            },
+            {
+              "title": "TC-G10-2 อัตรา 70.0 → ไม่แดง (ลงตัว และ 69.95 ปัดขึ้น)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 300000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14124,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:54:36.717Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\report-G9-·-G10-·-G11-repo-36c3f-ดง-ลงตัว-และ-69-95-ปัดขึ้น--chromium\\attachments\\rec-00-4267867fb0f66cd9ba7a670a126c5aa54b472f3b.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-4b6260388b967d7335a7",
+              "file": "report.spec.ts",
+              "line": 47,
+              "column": 3
+            },
+            {
+              "title": "TC-G10-3 อัตรา 70.1 → ไม่แดง",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6098,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:54:50.844Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\report-G9-·-G10-·-G11-report-TC-G10-3-อัตรา-70-1-→-ไม่แดง-chromium\\attachments\\rec-00-15a72e16a8e01dfeae3175608eddb7c55329587a.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-9dc06988bc48eb617e7a",
+              "file": "report.spec.ts",
+              "line": 61,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-1 ไม่นับ INVALID และ ERROR · วันตามเวลาส่ง Asia/Bangkok",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7669,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:54:56.945Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\report-G9-·-G10-·-G11-repo-244f4--วันตามเวลาส่ง-Asia-Bangkok-chromium\\attachments\\rec-00-89daa20aca2bd48303f3f84d67b38dbccbb7e21e.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-0334cb1e3b98860f0d92",
+              "file": "report.spec.ts",
+              "line": 70,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-2 ตัวหาร 0 → NA",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4575,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:04.616Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\report-G9-·-G10-·-G11-report-TC-G9-2-ตัวหาร-0-→-NA-chromium\\attachments\\rec-00-57883b4aeb4fead59ec671098f9a3a91b6e55a21.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-e02f7b1fd35ec47c3bee",
+              "file": "report.spec.ts",
+              "line": 94,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-3 ปัดครึ่งขึ้น 6.25 → 6.3",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4055,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:09.194Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\report-G9-·-G10-·-G11-report-TC-G9-3-ปัดครึ่งขึ้น-6-25-→-6-3-chromium\\attachments\\rec-00-08fe744bbb1e13791e68292edb203bb43cf085f2.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-f5fb8c334efd980bd1b4",
+              "file": "report.spec.ts",
+              "line": 103,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-4 อัตราเปลี่ยนตามการแก้ผล",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5812,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:13.251Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\report-G9-·-G10-·-G11-report-TC-G9-4-อัตราเปลี่ยนตามการแก้ผล-chromium\\attachments\\rec-00-5d4a87de6c13fa9ce0fee2dbe63404d1dc659386.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-e06b811aad80ec46d577",
+              "file": "report.spec.ts",
+              "line": 112,
+              "column": 3
+            },
+            {
+              "title": "TC-G11-1 CSV คอลัมน์และตัวเลขตรงกับ report-row",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6222,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:19.065Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\report-G9-·-G10-·-G11-repo-21705-์และตัวเลขตรงกับ-report-row-chromium\\attachments\\rec-00-c216e2fdcd0d5e7ceede00d185c633a405debc3b.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de0b0b91aa0163f47401-1f675c50a89ce90c6b0d",
+              "file": "report.spec.ts",
+              "line": 125,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "rules.spec.ts",
+      "file": "rules.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "rules R1–R4 · G7 · mock",
+          "file": "rules.spec.ts",
+          "line": 62,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-R1-1 R1 ใต้เส้น T=16 (c15) → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3309,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:25.295Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-ee345--1-R1-ใต้เส้น-T-16-c15-→-OK-chromium\\attachments\\rec-00-ef93ca88a12cd59c381ff17070c12aa2d2f2af22.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-84e6e828b3e1590e31d3",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R1-2 R1 เท่าเส้น T=16 → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3164,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:28.607Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-a2dc1-1-2-R1-เท่าเส้น-T-16-→-WARN-chromium\\attachments\\rec-00-447a84b6e63c399254ef5b35cff6825e3aa815c9.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-04037ee44451c83eeb69",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R1-3 R1 เหนือเส้น T=17 → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3361,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:31.774Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-18665--3-R1-เหนือเส้น-T-17-→-WARN-chromium\\attachments\\rec-00-0c94be0d314babc92ec4ca1b044e91f912b37c84.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-e0969458c84b2aa9f925",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R1-4 R1 ใต้เส้น T=30 → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3098,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:35.137Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-mock-TC-R1-4-R1-ใต้เส้น-T-30-→-WARN-chromium\\attachments\\rec-00-5a22e041c3355acfc3c445f3b85991f296823dc2.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-efd7659784c94490c744",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R1-5 R1 เท่าเส้น T=31 → ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3240,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:38.237Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-cdefe--5-R1-เท่าเส้น-T-31-→-ALERT-chromium\\attachments\\rec-00-6dc58c2ace54719cb2bd5cf86833943739c0e96e.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-dd1c578d8269ede5913f",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R1-6 R1 เหนือเส้น T=32 → ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3134,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:41.480Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-849fe-6-R1-เหนือเส้น-T-32-→-ALERT-chromium\\attachments\\rec-00-88acbdceb9a91b93dd667e4a9111dc72e2e4f69b.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-1f087c018785456daf05",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R2-1 R2 ใต้เส้น 30% → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3295,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:44.616Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-mock-TC-R2-1-R2-ใต้เส้น-30-→-OK-chromium\\attachments\\rec-00-8e215dac8fef854dfc9ab05b6093507bbf44bef9.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-7af258bf597a876b2531",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R2-2 R2 เท่าเส้น 40% → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3427,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:47.918Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-mock-TC-R2-2-R2-เท่าเส้น-40-→-OK-chromium\\attachments\\rec-00-2d818cd74997c3712d1b6c580375e38a1b19ccf3.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-2fa807b15c4728b27d28",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R2-3 R2 เหนือเส้น 50% → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3210,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:51.357Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-mock-TC-R2-3-R2-เหนือเส้น-50-→-WARN-chromium\\attachments\\rec-00-4f8b13a235a413d239bc607660fe45f007df69d4.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-595440e086555707eeac",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R2-4 R2 เงื่อนไข T≥1 (T=0 → OK · T=1 → WARN)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4035,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:54.570Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-d9b61--T≥1-T-0-→-OK-·-T-1-→-WARN--chromium\\attachments\\rec-00-f10ee6a5a53cf3707387585ef995ea6f578bca99.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-84e952ec37cd682da26e",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R3-1 R3 ใต้เส้น truck=7 → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3149,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:55:58.608Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-2080e-1-R3-ใต้เส้น-truck-7-→-WARN-chromium\\attachments\\rec-00-4e5fc15304e9de7cf4942523cb193576868011db.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-b86dda34452a9cc05ab9",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R3-2 R3 เท่าเส้น truck=8 → ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3105,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:01.759Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-725b2-R3-เท่าเส้น-truck-8-→-ALERT-chromium\\attachments\\rec-00-e3edf78a0435b3c4152b98725862e81741da601d.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-0d4d4a8a00b766018aaf",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R3-3 R3 เหนือเส้น truck=9 → ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3079,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:04.866Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-09931-3-เหนือเส้น-truck-9-→-ALERT-chromium\\attachments\\rec-00-d45ba33958f504ccb1cf7a56cc571f63437d5b88.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-fa056394da37e9f5af4d",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R4-1 R4 ด้านสั้น 319 → INVALID (รวมชื่อไฟล์หลอก)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4371,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:07.948Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-f49c7--→-INVALID-รวมชื่อไฟล์หลอก--chromium\\attachments\\rec-00-be5948c450aa4eb143855d05e60543704ee1508f.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-710361c97f950d4ca2cb",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R4-2 R4 ด้านสั้น 320 → OK (รวมชื่อไฟล์หลอก)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4240,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:12.321Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-58009-น-320-→-OK-รวมชื่อไฟล์หลอก--chromium\\attachments\\rec-00-d03c81f5bf6be6ddcb32cdf4a8c57dedbf12c56b.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-1809eb2bf7e7c443c220",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R4-3 R4 ด้านสั้น 321 → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3228,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:16.564Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-mock-TC-R4-3-R4-ด้านสั้น-321-→-OK-chromium\\attachments\\rec-00-54892bf00e9f192c598500d2a9e3877baa2636e3.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-ae36398d13ce0d7beca2",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-R4-4 R4 ด้านสั้นเป็นความกว้าง 319 → INVALID",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3592,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:19.795Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-c4245-เป็นความกว้าง-319-→-INVALID-chromium\\attachments\\rec-00-a9dd18e196346c46a98c23cf0873a4570aa2fa43.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-b418f89fc0a94dca787c",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-PRI-1 G7 INVALID ชนะ ALERT (640×319 c2_b0_t8)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3175,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:23.390Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-c7a56-ชนะ-ALERT-640×319-c2-b0-t8--chromium\\attachments\\rec-00-7f4b6bf89e71ac99ceb3dcd9c83dcc200eba4c2c.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-bde88801e119f2f54ce4",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-G7-2 G7 ALERT ชนะ WARN ที่ T ต่ำ (c0_b0_t8)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3119,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:26.567Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-2ef4a-นะ-WARN-ที่-T-ต่ำ-c0-b0-t8--chromium\\attachments\\rec-00-eb6e3cf8a46931137094f627dd2760ca07bb14b6.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-9d8f6ebf71399f0cebc5",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            },
+            {
+              "title": "TC-MOCK-1 ชื่อไฟล์ไม่ตรงรูปแบบ photo.jpg → OK (c5_b0_t0)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3200,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:29.688Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\rules-rules-R1–R4-·-G7-·-m-64949-บบ-photo-jpg-→-OK-c5-b0-t0--chromium\\attachments\\rec-00-1f582ab1799763e69bd598e9d466f98cc5b24fdb.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5947b461d8505a22fe31-21b738b1408ad5124009",
+              "file": "rules.spec.ts",
+              "line": 68,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "system.spec.ts",
+      "file": "system.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "system",
+          "file": "system.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-SYS-1 /api/health และ build-stamp",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4042,
+                      "error": {
+                        "message": "Error: build-stamp format on /login: hw-34a-5rrb19 · AI_MODE=mock · unknown · 2026-12-18T09:56:33.410Z\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m",
+                        "stack": "Error: build-stamp format on /login: hw-34a-5rrb19 · AI_MODE=mock · unknown · 2026-12-18T09:56:33.410Z\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\e2e\\tests\\system.spec.ts:38:54",
+                        "location": {
+                          "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\e2e\\tests\\system.spec.ts",
+                          "column": 54,
+                          "line": 38
+                        },
+                        "snippet": " \u001b[90m 36 |\u001b[39m       \u001b[36mconst\u001b[39m stamp \u001b[33m=\u001b[39m line\u001b[33m.\u001b[39mslice(line\u001b[33m.\u001b[39mindexOf(\u001b[32m': '\u001b[39m) \u001b[33m+\u001b[39m \u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 37 |\u001b[39m       \u001b[36mconst\u001b[39m m \u001b[33m=\u001b[39m stamp\u001b[33m.\u001b[39mmatch(\u001b[33mSTAMP\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 38 |\u001b[39m       expect(m\u001b[33m,\u001b[39m \u001b[32m`build-stamp format on ${line}`\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 39 |\u001b[39m       expect(\u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mabs(\u001b[33mDate\u001b[39m\u001b[33m.\u001b[39mparse(m\u001b[33m!\u001b[39m[\u001b[35m1\u001b[39m]) \u001b[33m-\u001b[39m \u001b[33mDate\u001b[39m\u001b[33m.\u001b[39mnow()))\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m120_000\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 40 |\u001b[39m     }\n \u001b[90m 41 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\e2e\\tests\\system.spec.ts",
+                            "column": 54,
+                            "line": 38
+                          },
+                          "message": "Error: build-stamp format on /login: hw-34a-5rrb19 · AI_MODE=mock · unknown · 2026-12-18T09:56:33.410Z\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m\n\n  36 |       const stamp = line.slice(line.indexOf(': ') + 2);\n  37 |       const m = stamp.match(STAMP);\n> 38 |       expect(m, `build-stamp format on ${line}`).not.toBeNull();\n     |                                                      ^\n  39 |       expect(Math.abs(Date.parse(m![1]) - Date.now())).toBeLessThanOrEqual(120_000);\n  40 |     }\n  41 |   });\n    at D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\e2e\\tests\\system.spec.ts:38:54"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:32.897Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\\attachments\\rec-00-ecfd56cb9af7a71c000d44e8c6ccf0e01c7d6e51.webm"
+                        },
+                        {
+                          "name": "rec-01",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\\attachments\\rec-01-825d7325718b84cdbb5a3e8ce31d008aa7149826.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\e2e\\tests\\system.spec.ts",
+                        "column": 54,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "19fec53437319cd87246-e74d29d8ae07381910bc",
+              "file": "system.spec.ts",
+              "line": 16,
+              "column": 3
+            },
+            {
+              "title": "TC-SYS-2 NGINX ตรวจ API key · API ทดสอบต้องมี key",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4045,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:37.324Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\system-system-TC-SYS-2-NGI-0e13d-I-key-·-API-ทดสอบต้องมี-key-chromium\\attachments\\rec-00-cfecda1703759f6634fa4d539ca6dd9d546831fe.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "19fec53437319cd87246-20bc153ede9c9a6fb9c8",
+              "file": "system.spec.ts",
+              "line": 43,
+              "column": 3
+            },
+            {
+              "title": "TC-LB-1 ชุด 30 ภาพ กระจาย 2 upstream ภายใน 60 วินาที (V15)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6147,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-18T09:56:41.450Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "rec-00",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\system-system-TC-LB-1-ชุด--ec689-stream-ภายใน-60-วินาที-V15--chromium\\attachments\\rec-00-2f27dda1e4b50566b5d8dfc23fc6e88116749ede.webm"
+                        },
+                        {
+                          "name": "rec-01",
+                          "contentType": "video/webm",
+                          "path": "D:\\Project\\track-4-ai-vibe-codeing\\final-homework\\cwn-id34-track-a\\hw\\test\\.work\\test-results\\system-system-TC-LB-1-ชุด--ec689-stream-ภายใน-60-วินาที-V15--chromium\\attachments\\rec-01-e399e1b99178f3be0b7a5fb3afd8c299f57d2a57.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "19fec53437319cd87246-5cc831831631b7358460",
+              "file": "system.spec.ts",
+              "line": 66,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-18T09:46:39.024Z",
+    "duration": 608651.415,
+    "expected": 60,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

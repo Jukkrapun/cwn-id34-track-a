@@ -34,6 +34,9 @@ services:
       BUG_MODE: ${BUG_MODE:-0}
       STUDENT_TAG: ${STUDENT_TAG:-hw-34a-5rrb19}
       VAST_INSTANCE_ID: ${VAST_INSTANCE_ID:-}
+    volumes:
+      # build-stamp reads the short commit from the repository's .git (read-only).
+      - ${GIT_METADATA_DIR:-../../.git}:/app/.git:ro
     depends_on:
       db:
         condition: service_healthy
