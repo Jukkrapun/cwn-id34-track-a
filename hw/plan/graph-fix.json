@@ -1,0 +1,156 @@
+{
+  "goal": "สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง",
+  "defaults": {
+    "difficulty": 1,
+    "timeout": 600
+  },
+  "nodes": [
+    {
+      "id": "B01",
+      "depends_on": [],
+      "difficulty": 2,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 600,
+      "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง\nคุณรับผิดชอบบล็อก B01 (1 ใน 12 บล็อก): โครงโปรเจกต์ Docker Compose, .env.example และ Next.js scaffold\nรายละเอียดงาน: อ้างอิง /workspace/cwn34a/hw/docs/DESIGN.md (ส่วนสถาปัตยกรรมและ 'ข้อกำหนดของเว็บเพื่อการตรวจ' ส่วนที่ 1) และ /workspace/cwn34a/ref/app/docker-compose.yml + .env.example · เว็บต้องเปิดได้ด้วย cp .env.example .env && docker compose up -d --build โดยไม่แก้ไฟล์ใด · mount ./logs ให้ nginx เขียน nginx_access.log · Next.js 15 + TypeScript (output standalone)\nไฟล์ผลที่ต้องเขียน: /workspace/plans/roadcount/app/docker-compose.yml (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/roadcount/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): docker-compose.yml มี service ชื่อ web (127.0.0.1:3430), db, nginx (ไม่ publish พอร์ต 8080 ออก host), mock-ai-0, mock-ai-1 · .env.example มี AI_MODE=mock ENABLE_TEST_API=1 TEST_KEY=hw-test-key BUG_MODE=0 MOCK_DELAY_MS=200 STUDENT_TAG=hw-34a-5rrb19 · มี web/package.json, web/Dockerfile, web/tsconfig.json, web/next.config.mjs และโฟลเดอร์ logs/\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ docker-compose.yml\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+      "account": "cyolo"
+    },
+    {
+      "id": "B02",
+      "depends_on": [],
+      "difficulty": 1,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 600,
+      "type": "image",
+      "account": "cyolo",
+      "path": "/workspace/plans/roadcount/app/web/public/logo.png",
+      "prompt": "โลโก้ RoadCount (PNG). โลโก้สำหรับแถบนำทางเว็บศูนย์ควบคุมจราจร พื้นหลังเรียบ สีไม่เกิน 4 สี (ภาพสำหรับโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง) เงื่อนไขที่ต้องครบ: ไฟล์ PNG สี่เหลี่ยมจัตุรัส โลโก้ RoadCount รูปทางแยกถนนกับรถยนต์ รถบัส รถบรรทุก แบบ flat icon โทนน้ำเงินกับส้ม ไม่มีตัวหนังสือ"
+    },
+    {
+      "id": "B03",
+      "depends_on": [
+        "B01"
+      ],
+      "difficulty": 2,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 600,
+      "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง\nคุณรับผิดชอบบล็อก B03 (1 ใน 12 บล็อก): PostgreSQL schema, migration และ seed บัญชีทดสอบ\nรายละเอียดงาน: อ้างอิง ER ใน /workspace/cwn34a/hw/docs/DESIGN.md และ /workspace/cwn34a/ref/app/web/db/ · ตาราง units, users, sessions, batches, items (status, original_status, seq, attempts, urgent, unit, submitted_at, submit_date ตาม Asia/Bangkok, img_width, img_height, x_upstream, x_request_id, answer jsonb, raw jsonb), overrides (append-only), dispatcher_state (paused, consecutive_urgent, next_seq), upstream_stats · ดัชนีของ Outbox สำหรับ FOR UPDATE SKIP LOCKED\nไฟล์ผลที่ต้องเขียน: /workspace/plans/roadcount/app/web/db/schema.sql (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/roadcount/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): web/db/schema.sql, web/db/migrate.ts, web/db/seed.ts และ web/lib/db.ts ครบทุกตารางตาม ER ใน DESIGN.md · seed หน่วยงาน U1/U2 และ 4 บัญชี (staff1 U1, staff2 U2, reviewer1, admin1 รหัส Hw-test-pass แบบ hash) แบบ idempotent\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/roadcount/app/docker-compose.yml (ผลของ B01: โครงโปรเจกต์ Docker Compose, .env.example และ Next.js scaffold)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ web/db/schema.sql\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+      "account": "cyolo"
+    },
+    {
+      "id": "B05",
+      "depends_on": [
+        "B01"
+      ],
+      "difficulty": 2,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 600,
+      "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง\nคุณรับผิดชอบบล็อก B05 (1 ใน 12 บล็อก): Mock AI (mock-ai-0/1) และ NGINX โหมดจำลอง\nรายละเอียดงาน: อ้างอิง API contract และส่วนที่ 3 ของข้อกำหนดเว็บใน /workspace/cwn34a/hw/docs/DESIGN.md · mock คืน raw.boxes (cls car/bus/truck, conf 0.9, xyxy) conf_threshold และ imgsz รูปแบบเดียวกับฝั่ง GPU · access_log เขียนที่ /var/log/hw/nginx_access.log ซึ่ง mount ออกมาเป็น logs/nginx_access.log · mock-ai/Dockerfile เล็กที่สุด\nไฟล์ผลที่ต้องเขียน: /workspace/plans/roadcount/app/nginx/nginx.conf (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/roadcount/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): nginx/nginx.conf ใช้ least_conn + max_fails=1 fail_timeout=10s + proxy_next_upstream error timeout non_idempotent + client_max_body_size 32m + log_format hw ลงท้าย hw-34a-5rrb19 + X-Request-Id/X-Upstream และ mock-ai/server.py ตอบ POST /v1/detect ด้วย Bearer key ตามชื่อไฟล์ c<car>_b<bus>_t<truck> (ค่าตั้งต้น c5_b0_t0) poison → 500 เสมอ fail2 → 500 เมื่อ X-Attempt ≤ 2 หน่วงตาม MOCK_DELAY_MS\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/roadcount/app/docker-compose.yml (ผลของ B01: โครงโปรเจกต์ Docker Compose, .env.example และ Next.js scaffold)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ nginx/nginx.conf\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+      "account": "cyolo"
+    },
+    {
+      "id": "B09",
+      "depends_on": [
+        "B01"
+      ],
+      "difficulty": 4,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 1500,
+      "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง\nคุณรับผิดชอบบล็อก B09 (1 ใน 12 บล็อก): เตรียมข้อมูล เทรน YOLO11s (≤ 60 นาที) และวัด validation\nรายละเอียดงาน: อ้างอิง /workspace/cwn34a/spec/PROBLEM.md หัวข้อ 2, 3, 6, 10 และ /workspace/cwn34a/spec/README.md (รูปแบบของไฟล์ผล · ค่าที่ได้จาก nonce · ข้อควรระวังบนเครื่องที่เช่า) และ /workspace/cwn34a/ref/lab1 · ไฟล์ผลเขียนลง ~/hw/results/train/ ขณะรัน · Baseline = yolo11s.pt ไม่เทรน นับ COCO 2/5/7 เป็น car/bus/truck ใช้ conf_threshold และ imgsz เดียวกับโมเดลที่เทรน · callback ของ Ultralytics เขียนทุก batch · ซ้อมได้ด้วย --dry-run (1 epoch ข้อมูล 32 ภาพ บน CPU)\nไฟล์ผลที่ต้องเขียน: /workspace/plans/roadcount/app/ai/train/train.py (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/roadcount/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): มี ai/train/prepare_data.py (ดาวน์โหลด Francesco/vehicles-q0x2v เฉพาะ train 2,634 และ validation 458 ห้ามแตะ test · แปลง 12 category → car/bus/truck ตาม class-map · เขียน data.yaml, class-map.json, split.json {id, sha256 ของไฟล์ภาพ}, DATA-CARD.md), ai/train/train.py (seed 808996918 · epochs ไม่ใช้ time= · หยุดก่อน 55 นาที · train-log.csv ทุก optimizer step และ val-log.csv ทุก epoch ด้วย tag hw-34a-5rrb19 · curves.png · train-config.json · model-card.json · best.pt) และ ai/train/eval_val.py (val_predictions.jsonl ของ baseline และ trained + status_agreement/WAPE ตามสูตรของโจทย์ · เลือก conf_threshold จาก validation)\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/roadcount/app/docker-compose.yml (ผลของ B01: โครงโปรเจกต์ Docker Compose, .env.example และ Next.js scaffold)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนได้ทุกไฟล์ใต้ ai/train/ (prepare_data.py, train.py, eval_val.py, rc_common.py, DATA-CARD.md, requirements.txt)\nรอบก่อนหมดเวลา 600 วินาทีระหว่างทำ: ไฟล์ใน ai/train/ บางส่วนเขียนไว้แล้ว ให้อ่านของเดิม ทำให้ครบตามเกณฑ์เสร็จ แล้วตรวจด้วย `python3 -m py_compile` ทุกไฟล์ ห้ามดาวน์โหลด dataset ขนาดเต็มหรือเทรนจริงในเครื่องนี้ (ไม่มี GPU) ทดสอบได้แค่ --dry-run ถ้าใช้เวลาไม่เกิน 3 นาที ถ้าไม่มี ultralytics ให้ตรวจ syntax อย่างเดียวและบอกในคำตอบ\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+      "account": "yolo"
+    },
+    {
+      "id": "B10",
+      "depends_on": [
+        "B01"
+      ],
+      "difficulty": 3,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 600,
+      "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง\nคุณรับผิดชอบบล็อก B10 (1 ใน 12 บล็อก): GPU serving: FastAPI micro-batching, NGINX c1/c2/c3 และ cluster.sh\nรายละเอียดงาน: อ้างอิง /workspace/cwn34a/ref/lb/ (server.py, nginx.conf, cluster.sh), /workspace/cwn34a/ref/lab6 และ API contract ใน /workspace/cwn34a/hw/docs/DESIGN.md · c1 = 1 process GPU0 MAX_BATCH=1 · c2 = 1 process GPU0 micro-batch · c3 = 4 process ต่อ GPU · upstream เป็น 127.0.0.1 เท่านั้น\nไฟล์ผลที่ต้องเขียน: /workspace/plans/roadcount/app/ai/serve/cluster.sh (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/roadcount/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): มี ai/serve/server.py (FastAPI POST /v1/detect + Bearer key · micro-batch MAX_BATCH และรอ 5 ms · คืน raw.boxes ทุกกรอบ conf ≥ 0.10, conf_threshold, imgsz · เลือก weights ด้วย MODEL=baseline|trained), ai/serve/nginx.conf (c3: 8101-8104 + 8201-8204 least_conn + failover + client_max_body_size 32m + log_format hw ลงท้าย hw-34a-5rrb19 ลง /root/hw/results/serving/ · include ไฟล์ key แยกไม่ฝังค่าจริง), nginx_c1.conf, nginx_c2.conf และ ai/serve/cluster.sh (start c1|c2|c3 · stop · kill-gpu1 สำหรับ failover · ตั้ง CUDA_VISIBLE_DEVICES ตามกลุ่ม)\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/roadcount/app/docker-compose.yml (ผลของ B01: โครงโปรเจกต์ Docker Compose, .env.example และ Next.js scaffold)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ ai/serve/cluster.sh\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+      "account": "cyolo"
+    },
+    {
+      "id": "B04",
+      "depends_on": [
+        "B01"
+      ],
+      "difficulty": 3,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 600,
+      "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง\nคุณรับผิดชอบบล็อก B04 (1 ใน 12 บล็อก): กติกา R1-R4, G1-G12, BUG_MODE=1, RBAC และ unit tests\nรายละเอียดงาน: อ้างอิง /workspace/cwn34a/hw/docs/REQUIREMENTS.md (BR), TEST-DATA.md และ BUGS-SECRET.md · R2 ใช้ H*100 > 40*T เมื่อ T ≥ 1 · เทียบทศนิยมด้วยจำนวนเต็มเสมอ · บั๊กใน BUG_MODE=1 ต้องอยู่หลัง flag และไม่มีคอมเมนต์บอกใบ้ · ทดสอบด้วย vitest\nไฟล์ผลที่ต้องเขียน: /workspace/plans/roadcount/app/web/lib/rules.ts (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/roadcount/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): web/lib/rules.ts เป็นที่เดียวของกติกา R1-R4 + G7 (T, H, truck, ด้านสั้น < 320), ตรวจ G1-G3, สูตร Retry-After ของ G6, G8 (code point หลัง trim ≥ 10), G9 ปัดครึ่งขึ้นด้วยจำนวนเต็ม, G10 (< 70.0), CSV G11 และ BUG_MODE=1 ตาม BUGS-SECRET.md พร้อม web/lib/auth.ts, web/lib/access.ts, web/lib/report.ts และ web/tests/rules.test.ts ที่ตรวจทุกค่าขอบใน REQUIREMENTS.md และ TEST-DATA.md ผ่านครบ\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/roadcount/app/docker-compose.yml (ผลของ B01: โครงโปรเจกต์ Docker Compose, .env.example และ Next.js scaffold)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ web/lib/rules.ts\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+      "type": "review",
+      "worker": "yolo",
+      "reviewer": "cyolo",
+      "criteria": "web/lib/rules.ts เป็นที่เดียวของกติกา R1-R4 + G7 (T, H, truck, ด้านสั้น < 320), ตรวจ G1-G3, สูตร Retry-After ของ G6, G8 (code point หลัง trim ≥ 10), G9 ปัดครึ่งขึ้นด้วยจำนวนเต็ม, G10 (< 70.0), CSV G11 และ BUG_MODE=1 ตาม BUGS-SECRET.md พร้อม web/lib/auth.ts, web/lib/access.ts, web/lib/report.ts และ web/tests/rules.test.ts ที่ตรวจทุกค่าขอบใน REQUIREMENTS.md และ TEST-DATA.md ผ่านครบ · ไฟล์ /workspace/plans/roadcount/app/web/lib/rules.ts มีอยู่จริงและตรงโจทย์ (เปิดไฟล์ตรวจเอง)",
+      "max_rounds": 2,
+      "review_difficulty": 3
+    },
+    {
+      "id": "B11",
+      "depends_on": [
+        "B09",
+        "B10"
+      ],
+      "difficulty": 4,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 1500,
+      "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง\nคุณรับผิดชอบบล็อก B11 (1 ใน 12 บล็อก): สคริปต์วัดชุดลับ, loadgen, failover และ Live Training Dashboard\nรายละเอียดงาน: อ้างอิง /workspace/cwn34a/spec/README.md หัวข้อ การวัดคุณภาพบนชุดวัดผลลับ, การวัด Serving, รูปแบบของไฟล์ผล, ขั้นที่ 4 timelapse และ /workspace/cwn34a/ref/lb/loadgen.py · ผู้ใช้ u ส่งครั้งที่ j ด้วย ORDER[(u+j) % len] · บันทึก request_id/x_upstream จาก header ของ NGINX ตามจริง · เวลา UTC ISO 8601 ถึงมิลลิวินาที · ทุกบรรทัดมี tag hw-34a-5rrb19\nไฟล์ผลที่ต้องเขียน: /workspace/plans/roadcount/app/ai/loadgen/loadgen.py (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/roadcount/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): มี ai/eval/eval_hidden.py (ยิงผ่าน http://127.0.0.1:8080 ตาม ORDER จาก nonce 5rrb19hwzoe8 · พร้อมกัน 4 · 1 คำขอต่อรายการ ห้ามส่งซ้ำ → baseline_predictions.jsonl / predictions.jsonl ตาม schema), ai/loadgen/loadgen.py (ladder 1,2,4,8,16,32,48,64,96,128,192,256 · closed-loop · warm-up 10 s + วัด 60 s · หยุดเมื่อไม่ผ่าน SLO p95 ≤ 500 ms และ error < 1% 2 ขั้นติดกัน → loadgen_raw.jsonl · summarize.py → summary.json แบบ nearest-rank), ai/loadgen/failover.py (N_f = max(1, floor(ความจุ c3 × 0.5)) · 90 s · หยุดกลุ่ม GPU1 ที่วินาที 30 → failover_timeline.json) และ dashboard/ (หน้า 1280×720 4 ช่อง + capture.py จับภาพทุก 20 วินาที เบลออีเมล/ยอดเงิน/API key ก่อนจับ)\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/roadcount/app/ai/train/train.py (ผลของ B09: เตรียมข้อมูล เทรน YOLO11s (≤ 60 นาที) และวัด validation)\n- /workspace/plans/roadcount/app/ai/serve/cluster.sh (ผลของ B10: GPU serving: FastAPI micro-batching, NGINX c1/c2/c3 และ cluster.sh)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนได้ทุกไฟล์ใต้ ai/eval/, ai/loadgen/ และ dashboard/ ตามเกณฑ์เสร็จ ตรวจด้วย `python3 -m py_compile` และทดลอง eval_hidden/loadgen กับ mock ถ้าทำได้ภายใน 3 นาที\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+      "account": "yolo"
+    },
+    {
+      "id": "B06",
+      "depends_on": [
+        "B03",
+        "B04",
+        "B05"
+      ],
+      "difficulty": 4,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 900,
+      "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง\nคุณรับผิดชอบบล็อก B06 (1 ใน 12 บล็อก): Outbox Dispatcher (G4 4:1, G5 ลองซ้ำ 3 ครั้ง, R4 ขนาดภาพจริง, telemetry)\nรายละเอียดงาน: อ้างอิงส่วน Outbox/Dispatcher ใน /workspace/cwn34a/hw/docs/DESIGN.md และ /workspace/cwn34a/ref/app/web/dispatcher/ · เรียก NGINX ที่ AI_BASE_URL พร้อม Authorization: Bearer AI_API_KEY (ไม่ส่งถึงเบราว์เซอร์) · timeout 60 วินาที · เริ่มเป็น background loop ใน web container (instrumentation.ts) ไม่เพิ่ม service · ทำงานเหมือนกันทั้ง AI_MODE=mock และ gpu\nไฟล์ผลที่ต้องเขียน: /workspace/plans/roadcount/app/web/dispatcher/index.ts (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/roadcount/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): web/dispatcher/index.ts หยิบงานตาม G4 ด้วย FOR UPDATE SKIP LOCKED กำหนด data-seq ครั้งแรกเท่านั้น ส่งพร้อมกันหลายรายการให้ชุด 30 ภาพเสร็จภายใน 60 วินาที ลองซ้ำตาม G5 ไม่เกิน 3 ครั้งพร้อม header X-Attempt บันทึก X-Request-Id/X-Upstream อัปเดต upstream_stats (up/down/count) เรียก evaluateStatus จาก web/lib/rules.ts และ pause/resume จาก dispatcher_state\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/roadcount/app/web/db/schema.sql (ผลของ B03: PostgreSQL schema, migration และ seed บัญชีทดสอบ)\n- /workspace/plans/roadcount/app/web/lib/rules.ts (ผลของ B04: กติกา R1-R4, G1-G12, BUG_MODE=1, RBAC และ unit tests)\n- /workspace/plans/roadcount/app/nginx/nginx.conf (ผลของ B05: Mock AI (mock-ai-0/1) และ NGINX โหมดจำลอง)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ web/dispatcher/index.ts\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่\nรอบก่อน (run roadcount-20261218-100840) ผู้ตรวจขอแก้ข้อสุดท้ายข้อเดียว: เพิ่ม `redirect: \"manual\"` ใน fetch ที่ส่งไป AI เพื่อให้ HTTP 3xx นับเป็นความล้มเหลวตาม G5 (เดิม 307→500 ทำให้ส่งจริง 6 ครั้ง) ไฟล์ web/dispatcher/index.ts มีอยู่แล้ว ให้แก้จุดนี้และตรวจว่าไม่มีจุดอื่นที่ fetch ตาม redirect โดยไม่นับ attempt",
+      "type": "review",
+      "worker": "yolo",
+      "reviewer": "cyolo",
+      "criteria": "web/dispatcher/index.ts หยิบงานตาม G4 ด้วย FOR UPDATE SKIP LOCKED กำหนด data-seq ครั้งแรกเท่านั้น ส่งพร้อมกันหลายรายการให้ชุด 30 ภาพเสร็จภายใน 60 วินาที ลองซ้ำตาม G5 ไม่เกิน 3 ครั้งพร้อม header X-Attempt บันทึก X-Request-Id/X-Upstream อัปเดต upstream_stats (up/down/count) เรียก evaluateStatus จาก web/lib/rules.ts และ pause/resume จาก dispatcher_state · ไฟล์ /workspace/plans/roadcount/app/web/dispatcher/index.ts มีอยู่จริงและตรงโจทย์ (เปิดไฟล์ตรวจเอง)",
+      "max_rounds": 3,
+      "review_difficulty": 4
+    },
+    {
+      "id": "B07",
+      "depends_on": [
+        "B03",
+        "B04"
+      ],
+      "difficulty": 3,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 600,
+      "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง\nคุณรับผิดชอบบล็อก B07 (1 ใน 12 บล็อก): Next.js API routes (auth, submit, results, override, report, telemetry, test API)\nรายละเอียดงาน: อ้างอิง /workspace/cwn34a/hw/docs/DESIGN.md และ REQUIREMENTS.md · คำขอที่ถูกปฏิเสธไม่บันทึกรายการใด · /api/test/reset ล้างรายการแต่คงบัญชี ตั้ง next_seq=0 และเปิด Dispatcher · เปิด test API เฉพาะ ENABLE_TEST_API=1\nไฟล์ผลที่ต้องเขียน: /workspace/plans/roadcount/app/web/app/api/submit/route.ts (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/roadcount/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): ครบ /api/health ({\"status\":\"ok\"}), /api/auth/login|logout|me, /api/submit (ตรวจ G1-G3 ทั้งชุด · G6 ใต้ pg_advisory_xact_lock ตอบ 429 + Retry-After · อ่านขนาดภาพจริงด้วย magic bytes), /api/results, /api/results/[id]/override (G8), /api/report และ /api/report/csv (G9-G11), /api/telemetry, /api/test/reset และ /api/test/dispatcher (X-Test-Key) · RBAC ตาม G12 ทุก route\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/roadcount/app/web/db/schema.sql (ผลของ B03: PostgreSQL schema, migration และ seed บัญชีทดสอบ)\n- /workspace/plans/roadcount/app/web/lib/rules.ts (ผลของ B04: กติกา R1-R4, G1-G12, BUG_MODE=1, RBAC และ unit tests)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ web/app/api/submit/route.ts\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+      "account": "yolo"
+    },
+    {
+      "id": "B08",
+      "depends_on": [
+        "B02",
+        "B07"
+      ],
+      "difficulty": 3,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 600,
+      "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง\nคุณรับผิดชอบบล็อก B08 (1 ใน 12 บล็อก): หน้าเว็บทุกเส้นทาง พร้อม data-testid และ build-stamp\nรายละเอียดงาน: อ้างอิงส่วนที่ 4 ใน /workspace/cwn34a/hw/docs/DESIGN.md และ /workspace/cwn34a/ref/app/web/app/ · result-row มี data-item data-unit data-urgent data-status data-original-status data-seq data-attempts data-upstream data-request-id · report-row มี data-unit data-ok-rate data-alert data-total data-n-* · upstream-row มี data-upstream data-state data-count · หน้า /results รีเฟรชเองทุก 2 วินาที · ใช้ /logo.png\nไฟล์ผลที่ต้องเขียน: /workspace/plans/roadcount/app/web/app/results/page.tsx (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/roadcount/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): ครบ /login, /submit (submit-files หลายไฟล์ + submit-urgent), /results (หน้าเดียว ≥ 300 แถว ใหม่อยู่บน + กล่องแก้ผล), /report (ค่าเริ่มต้นวันนี้ Asia/Bangkok + CSV), /telemetry และ build-stamp ทุกหน้า · data-testid และ data-* ตรงส่วนที่ 4 ของข้อกำหนดเว็บใน DESIGN.md ทุกตัว · ผู้ไม่มีสิทธิ์ถูกพากลับ /login หรือได้ 403\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/roadcount/app/web/public/logo.png (ผลของ B02: โลโก้ RoadCount (PNG))\n- /workspace/plans/roadcount/app/web/app/api/submit/route.ts (ผลของ B07: Next.js API routes (auth, submit, results, override, report, telemetry, test API))\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ web/app/results/page.tsx\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+      "account": "yolo"
+    },
+    {
+      "id": "B12",
+      "depends_on": [
+        "B06",
+        "B08",
+        "B11"
+      ],
+      "difficulty": 3,
+      "cwd": "/workspace/plans/roadcount/app",
+      "timeout": 2400,
+      "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ RoadCount (แทร็ก A ข้อ 1 · ป้ายเครื่อง hw-34a-5rrb19 · nonce 5rrb19hwzoe8 · SEED 808996918) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/cwn34a/hw/docs/DESIGN.md และชุด AI: เตรียมข้อมูล + เทรน YOLO11s ไม่เกิน 60 นาที, GPU Serving FastAPI Micro-batching (8101-8104 / 8201-8204) + NGINX c1/c2/c3, สคริปต์วัดชุดลับ/loadgen/failover และ Live Training Dashboard · โครงไฟล์ใน app/ = hw/app/ ของ repository ที่ส่ง\nคุณรับผิดชอบบล็อก B12 (1 ใน 12 บล็อก): รวมระบบ รัน Docker Compose โหมดจำลอง และ smoke test\nรายละเอียดงาน: เชื่อม Dispatcher เข้ากับ web container ตรวจทุกไฟล์ใน app/ ให้ครบ แก้จุดที่ประกอบกันไม่ได้ รัน unit tests (vitest) และสคริปต์ smoke test (scripts/smoke.sh) สรุปคำสั่งและผลลง TEST.md\nไฟล์ผลที่ต้องเขียน: /workspace/plans/roadcount/app/TEST.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/roadcount/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): cp .env.example .env && docker compose up -d --build ผ่านจริง · GET http://127.0.0.1:3430/api/health ตอบ 200 {\"status\":\"ok\"} · unit tests ผ่าน · smoke test (login 4 บัญชี, ค่าขอบ R1-R4, ชุด 30 ภาพจบใน 60 s, upstream 2 ตัวใน nginx_access.log, หยุด mock-ai-1 แล้วยังได้ผลครบ) ผ่าน และบันทึกผลใน TEST.md\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/roadcount/app/web/dispatcher/index.ts (ผลของ B06: Outbox Dispatcher (G4 4:1, G5 ลองซ้ำ 3 ครั้ง, R4 ขนาดภาพจริง, telemetry))\n- /workspace/plans/roadcount/app/web/app/results/page.tsx (ผลของ B08: หน้าเว็บทุกเส้นทาง พร้อม data-testid และ build-stamp)\n- /workspace/plans/roadcount/app/ai/loadgen/loadgen.py (ผลของ B11: สคริปต์วัดชุดลับ, loadgen, failover และ Live Training Dashboard)\nบล็อกนี้เป็นบล็อกรวมระบบ/ทดสอบสุดท้าย (รันคนเดียว) แก้ไฟล์ของบล็อกอื่นได้เท่าที่จำเป็นเพื่อรวมและทดสอบ\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่\nสิ่งที่ยังขาดจากกระดาน (board.md) ต้องเติมให้ครบในบล็อกนี้:\n- web/package.json ต้องมี pg, @types/pg, vitest\n- API: /api/health, /api/auth/login|logout|me, /api/batches (re-export POST จาก /api/submit), /api/results, /api/results/[id]/override, /api/report, /api/report/csv, /api/telemetry, /api/test/reset, /api/test/dispatcher\n- หน้า: app/layout.tsx (ห้ามมี build-stamp ซ้ำกับ /results), app/login, app/submit, app/report, app/telemetry และ middleware ตาม web/lib/access.ts\n- web/instrumentation.ts เรียก startDispatcher() · db migrate/seed ตอน start\n- mock-ai/server.py และ mock-ai/Dockerfile (B10 ฝังโค้ดไว้ใน ai/serve/cluster.sh ดึงออกมาใช้ได้)\n- scripts/smoke.sh\nพอร์ต 8080 บนเครื่อง host ถูกใช้แล้ว ห้าม publish 8080 ของ nginx ออก host · ห้ามลบ container/volume ที่ไม่ใช่ของ compose นี้ · ใช้ชื่อ project ของ compose เป็น roadcount34 (docker compose -p roadcount34) · เสร็จแล้วให้ `docker compose -p roadcount34 down` (เก็บ volume ได้)",
+      "account": "cyolo"
+    }
+  ]
+}

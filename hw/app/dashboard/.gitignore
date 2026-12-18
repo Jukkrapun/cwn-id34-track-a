@@ -1,0 +1,3 @@
+# frames and the Vast.ai screenshot go to ~/evidence on the rented machine, not to the repository
+out/
+*storage*state*.json

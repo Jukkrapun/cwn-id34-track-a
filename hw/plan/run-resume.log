@@ -1,0 +1,39 @@
+▶ resume roadcount-20261218-100840: รันใหม่เฉพาะ B09, B11, B06, B12 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ตรวจความพร้อมด้วยการเรียกจริง: cyolo1, yolo1, yolo2
+▶ B09 → yolo2 (opus/xhigh)
+▶ B06#w1 → yolo1 (opus/xhigh)
+✔ B06#w1 ← yolo1 45.9s in=18 out=4545 
+▶ B06#r1 → cyolo1 (gpt-6.3-astra/xhigh)
+✔ B06#r1 ← cyolo1 93.0s in=288024 out=3357 
+✔ B06 APPROVED ในรอบ 1
+✔ B09 ← yolo2 485.6s in=60 out=35627 
+▶ B11 → yolo2 (opus/xhigh)
+⏸ yolo2 หยุดรับงานใหม่: โควตา 90% ≥ เกณฑ์ 80%
+✔ B11 ← yolo2 814.6s in=126 out=87549 
+▶ B12 → cyolo1 (gpt-6.3-astra/high)
+✔ B12 ← cyolo1 686.5s in=5372556 out=22305 
+
+## สรุป run roadcount-20261218-100840
+run directory: /workspace/.agent-team/roadcount-20261218-100840
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| B01 | cyolo1 | gpt-6.3-astra/medium | 50.8 | 117685 | 1420 | ok |
+| B02 | cyolo1 | gpt-6.3-astra/low | 74.0 | 150224 | 946 | ok (PNG ตรวจ signature แล้ว: /workspace/plans/roadcount/app/web/public/logo.png) |
+| B03 | cyolo1 | gpt-6.3-astra/medium | 134.6 | 283879 | 3710 | ok |
+| B05 | cyolo1 | gpt-6.3-astra/medium | 78.1 | 174235 | 1112 | ok |
+| B09 | yolo2 | opus/xhigh | 485.6 | 174 | 36807 | ok |
+| B10 | cyolo1 | gpt-6.3-astra/high | 195.8 | 449037 | 7023 | ok |
+| B04 | cyolo1,yolo1 | gpt-6.3-astra/high,opus/high | 569.0 | 504278 | 45192 | ok (APPROVED รอบ 2 โดย cyolo1) |
+| B11 | yolo2 | opus/xhigh | 814.6 | 126 | 87549 | ok |
+| B06 | cyolo1,yolo1,yolo2 | gpt-6.3-astra/xhigh,opus/xhigh | 138.9 | 924081 | 106733 | ok (APPROVED รอบ 1 โดย cyolo1) |
+| B07 | yolo2 | opus/high | 248.1 | 26 | 12967 | ok |
+| B08 | yolo1 | opus/high | 170.0 | 26 | 18702 | ok |
+| B12 | cyolo1 | gpt-6.3-astra/high | 686.5 | 5372556 | 22305 | ok |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | session 2% · week 12% (ข้อมูล 2026-12-18 10:07) |
+| yolo1 | session 36% · week 68% (ข้อมูล 2026-12-18 11:34) |
+| yolo2 | session 90% · week 63% (ข้อมูล 2026-12-18 11:55) |

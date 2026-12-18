@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>RoadCount · Live Training Dashboard · hw-34a-5rrb19</title>
+<style>
+  /* dark-only page (timelapse frames): reference dark palette, validated on #1a1a19 */
+  :root {
+    color-scheme: dark;
+    --page: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+    --grid: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,0.10);
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70;            /* blue · orange · aqua */
+    --good: #0ca30c; --warning: #fab219; --critical: #d03b3b;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; background: var(--page); color: var(--ink);
+    font: 13px/1.35 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Thai", sans-serif; }
+  .num { font-variant-numeric: tabular-nums; }
+  header { height: 44px; display: flex; align-items: center; gap: 18px; padding: 0 14px; border-bottom: 1px solid var(--ring); }
+  header h1 { font-size: 15px; margin: 0; font-weight: 600; }
+  header .meta { color: var(--ink-2); display: flex; gap: 16px; }
+  header .meta b { color: var(--ink); font-weight: 600; }
+  header .clock { margin-left: auto; font-size: 18px; font-weight: 600; }
+  .phase { padding: 2px 8px; border-radius: 4px; background: var(--axis); color: var(--ink); font-weight: 600; }
+  main { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 8px; padding: 8px; height: 676px; }
+  section { background: var(--surface); border: 1px solid var(--ring); border-radius: 8px; padding: 10px 12px; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+  section h2 { margin: 0 0 6px; font-size: 13px; font-weight: 600; display: flex; gap: 8px; align-items: baseline; }
+  section h2 small { color: var(--muted); font-weight: 400; margin-left: auto; }
+  .warn { color: var(--ink); } .warn::before { content: "⚠ "; color: var(--critical); }
+  /* panel 1 */
+  #vastbox { flex: 1; display: flex; align-items: center; justify-content: center; background: #111; border-radius: 4px; overflow: hidden; }
+  #vast { max-width: 100%; max-height: 100%; object-fit: contain; display: none; }
+  #vastnone { color: var(--muted); }
+  /* panel 2 */
+  .gpu { margin: 4px 0 10px; }
+  .gpu .name { display: flex; gap: 10px; color: var(--ink-2); margin-bottom: 4px; }
+  .gpu .name b { color: var(--ink); }
+  .meter { display: grid; grid-template-columns: 74px 1fr 120px; gap: 10px; align-items: center; margin: 5px 0; color: var(--ink-2); }
+  .track { height: 14px; background: var(--grid); border-radius: 4px; overflow: hidden; }
+  .fill { height: 100%; background: var(--s1); border-radius: 4px; transition: width .4s; }
+  .meter .v { color: var(--ink); text-align: right; }
+  /* panel 3 */
+  .charts { flex: 1; display: grid; grid-template-columns: 1.6fr 1fr; gap: 10px; min-height: 0; }
+  .chart { display: flex; flex-direction: column; min-height: 0; }
+  .chart .t { color: var(--ink-2); font-size: 12px; display: flex; gap: 12px; align-items: center; }
+  .key { display: inline-flex; align-items: center; gap: 5px; }
+  .key i { width: 14px; height: 2px; border-radius: 1px; display: inline-block; }
+  canvas { flex: 1; width: 100%; min-height: 0; }
+  .readout { color: var(--ink-2); display: flex; gap: 14px; margin-top: 4px; }
+  .readout b { color: var(--ink); font-weight: 600; }
+  #tip { position: absolute; pointer-events: none; background: #262624; border: 1px solid var(--ring); border-radius: 4px; padding: 4px 8px; display: none; font-size: 12px; z-index: 2; }
+  /* panel 4 */
+  .ev { margin: 2px 0 8px; }
+  .ev .row1 { display: flex; gap: 12px; align-items: baseline; }
+  .ev .row1 .file { font-weight: 600; }
+  .ev .row1 .cnt { margin-left: auto; font-size: 15px; font-weight: 600; }
+  .ev .row1 .err { color: var(--ink-2); min-width: 78px; text-align: right; }
+  .ev .track { height: 10px; margin: 4px 0; }
+  .ups { display: grid; grid-template-columns: repeat(8, 1fr); gap: 2px; align-items: end; height: 46px; }
+  .up { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; font-size: 11px; color: var(--muted); }
+  .up .bar { width: 60%; border-radius: 4px 4px 0 0; min-height: 0; }
+  .up .c { color: var(--ink-2); }
+  .legend { display: flex; gap: 14px; color: var(--ink-2); font-size: 12px; }
+  .sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; margin-right: 5px; vertical-align: -1px; }
+  #banner { display: none; color: var(--ink); }
+</style>
+</head>
+<body>
+<header>
+  <h1>RoadCount · Live Training Dashboard</h1>
+  <div class="meta">
+    <span>tag <b>hw-34a-5rrb19</b></span>
+    <span>nonce <b id="nonce">5rrb19hwzoe8</b></span>
+    <span>evidence <b id="sha" class="num">—</b></span>
+    <span>phase <span id="phase" class="phase">—</span></span>
+    <span id="banner" class="warn">agent unreachable</span>
+  </div>
+  <div class="clock num" id="clock" data-testid="utc-clock">—</div>
+</header>
+<main>
+  <section id="p1">
+    <h2>1 · Vast.ai Instances <small id="vastts">no capture yet</small></h2>
+    <div id="vastbox"><img id="vast" alt="Vast.ai Instances page, email, balance and API key blurred"><span id="vastnone">waiting for capture.py</span></div>
+  </section>
+  <section id="p2">
+    <h2>2 · nvidia-smi <small id="gputs">—</small></h2>
+    <div id="gpus"></div>
+  </section>
+  <section id="p3">
+    <h2>3 · Training <small id="trainmeta">—</small></h2>
+    <div class="charts">
+      <div class="chart">
+        <div class="t">Loss by optimizer step
+          <span class="key"><i style="background:var(--s1)"></i>train loss</span>
+          <span class="key"><i style="background:var(--s2)"></i>val loss</span></div>
+        <canvas id="loss"></canvas>
+      </div>
+      <div class="chart">
+        <div class="t">Validation mAP50 by epoch</div>
+        <canvas id="metric"></canvas>
+      </div>
+    </div>
+    <div class="readout num" id="readout"></div>
+  </section>
+  <section id="p4">
+    <h2>4 · Eval progress <small class="legend"><span><span class="sw" style="background:var(--s1)"></span>GPU 0 · 81xx</span><span><span class="sw" style="background:var(--s2)"></span>GPU 1 · 82xx</span></small></h2>
+    <div id="evals"></div>
+  </section>
+</main>
+<div id="tip" class="num"></div>
+<script>
+const UPS = ["8101","8102","8103","8104","8201","8202","8203","8204"];
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const $ = id => document.getElementById(id);
+const fmt = (x, d = 3) => x == null || isNaN(x) ? "—" : Number(x).toFixed(d);
+let last = null, lossGeom = null;
+
+function tick() {
+  const d = new Date().toISOString();
+  $("clock").textContent = d.slice(0, 10) + " " + d.slice(11, 19) + " UTC";
+}
+setInterval(tick, 250); tick();
+
+function setupCanvas(c) {
+  const r = c.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+  c.width = Math.max(1, Math.round(r.width * dpr)); c.height = Math.max(1, Math.round(r.height * dpr));
+  const g = c.getContext("2d"); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, r.width, r.height);
+  return [g, r.width, r.height];
+}
+
+function niceTicks(lo, hi, n) {
+  if (!(hi > lo)) { hi = lo + 1; }
+  const step0 = (hi - lo) / n, p = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 5, 10].map(m => m * p).find(s => s >= step0);
+  const ticks = [], top = Math.ceil(hi / step - 1e-9) * step;   // last tick at or above the data max
+  for (let v = Math.floor(lo / step) * step; v <= top + step * 1e-6; v += step) ticks.push(+v.toFixed(10));
+  return ticks;
+}
+
+// one y-axis per chart (no dual axis): loss chart and mAP50 chart are separate
+function lineChart(canvas, series, opt) {
+  const [g, W, H] = setupCanvas(canvas);
+  const pad = { l: 44, r: 54, t: 8, b: 22 };
+  const pts = series.flatMap(s => s.points);
+  if (!pts.length) { g.fillStyle = css("--muted"); g.font = "12px system-ui"; g.fillText(opt.empty, pad.l, H / 2); return null; }
+  let x0 = opt.xmin ?? Math.min(...pts.map(p => p[0])), x1 = Math.max(...pts.map(p => p[0]));
+  if (x1 <= x0) x1 = x0 + 1;
+  let y0 = opt.ymin ?? Math.min(...pts.map(p => p[1])), y1 = opt.ymax ?? Math.max(...pts.map(p => p[1]));
+  const yt = niceTicks(Math.min(y0, opt.ymin ?? y0), y1, 4); y0 = yt[0]; y1 = yt[yt.length - 1];
+  const X = v => pad.l + (v - x0) / (x1 - x0) * (W - pad.l - pad.r);
+  const Y = v => pad.t + (1 - (v - y0) / (y1 - y0 || 1)) * (H - pad.t - pad.b);
+  g.font = "11px system-ui"; g.textBaseline = "middle";
+  for (const v of yt) {                                   // recessive grid + labels
+    g.strokeStyle = css("--grid"); g.lineWidth = 1; g.beginPath(); g.moveTo(pad.l, Y(v)); g.lineTo(W - pad.r, Y(v)); g.stroke();
+    g.fillStyle = css("--muted"); g.textAlign = "right"; g.fillText(+v.toFixed(3), pad.l - 6, Y(v));
+  }
+  g.strokeStyle = css("--axis"); g.beginPath(); g.moveTo(pad.l, H - pad.b); g.lineTo(W - pad.r, H - pad.b); g.stroke();
+  g.textAlign = "center"; g.fillStyle = css("--muted");
+  for (const v of niceTicks(x0, x1, 4)) if (v >= x0 && v <= x1) g.fillText(v, X(v), H - pad.b + 11);
+  const used = [];
+  for (const s of series) {
+    if (!s.points.length) continue;
+    g.strokeStyle = s.color; g.lineWidth = 2; g.lineJoin = "round"; g.beginPath();
+    s.points.forEach((p, i) => i ? g.lineTo(X(p[0]), Y(p[1])) : g.moveTo(X(p[0]), Y(p[1]))); g.stroke();
+    if (s.markers) for (const p of s.points) {             // >= 8 px markers with a surface ring
+      g.beginPath(); g.arc(X(p[0]), Y(p[1]), 4, 0, 7); g.fillStyle = s.color; g.fill();
+      g.lineWidth = 2; g.strokeStyle = css("--surface"); g.stroke();
+    }
+    const e = s.points[s.points.length - 1];                // direct label at the last point, ink not series color
+    let ly = Y(e[1]);
+    for (const u of used) if (Math.abs(u - ly) < 13) ly = u + (ly >= u ? 13 : -13);   // no label collisions
+    used.push(ly);
+    g.fillStyle = css("--ink"); g.textAlign = "left"; g.fillText(fmt(e[1], opt.digits ?? 3), X(e[0]) + 6, ly);
+  }
+  return { X, Y, x0, x1, pad, W, H, series };
+}
+
+function hover(ev) {
+  const tip = $("tip");
+  if (!lossGeom) { tip.style.display = "none"; return; }
+  const c = $("loss"), r = c.getBoundingClientRect(), mx = ev.clientX - r.left;
+  const { X, x0, x1, pad, W, series } = lossGeom;
+  const xv = x0 + (mx - pad.l) / (W - pad.l - pad.r) * (x1 - x0);
+  const lines = [`step ${Math.round(xv)}`];
+  for (const s of series) {
+    if (!s.points.length) continue;
+    const p = s.points.reduce((a, b) => Math.abs(b[0] - xv) < Math.abs(a[0] - xv) ? b : a);
+    lines.push(`${s.name}: ${fmt(p[1], 4)} (step ${p[0]})`);
+  }
+  tip.innerHTML = lines.join("<br>"); tip.style.display = "block";
+  tip.style.left = Math.min(ev.clientX + 12, 1280 - 220) + "px"; tip.style.top = (ev.clientY + 12) + "px";
+}
+$("loss").addEventListener("mousemove", hover);
+$("loss").addEventListener("mouseleave", () => $("tip").style.display = "none");
+
+function drawTrain(s) {
+  const tr = s.train || { points: [], last: {} }, val = s.val || [];
+  const vl = val.filter(v => v.val_loss != null).map(v => [v.step, v.val_loss]);
+  const vm = val.filter(v => v.val_metric != null).map(v => [v.epoch, v.val_metric]);
+  lossGeom = lineChart($("loss"), [
+    { name: "train loss", color: css("--s1"), points: tr.points || [] },
+    { name: "val loss", color: css("--s2"), points: vl, markers: true }], { empty: "waiting for train-log.csv" });
+  lineChart($("metric"), [{ name: "mAP50", color: css("--s3"), points: vm, markers: true }],
+    { empty: "waiting for val-log.csv", ymin: 0, digits: 3 });
+  const L = tr.last || {};
+  let elapsed = "—";
+  const dt = (Date.parse(L.ts_utc) - Date.parse(tr.first_ts)) / 60000;
+  if (isFinite(dt)) elapsed = dt.toFixed(1) + " min";
+  const best = vm.length ? Math.max(...vm.map(p => p[1])) : null;
+  $("readout").innerHTML = `<span>step <b>${L.step ?? "—"}</b></span><span>epoch <b>${L.epoch ?? "—"}</b></span>` +
+    `<span>train loss <b>${fmt(L.train_loss, 4)}</b></span><span>lr <b>${L.lr ? Number(L.lr).toExponential(2) : "—"}</b></span>` +
+    `<span>best mAP50 <b>${fmt(best, 3)}</b></span><span>train time <b>${elapsed}</b> / 60</span>`;
+  $("trainmeta").textContent = tr.steps ? `${tr.steps} steps · ${val.length} epochs` : "—";
+}
+
+function drawGpus(s) {
+  const g = s.gpu || {}, box = $("gpus");
+  $("gputs").textContent = g.ts_utc ? "sampled " + g.ts_utc.slice(11, 19) + " UTC · every 2 s" : "—";
+  if (!g.gpus || !g.gpus.length) { box.innerHTML = `<div class="warn">${g.error || "no GPU data"}</div>`; return; }
+  box.innerHTML = g.gpus.map(x => {
+    const u = x.util ?? 0, m = x.mem_total ? 100 * x.mem_used / x.mem_total : 0;
+    return `<div class="gpu"><div class="name"><b>GPU ${x.index}</b><span>${x.name}</span>
+      <span class="num" style="margin-left:auto">${fmt(x.temp, 0)} °C · ${fmt(x.power, 0)} W</span></div>
+      <div class="meter"><span>util</span><div class="track"><div class="fill" style="width:${u}%"></div></div><span class="v num">${fmt(u, 0)} %</span></div>
+      <div class="meter"><span>memory</span><div class="track"><div class="fill" style="width:${m.toFixed(1)}%"></div></div>
+        <span class="v num">${fmt(x.mem_used / 1024, 1)} / ${fmt(x.mem_total / 1024, 1)} GiB</span></div></div>`;
+  }).join("");
+}
+
+function drawEval(s) {
+  const ev = s.eval || {}, rows = [
+    ["predictions.jsonl", "trained · hidden 200"], ["baseline_predictions.jsonl", "baseline · hidden 200"],
+    ["val_predictions.jsonl", "M3 validation (both models)"]];
+  $("evals").innerHTML = rows.map(([f, label]) => {
+    const e = ev[f] || { answered: 0, total: 0, errors: 0, upstreams: {} };
+    const pct = e.total ? Math.min(100, 100 * e.answered / e.total) : 0;
+    const ups = e.upstreams || {}, max = Math.max(1, ...UPS.map(p => ups["127.0.0.1:" + p] || 0));
+    const other = Object.entries(ups).filter(([k]) => !UPS.some(p => k === "127.0.0.1:" + p)).reduce((a, [, v]) => a + v, 0);
+    const err = e.errors ? `<span class="err warn num">errors ${e.errors}</span>` : `<span class="err num">errors 0</span>`;
+    return `<div class="ev"><div class="row1"><span class="file">${f}</span><span style="color:var(--muted)">${label}</span>
+        <span class="cnt num">${e.answered} / ${e.total}</span>${err}</div>
+      <div class="track"><div class="fill" style="width:${pct.toFixed(1)}%"></div></div>
+      <div class="ups">${UPS.map(p => { const v = ups["127.0.0.1:" + p] || 0;
+        return `<div class="up"><span class="c num">${v}</span><div class="bar" style="height:${(22 * v / max).toFixed(1)}px;background:${p[1] === "1" ? "var(--s1)" : "var(--s2)"}"></div><span>${p}</span></div>`; }).join("")}</div>
+      ${other ? `<div style="color:var(--muted);font-size:11px">no upstream / other: ${other}</div>` : ""}</div>`;
+  }).join("");
+}
+
+function drawVast() {
+  fetch("/vast.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(m => {
+    if (!m || !m.captured_utc) return;
+    const img = $("vast");
+    if (img.dataset.ts !== m.captured_utc) {
+      img.src = "/vast.jpg?t=" + encodeURIComponent(m.captured_utc); img.dataset.ts = m.captured_utc;
+      img.style.display = "block"; $("vastnone").style.display = "none";
+    }
+    $("vastts").textContent = "captured " + m.captured_utc.slice(11, 19) + " UTC · email, balance, API key blurred";
+  }).catch(() => {});
+}
+
+async function poll() {
+  try {
+    const s = await (await fetch("/state?t=" + Date.now())).json();
+    $("banner").style.display = s.error ? "inline" : "none";
+    if (!s.error) {
+      last = s;
+      $("phase").textContent = s.phase || "—";
+      $("sha").textContent = s.evidence_sha || "—";
+      drawGpus(s); drawTrain(s); drawEval(s);
+    }
+  } catch (e) { $("banner").style.display = "inline"; }
+  drawVast();
+  document.body.dataset.ready = "1";
+}
+poll(); setInterval(poll, 2000);
+window.addEventListener("resize", () => last && drawTrain(last));
+</script>
+</body>
+</html>

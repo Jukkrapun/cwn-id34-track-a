@@ -1,0 +1,11 @@
+# ai/train (prepare_data.py · train.py · eval_val.py) · tested with --dry-run on CPU with these versions
+# On the rented GPU keep the torch of the image pytorch/pytorch:<ver>-cuda12.x-cudnn9-runtime (do not reinstall it)
+# and run `apt-get install -y libgl1 libglib2.0-0` if `import cv2` fails.
+ultralytics==8.4.245
+huggingface_hub==2.8.0
+pyarrow==26.0.1
+PyYAML==6.0.5
+pillow==13.0.0
+matplotlib==3.11.2
+numpy==2.5.5
+requests==2.34.2

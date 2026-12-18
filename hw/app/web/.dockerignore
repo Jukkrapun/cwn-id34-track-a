@@ -1,0 +1,5 @@
+node_modules
+.next
+.vite
+*.tsbuildinfo
+.env*

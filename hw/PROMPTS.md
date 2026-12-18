@@ -28,3 +28,26 @@ Files and grading targets (must fully satisfy rows A1, A2a, A2b, A2c, A3a, A3b, 
 
 Be precise; no placeholder text. When done, report the file list with line counts and any spec ambiguities you resolved.
 ```
+
+## ระยะ B · B1–B3 (18 ธ.ค. 2569)
+
+### พรอมต์ของผู้ใช้
+- "เริ่มระยะ B"
+- "ผม switch user yolo2 เป็นคนละบัญชีเสร็จแล้วครับ"
+- (หลังรอบแรกจบ 8/12) "รันซ้ำ B09 B06 B11 B12 เลยครับ"
+
+### คำสั่งที่ session หลักรัน
+- `dagplan.py doctor` → `dag roadcount` → `plan roadcount` (โควตาจริงของ yolo1/yolo2/cyolo1) → `export roadcount` → `run roadcount --detach`
+  - prompt ของทุกบล็อกอยู่ใน `hw/plan/graph.json` ซึ่งสร้างจาก `hw/plan/blocks.json`
+- รอบแรก run_id `roadcount-20261218-100840` (`hw/plan/run.log`): B09 timeout, B06 ไม่ได้ APPROVED ใน 2 รอบ, B11/B12 ถูกบล็อก
+- resume: `team.py run /workspace/plans/roadcount/graph-fix.json --resume roadcount-20261218-100840` (`hw/plan/run-resume.log`)
+  - `graph-fix.json` แก้จาก `graph.json` เฉพาะ 4 บล็อกที่ล้ม:
+    - B09: timeout 1500 วินาที · เขียนได้ทั้ง `ai/train/` · ห้ามเทรนจริงหรือดาวน์โหลด dataset เต็ม
+    - B06: `max_rounds` 3 · timeout 900 วินาที · ส่งข้อเสนอสุดท้ายของผู้ตรวจ (`redirect: "manual"`) เข้า prompt
+    - B11: timeout 1500 วินาที · เขียนได้ทั้ง `ai/eval/`, `ai/loadgen/`, `dashboard/`
+    - B12: timeout 2400 วินาที · ให้รายการส่วนที่ขาดจาก `board.md` · บังคับ compose project `roadcount34` · ห้าม publish พอร์ต 8080
+- `dagplan.py report roadcount` → `hw/plan/REPORT.md`, `gantt-actual.png`, `compare.png`, `calib.json`
+
+### คำตอบ
+- คำตอบของแต่ละบล็อกอยู่ที่ `hw/agent-team/roadcount-20261218-100840/out/*.md`
+- กระดานกลางอยู่ที่ `board.md` และ ledger อยู่ที่ `ledger.jsonl`

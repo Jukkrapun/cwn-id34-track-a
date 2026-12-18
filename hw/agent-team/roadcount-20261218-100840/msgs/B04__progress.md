@@ -1,0 +1,2 @@
+- 10:1x B04: อ่านเอกสารครบ กำลังเขียน web/lib/rules.ts + auth/access/report + tests/rules.test.ts
+- 10:16 B04: เสร็จ · rules.ts/access.ts/auth.ts/report.ts + tests/rules.test.ts · vitest 97/97 ผ่าน (BUG_MODE=0 และเคส BUG_MODE=1)
