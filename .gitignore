@@ -1,0 +1,28 @@
+# secrets — never commit
+.env
+.env.*
+!.env.example
+*storage-state*.json
+*storageState*.json
+auth/
+github_pat_*
+
+# T0 hidden eval inputs (commit only hw/results/quality/manifest.csv)
+hidden_eval/
+*.zip
+
+# model weights go to the hw-final Release, not git
+hw/results/train/weights/
+*.pt
+*.safetensors
+adapter.tar.gz
+
+# build / deps
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.venv/
+hw/app/logs/*.log
+playwright-report/
+test-results/
