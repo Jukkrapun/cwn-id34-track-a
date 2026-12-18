@@ -4,97 +4,67 @@ fixtures ok: 626 files in D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-
 
 Running 61 tests using 1 worker
 
-  ok  1 [chromium] › tests\access.spec.ts:26:3 › login and G12 permissions › TC-LOGIN-1 ล็อกอินครบ 4 บัญชี (4.3s)
+  ok  1 [chromium] › tests\access.spec.ts:26:3 › login and G12 permissions › TC-LOGIN-1 ล็อกอินครบ 4 บัญชี (4.0s)
   ok  2 [chromium] › tests\access.spec.ts:42:3 › login and G12 permissions › TC-LOGIN-2 รหัสผิด · ผู้ใช้ไม่มีอยู่ · ยังไม่ล็อกอิน (2.8s)
-  ok  3 [chromium] › tests\access.spec.ts:74:3 › login and G12 permissions › TC-G12-1 staff2 ไม่เห็นงานของ U1 (5.3s)
-  ok  4 [chromium] › tests\access.spec.ts:94:3 › login and G12 permissions › TC-G12-2 admin1 ส่งงาน ดูผล แก้ผล ดูรายงานไม่ได้ (5.0s)
-  ok  5 [chromium] › tests\access.spec.ts:121:3 › login and G12 permissions › TC-G12-3 staff1 เปิด /telemetry /report และแก้ผลไม่ได้ (5.2s)
-  ok  6 [chromium] › tests\access.spec.ts:151:3 › login and G12 permissions › TC-G12-4 reviewer1 เห็นทุกหน่วยงาน · ส่งงานไม่ได้ (5.8s)
-  ok  7 [chromium] › tests\batch-validation.spec.ts:13:3 › G1 · G2 · G3 batch validation › TC-G1-1 ชุด 0 ภาพ (หน้าเว็บและ API) → 400 (4.0s)
-  ok  8 [chromium] › tests\batch-validation.spec.ts:32:3 › G1 · G2 · G3 batch validation › TC-G1-2 ชุด 29 และ 30 ภาพ · /results ≥ 300 แถวหน้าเดียว ใหม่อยู่บน (20.5s)
+  ok  3 [chromium] › tests\access.spec.ts:74:3 › login and G12 permissions › TC-G12-1 staff2 ไม่เห็นงานของ U1 (5.8s)
+  ok  4 [chromium] › tests\access.spec.ts:94:3 › login and G12 permissions › TC-G12-2 admin1 ส่งงาน ดูผล แก้ผล ดูรายงานไม่ได้ (5.5s)
+  ok  5 [chromium] › tests\access.spec.ts:121:3 › login and G12 permissions › TC-G12-3 staff1 เปิด /telemetry /report และแก้ผลไม่ได้ (5.6s)
+  ok  6 [chromium] › tests\access.spec.ts:151:3 › login and G12 permissions › TC-G12-4 reviewer1 เห็นทุกหน่วยงาน · ส่งงานไม่ได้ (8.8s)
+  ok  7 [chromium] › tests\batch-validation.spec.ts:13:3 › G1 · G2 · G3 batch validation › TC-G1-1 ชุด 0 ภาพ (หน้าเว็บและ API) → 400 (4.1s)
+  ok  8 [chromium] › tests\batch-validation.spec.ts:32:3 › G1 · G2 · G3 batch validation › TC-G1-2 ชุด 29 และ 30 ภาพ · /results ≥ 300 แถวหน้าเดียว ใหม่อยู่บน (20.9s)
   ok  9 [chromium] › tests\batch-validation.spec.ts:59:3 › G1 · G2 · G3 batch validation › TC-G1-3 ชุด 31 ภาพ → ปฏิเสธทั้งชุด (3.2s)
-  ok 10 [chromium] › tests\batch-validation.spec.ts:69:3 › G1 · G2 · G3 batch validation › TC-G2-1 ไฟล์ 5,242,879 และ 5,242,880 ไบต์ → รับ (3.5s)
+  ok 10 [chromium] › tests\batch-validation.spec.ts:69:3 › G1 · G2 · G3 batch validation › TC-G2-1 ไฟล์ 5,242,879 และ 5,242,880 ไบต์ → รับ (3.6s)
   ok 11 [chromium] › tests\batch-validation.spec.ts:81:3 › G1 · G2 · G3 batch validation › TC-G2-2 ไฟล์ 5,242,881 ไบต์ → ปฏิเสธทั้งชุด (3.3s)
-  ok 12 [chromium] › tests\batch-validation.spec.ts:90:3 › G1 · G2 · G3 batch validation › TC-G2-3 ชนิดไฟล์ผิด (ข้อความ .jpg และ GIF) → ปฏิเสธ (3.4s)
-  ok 13 [chromium] › tests\batch-validation.spec.ts:106:3 › G1 · G2 · G3 batch validation › TC-G3-1 ชุดด่วน 4 และ 5 ภาพ → รับ data-urgent=true (4.4s)
-  ok 14 [chromium] › tests\batch-validation.spec.ts:118:3 › G1 · G2 · G3 batch validation › TC-G3-2 ชุดด่วน 6 ภาพ → ปฏิเสธทั้งชุด (3.1s)
-  ok 15 [chromium] › tests\capacity.spec.ts:28:3 › G6 capacity › TC-G6-1 P นับ QUEUED+PROCESSING ทุกหน่วยงาน · 199 รับ · 201 ปฏิเสธทั้งชุด · 200 รับ (28.0s)
-  ok 16 [chromium] › tests\capacity.spec.ts:83:3 › G6 capacity › TC-G6-2 P+n = 201 · 208 · 209 → 429 + Retry-After (8.9s)
-  ok 17 [chromium] › tests\capacity.spec.ts:110:3 › G6 capacity › TC-G6-3 ชุดด่วนยังรับเมื่อ P = 200 (16.6s)
-  ok 18 [chromium] › tests\capacity.spec.ts:136:3 › G6 capacity › TC-G6-4 งานด่วนที่ค้างไม่ถูกนับใน P (11.5s)
-  ok 19 [chromium] › tests\contract.spec.ts:57:3 › model API contract › TC-CONTRACT-1 สัญญา API ของบริการโมเดลผ่าน NGINX และ answer คำนวณซ้ำจาก raw ได้ (7.3s)
-  ok 20 [chromium] › tests\dispatcher.spec.ts:20:3 › G4 · G5 dispatcher › TC-G4-1 ลำดับ 4:1 ปกติ 10 + ด่วน 5+5 (V9) · ลำดับแสดงตามเวลารับ (7.5s)
-  ok 21 [chromium] › tests\dispatcher.spec.ts:43:3 › G4 · G5 dispatcher › TC-G4-2 ด่วนติดกัน 3→ด่วน · 4→ปกติ · ปกติหมด→ด่วนต่อได้ (5.6s)
-  ok 22 [chromium] › tests\dispatcher.spec.ts:55:3 › G4 · G5 dispatcher › TC-G4-3 ไม่มีปกติรอ ด่วนติดกันไม่จำกัด (5.0s)
-  ok 23 [chromium] › tests\dispatcher.spec.ts:68:3 › G4 · G5 dispatcher › TC-G5-1 fail2 สำเร็จครั้งที่ 3 (4.7s)
-  ok 24 [chromium] › tests\dispatcher.spec.ts:86:3 › G4 · G5 dispatcher › TC-G5-2 poison ล้มเหลว 3 ครั้ง → ERROR ไม่มีครั้งที่ 4 · ส่งใหม่ได้ (11.5s)
+  ok 12 [chromium] › tests\batch-validation.spec.ts:90:3 › G1 · G2 · G3 batch validation › TC-G2-3 ชนิดไฟล์ผิด (ข้อความ .jpg และ GIF) → ปฏิเสธ (3.3s)
+  ok 13 [chromium] › tests\batch-validation.spec.ts:106:3 › G1 · G2 · G3 batch validation › TC-G3-1 ชุดด่วน 4 และ 5 ภาพ → รับ data-urgent=true (4.1s)
+  ok 14 [chromium] › tests\batch-validation.spec.ts:118:3 › G1 · G2 · G3 batch validation › TC-G3-2 ชุดด่วน 6 ภาพ → ปฏิเสธทั้งชุด (3.3s)
+  ok 15 [chromium] › tests\capacity.spec.ts:28:3 › G6 capacity › TC-G6-1 P นับ QUEUED+PROCESSING ทุกหน่วยงาน · 199 รับ · 201 ปฏิเสธทั้งชุด · 200 รับ (28.2s)
+  ok 16 [chromium] › tests\capacity.spec.ts:83:3 › G6 capacity › TC-G6-2 P+n = 201 · 208 · 209 → 429 + Retry-After (9.3s)
+  ok 17 [chromium] › tests\capacity.spec.ts:110:3 › G6 capacity › TC-G6-3 ชุดด่วนยังรับเมื่อ P = 200 (18.0s)
+  ok 18 [chromium] › tests\capacity.spec.ts:136:3 › G6 capacity › TC-G6-4 งานด่วนที่ค้างไม่ถูกนับใน P (12.3s)
+  ok 19 [chromium] › tests\contract.spec.ts:57:3 › model API contract › TC-CONTRACT-1 สัญญา API ของบริการโมเดลผ่าน NGINX และ answer คำนวณซ้ำจาก raw ได้ (7.6s)
+  ok 20 [chromium] › tests\dispatcher.spec.ts:20:3 › G4 · G5 dispatcher › TC-G4-1 ลำดับ 4:1 ปกติ 10 + ด่วน 5+5 (V9) · ลำดับแสดงตามเวลารับ (7.7s)
+  ok 21 [chromium] › tests\dispatcher.spec.ts:43:3 › G4 · G5 dispatcher › TC-G4-2 ด่วนติดกัน 3→ด่วน · 4→ปกติ · ปกติหมด→ด่วนต่อได้ (5.9s)
+  ok 22 [chromium] › tests\dispatcher.spec.ts:55:3 › G4 · G5 dispatcher › TC-G4-3 ไม่มีปกติรอ ด่วนติดกันไม่จำกัด (5.4s)
+  ok 23 [chromium] › tests\dispatcher.spec.ts:68:3 › G4 · G5 dispatcher › TC-G5-1 fail2 สำเร็จครั้งที่ 3 (4.9s)
+  ok 24 [chromium] › tests\dispatcher.spec.ts:86:3 › G4 · G5 dispatcher › TC-G5-2 poison ล้มเหลว 3 ครั้ง → ERROR ไม่มีครั้งที่ 4 · ส่งใหม่ได้ (12.8s)
   ok 25 [chromium] › tests\dispatcher.spec.ts:112:3 › G4 · G5 dispatcher › TC-G5-3 ไม่ได้คำตอบภายใน 60 วินาที (ใต้เส้น · เกินเส้น) (3.9m)
-  ok 26 [chromium] › tests\failover.spec.ts:11:3 › failover › TC-FO-1 หยุด mock-ai-1 แล้วงานยังสำเร็จ (V16) และกลับมาได้ (32.2s)
-  ok 27 [chromium] › tests\override.spec.ts:32:3 › G8 override › TC-G8-1 เหตุผล 9 ตัวอักษร (รวมช่องว่างหัวท้าย) → ปฏิเสธ (6.6s)
-  ok 28 [chromium] › tests\override.spec.ts:49:3 › G8 override › TC-G8-2 เหตุผล 10 ตัวอักษร · เก็บสถานะเดิม ผู้แก้ เวลา (5.2s)
-  ok 29 [chromium] › tests\override.spec.ts:65:3 › G8 override › TC-G8-3 เหตุผล 11 ตัวอักษร · แก้ซ้ำได้ · ประวัติครบ (6.5s)
+  ok 26 [chromium] › tests\failover.spec.ts:11:3 › failover › TC-FO-1 หยุด mock-ai-1 แล้วงานยังสำเร็จ (V16) และกลับมาได้ (32.4s)
+  ok 27 [chromium] › tests\override.spec.ts:32:3 › G8 override › TC-G8-1 เหตุผล 9 ตัวอักษร (รวมช่องว่างหัวท้าย) → ปฏิเสธ (6.8s)
+  ok 28 [chromium] › tests\override.spec.ts:49:3 › G8 override › TC-G8-2 เหตุผล 10 ตัวอักษร · เก็บสถานะเดิม ผู้แก้ เวลา (5.4s)
+  ok 29 [chromium] › tests\override.spec.ts:65:3 › G8 override › TC-G8-3 เหตุผล 11 ตัวอักษร · แก้ซ้ำได้ · ประวัติครบ (6.7s)
   ok 30 [chromium] › tests\override.spec.ts:79:3 › G8 override › TC-G8-4 เหตุผลภาษาไทย 10 code point → รับ (4.9s)
-  ok 31 [chromium] › tests\report.spec.ts:38:3 › G9 · G10 · G11 report › TC-G10-1 อัตรา 69.9 → แดง (6.7s)
+  ok 31 [chromium] › tests\report.spec.ts:38:3 › G9 · G10 · G11 report › TC-G10-1 อัตรา 69.9 → แดง (6.8s)
   ok 32 [chromium] › tests\report.spec.ts:47:3 › G9 · G10 · G11 report › TC-G10-2 อัตรา 70.0 → ไม่แดง (ลงตัว และ 69.95 ปัดขึ้น) (14.1s)
-  ok 33 [chromium] › tests\report.spec.ts:61:3 › G9 · G10 · G11 report › TC-G10-3 อัตรา 70.1 → ไม่แดง (6.1s)
-  ok 34 [chromium] › tests\report.spec.ts:70:3 › G9 · G10 · G11 report › TC-G9-1 ไม่นับ INVALID และ ERROR · วันตามเวลาส่ง Asia/Bangkok (7.7s)
-  ok 35 [chromium] › tests\report.spec.ts:94:3 › G9 · G10 · G11 report › TC-G9-2 ตัวหาร 0 → NA (4.6s)
-  ok 36 [chromium] › tests\report.spec.ts:103:3 › G9 · G10 · G11 report › TC-G9-3 ปัดครึ่งขึ้น 6.25 → 6.3 (4.1s)
-  ok 37 [chromium] › tests\report.spec.ts:112:3 › G9 · G10 · G11 report › TC-G9-4 อัตราเปลี่ยนตามการแก้ผล (5.8s)
-  ok 38 [chromium] › tests\report.spec.ts:125:3 › G9 · G10 · G11 report › TC-G11-1 CSV คอลัมน์และตัวเลขตรงกับ report-row (6.2s)
+  ok 33 [chromium] › tests\report.spec.ts:61:3 › G9 · G10 · G11 report › TC-G10-3 อัตรา 70.1 → ไม่แดง (6.2s)
+  ok 34 [chromium] › tests\report.spec.ts:70:3 › G9 · G10 · G11 report › TC-G9-1 ไม่นับ INVALID และ ERROR · วันตามเวลาส่ง Asia/Bangkok (7.8s)
+  ok 35 [chromium] › tests\report.spec.ts:94:3 › G9 · G10 · G11 report › TC-G9-2 ตัวหาร 0 → NA (4.7s)
+  ok 36 [chromium] › tests\report.spec.ts:103:3 › G9 · G10 · G11 report › TC-G9-3 ปัดครึ่งขึ้น 6.25 → 6.3 (3.7s)
+  ok 37 [chromium] › tests\report.spec.ts:112:3 › G9 · G10 · G11 report › TC-G9-4 อัตราเปลี่ยนตามการแก้ผล (6.5s)
+  ok 38 [chromium] › tests\report.spec.ts:125:3 › G9 · G10 · G11 report › TC-G11-1 CSV คอลัมน์และตัวเลขตรงกับ report-row (6.3s)
   ok 39 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R1-1 R1 ใต้เส้น T=16 (c15) → OK (3.3s)
-  ok 40 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R1-2 R1 เท่าเส้น T=16 → WARN (3.2s)
-  ok 41 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R1-3 R1 เหนือเส้น T=17 → WARN (3.4s)
-  ok 42 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R1-4 R1 ใต้เส้น T=30 → WARN (3.1s)
+  ok 40 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R1-2 R1 เท่าเส้น T=16 → WARN (3.3s)
+  ok 41 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R1-3 R1 เหนือเส้น T=17 → WARN (3.2s)
+  ok 42 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R1-4 R1 ใต้เส้น T=30 → WARN (3.2s)
   ok 43 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R1-5 R1 เท่าเส้น T=31 → ALERT (3.2s)
-  ok 44 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R1-6 R1 เหนือเส้น T=32 → ALERT (3.1s)
+  ok 44 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R1-6 R1 เหนือเส้น T=32 → ALERT (3.2s)
   ok 45 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R2-1 R2 ใต้เส้น 30% → OK (3.3s)
-  ok 46 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R2-2 R2 เท่าเส้น 40% → OK (3.4s)
+  ok 46 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R2-2 R2 เท่าเส้น 40% → OK (3.2s)
   ok 47 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R2-3 R2 เหนือเส้น 50% → WARN (3.2s)
   ok 48 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R2-4 R2 เงื่อนไข T≥1 (T=0 → OK · T=1 → WARN) (4.0s)
-  ok 49 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R3-1 R3 ใต้เส้น truck=7 → WARN (3.1s)
-  ok 50 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R3-2 R3 เท่าเส้น truck=8 → ALERT (3.1s)
-  ok 51 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R3-3 R3 เหนือเส้น truck=9 → ALERT (3.1s)
-  ok 52 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R4-1 R4 ด้านสั้น 319 → INVALID (รวมชื่อไฟล์หลอก) (4.4s)
-  ok 53 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R4-2 R4 ด้านสั้น 320 → OK (รวมชื่อไฟล์หลอก) (4.2s)
+  ok 49 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R3-1 R3 ใต้เส้น truck=7 → WARN (3.2s)
+  ok 50 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R3-2 R3 เท่าเส้น truck=8 → ALERT (3.2s)
+  ok 51 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R3-3 R3 เหนือเส้น truck=9 → ALERT (3.2s)
+  ok 52 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R4-1 R4 ด้านสั้น 319 → INVALID (รวมชื่อไฟล์หลอก) (4.5s)
+  ok 53 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R4-2 R4 ด้านสั้น 320 → OK (รวมชื่อไฟล์หลอก) (4.4s)
   ok 54 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R4-3 R4 ด้านสั้น 321 → OK (3.2s)
-  ok 55 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R4-4 R4 ด้านสั้นเป็นความกว้าง 319 → INVALID (3.6s)
-  ok 56 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-PRI-1 G7 INVALID ชนะ ALERT (640×319 c2_b0_t8) (3.2s)
-  ok 57 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-G7-2 G7 ALERT ชนะ WARN ที่ T ต่ำ (c0_b0_t8) (3.1s)
-  ok 58 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-MOCK-1 ชื่อไฟล์ไม่ตรงรูปแบบ photo.jpg → OK (c5_b0_t0) (3.2s)
-  x  59 [chromium] › tests\system.spec.ts:16:3 › system › TC-SYS-1 /api/health และ build-stamp (4.0s)
+  ok 55 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-R4-4 R4 ด้านสั้นเป็นความกว้าง 319 → INVALID (3.7s)
+  ok 56 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-PRI-1 G7 INVALID ชนะ ALERT (640×319 c2_b0_t8) (3.3s)
+  ok 57 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-G7-2 G7 ALERT ชนะ WARN ที่ T ต่ำ (c0_b0_t8) (3.2s)
+  ok 58 [chromium] › tests\rules.spec.ts:68:5 › rules R1–R4 · G7 · mock › TC-MOCK-1 ชื่อไฟล์ไม่ตรงรูปแบบ photo.jpg → OK (c5_b0_t0) (3.3s)
+  ok 59 [chromium] › tests\system.spec.ts:16:3 › system › TC-SYS-1 /api/health และ build-stamp (4.3s)
   ok 60 [chromium] › tests\system.spec.ts:43:3 › system › TC-SYS-2 NGINX ตรวจ API key · API ทดสอบต้องมี key (4.0s)
-  ok 61 [chromium] › tests\system.spec.ts:66:3 › system › TC-LB-1 ชุด 30 ภาพ กระจาย 2 upstream ภายใน 60 วินาที (V15) (6.1s)
+  ok 61 [chromium] › tests\system.spec.ts:66:3 › system › TC-LB-1 ชุด 30 ภาพ กระจาย 2 upstream ภายใน 60 วินาที (V15) (6.2s)
 
-
-  1) [chromium] › tests\system.spec.ts:16:3 › system › TC-SYS-1 /api/health และ build-stamp ────────
-
-    Error: build-stamp format on /login: hw-34a-5rrb19 · AI_MODE=mock · unknown · 2026-12-18T09:56:33.410Z
-
-    expect(received).not.toBeNull()
-
-    Received: null
-
-      36 |       const stamp = line.slice(line.indexOf(': ') + 2);
-      37 |       const m = stamp.match(STAMP);
-    > 38 |       expect(m, `build-stamp format on ${line}`).not.toBeNull();
-         |                                                      ^
-      39 |       expect(Math.abs(Date.parse(m![1]) - Date.now())).toBeLessThanOrEqual(120_000);
-      40 |     }
-      41 |   });
-        at D:\Project\track-4-ai-vibe-codeing\final-homework\cwn-id34-track-a\hw\test\e2e\tests\system.spec.ts:38:54
-
-    attachment #1: rec-00 (video/webm) ─────────────────────────────────────────────────────────────
-    ..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\attachments\rec-00-ecfd56cb9af7a71c000d44e8c6ccf0e01c7d6e51.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: rec-01 (video/webm) ─────────────────────────────────────────────────────────────
-    ..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\attachments\rec-01-825d7325718b84cdbb5a3e8ce31d008aa7149826.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\.work\test-results\system-system-TC-SYS-1-api-health-และ-build-stamp-chromium\error-context.md
-
-  1 failed
-    [chromium] › tests\system.spec.ts:16:3 › system › TC-SYS-1 /api/health และ build-stamp ─────────
-  60 passed (10.1m)
-exit=1
+  61 passed (10.4m)
+exit=0
