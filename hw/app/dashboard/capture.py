@@ -124,7 +124,7 @@ def phase_of(page_url):
 def capture_vast(vast, args):
     """Reload the Instances page, blur, verify, screenshot -> out/vast.jpg. Returns a status string."""
     try:
-        vast.reload(wait_until="domcontentloaded", timeout=30_000)
+        vast.reload(wait_until="domcontentloaded", timeout=10_000)  # keep the 20 s frame cadence (K15 +-5 s)
         vast.wait_for_timeout(args.vast_settle_ms)
         n = vast.evaluate(BLUR_JS)
         vast.wait_for_timeout(150)

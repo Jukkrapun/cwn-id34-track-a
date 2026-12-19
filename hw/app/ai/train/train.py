@@ -60,7 +60,10 @@ def dry_run_data(data_yaml, out_dir):
             d = out_dir / sub / split
             d.mkdir(parents=True, exist_ok=True)
             for p in items:
-                (d / p.name).symlink_to(p)
+                try:
+                    (d / p.name).symlink_to(p)
+                except OSError:  # Windows without symlink privilege (local rehearsal)
+                    shutil.copy2(p, d / p.name)
     truth = read_json(src / "truth.json")
     if truth:
         keep = {s: {p.stem: truth[s][p.stem] for p in (out_dir / "images" / s).iterdir()} for s in ("train", "val")}

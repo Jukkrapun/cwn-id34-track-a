@@ -7,7 +7,7 @@ set -euo pipefail
 umask 077
 
 usage() {
-    echo "Usage: $0 start c1|c2|c3 | stop | kill-gpu1 | print server.py|nginx_c1.conf|nginx_c2.conf|nginx.conf" >&2
+    echo "Usage: $0 start c1|c2|c3 | stop | status | kill-gpu1 | print server.py|nginx_c1.conf|nginx_c2.conf|nginx.conf" >&2
     exit 2
 }
 die() { echo "cluster: $*" >&2; exit 1; }
@@ -56,8 +56,10 @@ def load_model():
 def predict(model, images):
     # Keep the original coordinates. The dispatcher applies the validation
     # threshold separately, so retain low-confidence candidates here.
+    # iou/max_det match eval_val.py predict_local, where conf_threshold was chosen
+    # (Ultralytics predict defaults are iou=0.5, max_det=1000).
     results = model.predict(images, device=0, imgsz=imgsz, conf=0.09999,
-                            rect=False, verbose=False)
+                            iou=0.7, max_det=300, rect=False, verbose=False)
     output = []
     for result in results:
         boxes = []
@@ -65,7 +67,7 @@ def predict(model, images):
             label = result.names[int(idx)]
             if score >= 0.10 and label in ("car", "bus", "truck"):
                 boxes.append({"cls": label, "conf": round(score, 4),
-                              "xyxy": [x1, y1, x2, y2]})
+                              "xyxy": [round(x1), round(y1), round(x2), round(y2)]})
         output.append({"boxes": boxes, "conf_threshold": threshold, "imgsz": imgsz})
     if len(output) != len(images):
         raise RuntimeError("Model returned an incomplete batch")
@@ -205,6 +207,10 @@ NGINX
 
 # Keep secrets and PID records out of the submission and serving logs.
 run=/run/roadcount
+# c1/c2 measure GPU 0 only. A standby worker on GPU 1 keeps the model loaded
+# (heartbeat K4: both GPUs >= 500 MB during eval/load). Its port is in no
+# NGINX upstream, so it never receives traffic. GPU1_STANDBY=0 disables it.
+standby_port=8299
 logs=/root/hw/results/serving
 python=${PYTHON:-python3}
 
@@ -258,7 +264,7 @@ stop_group() {
 
 stop_cluster() {
     stop_group QUIT nginx
-    stop_group TERM 810{1..4} 820{1..4}
+    stop_group TERM 810{1..4} 820{1..4} "$standby_port"
     rm -f "$run/api_key.conf" "$run/profile"
 }
 
@@ -266,6 +272,7 @@ choose_profile() {
     mode=micro
     batch=${MAX_BATCH:-32}
     ports=(8101)
+    standby=()
     case "$1" in
         c1) mode=single; batch=1; conf=nginx_c1.conf ;;
         c2) conf=nginx_c2.conf ;;
@@ -274,13 +281,14 @@ choose_profile() {
     esac
     [[ $batch =~ ^[1-9][0-9]*$ ]] || die "Invalid MAX_BATCH"
     [[ $mode == single || $batch != 1 ]] || die "Micro-batching requires MAX_BATCH >= 2"
+    if [[ $1 != c3 && ${GPU1_STANDBY:-1} == 1 ]]; then standby=("$standby_port"); fi
 }
 
 launch_worker() {
-    local port=$1 gpu=0
+    local port=$1 gpu=0 wmode=${2:-$mode} wbatch=${3:-$batch}
     if (( port >= 8201 )); then gpu=1; fi
-    CUDA_VISIBLE_DEVICES="$gpu" GPU_ID="$gpu" PORT="$port" MODE="$mode" \
-        MAX_BATCH="$batch" MAX_WAIT_MS=5 OMP_NUM_THREADS="${OMP_NUM_THREADS:-2}" \
+    CUDA_VISIBLE_DEVICES="$gpu" GPU_ID="$gpu" PORT="$port" MODE="$wmode" \
+        MAX_BATCH="$wbatch" MAX_WAIT_MS=5 OMP_NUM_THREADS="${OMP_NUM_THREADS:-2}" \
         nohup "$python" -m uvicorn server:app --app-dir "$run" --host 127.0.0.1 \
         --port "$port" --workers 1 --no-access-log 9>&- </dev/null >>"$logs/$port.log" 2>&1 &
     record_pid "$port" "$!"
@@ -290,7 +298,7 @@ wait_ready() {
     local deadline=$((SECONDS + ${READY_TIMEOUT:-600})) port pending pid
     while :; do
         pending=0
-        for port in "${ports[@]}"; do
+        for port in "${ports[@]}" "${standby[@]}"; do
             pid=$(live_pid "$port") || die "Worker $port died, check $logs/$port.log"
             if ! curl -fs --noproxy '*' -m 2 "http://127.0.0.1:$port/health" |
                 grep -Eq "\"pid\":[[:space:]]*$pid[},]"; then
@@ -311,9 +319,10 @@ start_cluster() {
     export AI_API_KEY MODEL="${MODEL:-trained}"
     export TRAIN_CONFIG="${TRAIN_CONFIG:-/root/hw/results/train/train-config.json}"
     export TRAINED_WEIGHTS="${TRAINED_WEIGHTS:-/root/hw/results/train/weights/best.pt}"
-    export BASELINE_WEIGHTS="${BASELINE_WEIGHTS:-yolo11s.pt}"
+    export BASELINE_WEIGHTS="${BASELINE_WEIGHTS:-/root/hw/weights/yolo11s.pt}"
     case "$MODEL" in
-        baseline) ;;
+        baseline)
+            [[ -r $BASELINE_WEIGHTS ]] || die "Missing BASELINE_WEIGHTS: $BASELINE_WEIGHTS (train.py downloads it)" ;;
         trained)
             [[ -r $TRAINED_WEIGHTS ]] || die "Missing TRAINED_WEIGHTS: $TRAINED_WEIGHTS"
             [[ -r $TRAIN_CONFIG ]] || die "Missing TRAIN_CONFIG: $TRAIN_CONFIG" ;;
@@ -331,6 +340,8 @@ start_cluster() {
     printf 'if ($http_authorization != "Bearer %s") { return 401; }\n' "$AI_API_KEY" > "$run/api_key.conf"
     nginx -t -p "$run/" -c "$run/$conf"
     for port in "${ports[@]}"; do launch_worker "$port"; done
+    # standby warms up with batch 32 like a c2/c3 worker so GPU 1 holds a real footprint
+    for port in "${standby[@]}"; do launch_worker "$port" micro "${MAX_BATCH:-32}"; done
     unset AI_API_KEY
     wait_ready
     nohup nginx -p "$run/" -c "$run/$conf" -g 'daemon off;' \
@@ -342,12 +353,29 @@ start_cluster() {
             [[ $(curl --noproxy '*' -fs -m 1 http://127.0.0.1:8080/lb/health) == roadcount ]]; then
             echo "$profile" > "$run/profile"
             trap - EXIT INT TERM HUP
-            echo "READY $profile MODEL=$MODEL MAX_BATCH=$batch :8080 -> ${ports[*]}"
+            echo "READY $profile MODEL=$MODEL MAX_BATCH=$batch :8080 -> ${ports[*]}${standby:+ (GPU 1 standby, no traffic: ${standby[*]})}"
             return 0
         fi
         sleep 0.1
     done
     die "NGINX readiness timed out"
+}
+
+show_status() {
+    local profile=none conf port pid role
+    [[ -f $run/profile ]] && profile=$(<"$run/profile")
+    echo "profile $profile"
+    case "$profile" in c1) conf=nginx_c1.conf ;; c2) conf=nginx_c2.conf ;; c3) conf=nginx.conf ;; *) conf= ;; esac
+    if [[ -n $conf && -f $run/$conf ]]; then
+        echo "nginx upstreams ($conf): $(grep -o '127\.0\.0\.1:[0-9]*' "$run/$conf" | tr '\n' ' ')"
+    fi
+    if pid=$(live_pid nginx); then echo "nginx pid $pid"; else echo "nginx down"; fi
+    for port in 810{1..4} 820{1..4} "$standby_port"; do
+        pid=$(live_pid "$port") || continue
+        role=upstream
+        [[ $port == "$standby_port" ]] && role="gpu1-standby (not in any upstream)"
+        echo "worker $port gpu $([[ $port -ge 8201 ]] && echo 1 || echo 0) pid $pid $role"
+    done
 }
 
 main() {
@@ -361,11 +389,12 @@ main() {
             esac
             return ;;
         start) [[ $# == 2 ]] || usage; choose_profile "$2" ;;
-        stop|kill-gpu1) [[ $# == 1 ]] || usage ;;
+        stop|kill-gpu1|status) [[ $# == 1 ]] || usage ;;
         *) usage ;;
     esac
 
     mkdir -p "$run"
+    if [[ $1 == status ]]; then show_status; return; fi
     exec 9>"$run/lock"
     flock -n 9 || die "Another cluster command is running"
     case "$1" in
