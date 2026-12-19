@@ -101,9 +101,14 @@ umask 077; echo "AI_API_KEY=$(openssl rand -hex 24)" > ~/hw/api_key.env
 ## 5 · `train` (≤ 60 นาที · script บังคับเอง)
 
 ```bash
-echo train > ~/hw/PHASE
-cd ~/hw/app && tmux new -d -s train 'python3 ai/train/train.py --budget-min 50 --cache ram 2>&1 | tee ~/train.log'
+cd ~/hw/app && setsid nohup bash ai/train/run_train.sh > ~/run_train.out 2>&1 < /dev/null &
+#   run_train.sh: echo train -> train.py --budget-min 50 --cache ram -> echo eval (อัตโนมัติ)
+#   watchdog เปลี่ยน PHASE เป็น eval ที่นาทีที่ 58 ถ้ายังเป็น train · ผลอยู่ใน ~/run_train.status (TRAIN_OK / TRAIN_FAILED)
+#   ผู้ควบคุมต้องเฝ้าทุก ≤ 10 นาที (รอบที่ 1 ช่วง train ค้าง 115 นาทีเพราะไม่มีขั้นนี้)
 ```
+
+- **รอบที่ 2: เลือก checkpoint ด้วย `status_agreement`** (`select_ckpt.py`): `train.py` เก็บ checkpoint ทุก epoch (`--save-period 1` ใน `~/hw/runs/` นอก `results/`) · หลังเทรนวัดบน validation 458 ภาพ เริ่มจาก fitness `best.pt` แล้วไล่ epoch ล่าสุดลงไปถึง epoch 10 · แต่ละตัวมี conf sweep ของตัวเอง · หยุดวัดที่นาทีที่ `budget + 4` (= 54) · ผลอยู่ใน `results/train/checkpoint-sweep.json` · ล้ม → ใช้ fitness `best.pt` อัตโนมัติ
+- ถ้า `TRAIN_FAILED`: แก้แล้วรัน `python3 ai/train/train.py --resume ... && echo eval > ~/hw/PHASE` (ห้าม `echo train` ใหม่ · ห้ามรัน `run_train.sh` ซ้ำ เพราะต้องการ PHASE = setup)
 
 - `--budget-min 50`: หยุดก่อน epoch ที่คาดว่าจะเกิน 50 นาทีนับจากเริ่ม script (ซ้อมแล้ว: `stopped_by_time_guard=true`) · เหลือเวลาให้ final val + เลือก `conf_threshold` (`eval_val.select` บน validation) + `model-card.json` + เปลี่ยน phase · ค่าตั้งต้น 55 ชิดเพดานเกินไป
 - เปิด dashboard ตามหัวข้อ 9 ก่อนสั่งเทรน (timelapse ทุก 20 วินาที)
@@ -181,6 +186,7 @@ bash ai/serve/cluster.sh stop
 ```
 
 - **K4 (GPU ทั้ง 2 ใบต้องใช้หน่วยความจำ ≥ 500 MB ในช่วง `eval` และ `load`)**: ตอน `start c1` และ `start c2` สคริปต์เปิด worker สำรองบน GPU 1 ที่พอร์ต `8299` ให้โหลดโมเดลค้างไว้ (warm-up ด้วย batch 32) · พอร์ตนี้ไม่อยู่ใน upstream ของ `nginx_c1.conf` / `nginx_c2.conf` จึงไม่ได้รับคำขอของ loadgen เลย (ซ้อมแล้ว: 0 บรรทัดใน `nginx_access.log`) · ตอน `start c3` worker สำรองถูกปิด และ `kill-gpu1` ทำงานกับ 8201–8204 ตามเดิม · ปิด worker สำรองได้ด้วย `GPU1_STANDBY=0` (ไม่แนะนำ)
+- **รอบที่ 2 · GPU 0 ช่วง c1:** worker warm-up ด้วย batch `max(MAX_BATCH, 8)` (`WARM_BATCH`) ให้ GPU 0 ถือหน่วยความจำ ≥ 500 MB (รอบที่ 1 ได้ 492 MiB) · หลัง `start c1` ตรวจ `nvidia-smi --query-gpu=index,memory.used --format=csv` ทั้ง 2 ใบ ≥ 500 MiB **ก่อน** `echo load` · ถ้ายังไม่ถึง: `WARM_BATCH=32` แล้ว start ใหม่
 - ตรวจทุกครั้งหลัง `start`: `bash ai/serve/cluster.sh status` ต้องเห็น `nginx upstreams` ตามแบบ (c1/c2 = `127.0.0.1:8101` เท่านั้น · c3 = 8 พอร์ต) และ c1/c2 มีบรรทัด `worker 8299 gpu 1 ... gpu1-standby (not in any upstream)` · `nvidia-smi` ต้องเห็นหน่วยความจำของ GPU 1 ≥ 500 MB
 - บันทึกใน `SERVING.md` ว่า c1/c2 มี worker สำรองบน GPU 1 ที่ไม่รับงาน (ค่าที่วัดของ c1/c2 มาจาก 8101 บน GPU 0 อย่างเดียว)
 - ห้ามรัน `loadgen.py` ซ้ำโดยไม่ตั้งใจ: รอบที่ 2 ได้ `run=2` และ `hw_checker` ใช้ `run=1`

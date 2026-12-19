@@ -267,6 +267,12 @@ def main():
     ap.add_argument("--resume", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-select-conf", action="store_true", help="skip eval_val.select at the end")
+    ap.add_argument("--save-period", type=int, default=1, help="keep epoch checkpoints for --select-checkpoint status")
+    ap.add_argument("--select-checkpoint", default="status", choices=["status", "fitness"],
+                    help="status: highest status_agreement on validation (select_ckpt.py) · fitness: Ultralytics best.pt")
+    ap.add_argument("--select-min-epoch", type=int, default=10, help="ignore epoch checkpoints before this epoch")
+    ap.add_argument("--select-deadline-min", type=float,
+                    help="stop scoring checkpoints this many minutes after the first start (default budget + 4)")
     args = ap.parse_args()
 
     t0 = time.time()
@@ -307,7 +313,8 @@ def main():
         keep_epochs(results / "train-log.csv", TRAIN_COLS, done)
         keep_epochs(results / "val-log.csv", VAL_COLS, done)
     else:
-        for f in ("train-log.csv", "val-log.csv", "curves.png", "model-card.json", "conf-sweep.json"):
+        for f in ("train-log.csv", "val-log.csv", "curves.png", "model-card.json", "conf-sweep.json",
+                  "checkpoint-sweep.json"):
             (results / f).unlink(missing_ok=True)
         shutil.rmtree(run_dir, ignore_errors=True)
         gpu = torch.cuda.get_device_name(int(args.device.split(",")[0])) if args.device != "cpu" else "cpu"
@@ -336,7 +343,8 @@ def main():
         model.train(data=str(data), epochs=args.epochs, imgsz=args.imgsz, batch=args.batch, nbs=args.batch,
                     optimizer=args.optimizer, lr0=args.lr0, seed=SEED, deterministic=True, patience=args.patience,
                     workers=args.workers, cache=False if args.cache == "false" else args.cache, device=args.device,
-                    project=str(runs), name=args.name, exist_ok=True, val=True, plots=not args.dry_run)
+                    project=str(runs), name=args.name, exist_ok=True, val=True, plots=not args.dry_run,
+                    save_period=args.save_period)
     train_seconds = mon.train_seconds()
     trainer = model.trainer
     save_dir = Path(trainer.save_dir) if trainer is not None else run_dir
@@ -345,14 +353,33 @@ def main():
         best = save_dir / "weights" / "last.pt"
     wdir = results / "weights"
     wdir.mkdir(exist_ok=True)
-    shutil.copy2(best, wdir / "best.pt")
+    chosen, chosen_label, chosen_row = best, "fitness_best", None
+    if args.select_checkpoint == "status":
+        try:
+            import select_ckpt
+            deadline_min = args.select_deadline_min if args.select_deadline_min is not None else args.budget_min + 4
+            chosen, chosen_label, chosen_row = select_ckpt.select(
+                save_dir / "weights", best, data, results, args.imgsz, args.device, t0 + deadline_min * 60,
+                min_epoch=1 if args.dry_run else args.select_min_epoch)
+        except Exception as e:  # never lose the run: fall back to the fitness best.pt
+            print(f"[train] checkpoint selection failed ({e}); using fitness best.pt", flush=True)
+            chosen, chosen_label, chosen_row = best, "fitness_best", None
+    if chosen_label == "fitness_best":
+        shutil.copy2(best, wdir / "best.pt")
+    else:  # epoch checkpoints still carry the optimizer: strip it like Ultralytics does for best.pt
+        from ultralytics.utils.torch_utils import strip_optimizer
+        strip_optimizer(chosen, str(wdir / "best.pt"))
     epochs_done = last_value(results / "val-log.csv", "epoch")
     mon.save_state()
 
     cfg = read_json(cfg_path, {}) or {}
     cfg.update({"epochs_completed": epochs_done, "stopped_by_time_guard": mon.stopped_by_budget,
-                "selected_checkpoint": f"weights/best.pt (epoch {mon.best_epoch}, best Ultralytics fitness "
-                                       f"0.1*mAP50 + 0.9*mAP50-95 on validation)",
+                "selected_checkpoint": (
+                    f"weights/best.pt = {chosen_label} · highest status_agreement on validation "
+                    f"({chosen_row['status_agreement']}) · checkpoint-sweep.json" if chosen_row else
+                    f"weights/best.pt (epoch {mon.best_epoch}, best Ultralytics fitness 0.1*mAP50 + 0.9*mAP50-95 "
+                    f"on validation)"),
+                "checkpoint_selection": args.select_checkpoint,
                 "best_epoch": mon.best_epoch, "finished_utc": utc_now(), "train_seconds": round(train_seconds, 1)})
     write_json(cfg_path, cfg)
     try:
@@ -370,6 +397,7 @@ def main():
     files = [{"name": p.name, "sha256": sha256_file(p), "bytes": p.stat().st_size} for p in sorted(wdir.glob("*.pt"))]
     write_json(results / "model-card.json", {
         "tag": TAG, "base_model": BASE_MODEL, "train_seconds": round(train_seconds, 1), "best_epoch": mon.best_epoch,
+        "selected_checkpoint": chosen_label,
         "files": files, "best_val_mAP50": mon.best_map50, "method": "finetune", "seed": SEED, "image_size": args.imgsz,
         "conf_threshold": (read_json(cfg_path, {}) or {}).get("conf_threshold"),
         "classes": ["car", "bus", "truck"], "epochs_completed": epochs_done})
