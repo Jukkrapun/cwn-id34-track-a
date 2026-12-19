@@ -1,6 +1,6 @@
 # DELIVERY · RoadCount (แทร็ก A ข้อ 1) · `hw-34a-5rrb19`
 
-รายงานส่งมอบ (E3) · commit ที่ส่งตรวจ: `<hw_final_commit>` · Release: `<https://github.com/Jukkrapun/cwn-id34-track-a/releases/tag/hw-final>` (asset `best.pt` sha256 `b19462d9f84d8e9b3b03aadf6968120cc54c7d98c7e67b8126995a373d355f9e` · 19,179,795 ไบต์ ตาม `results/train/model-card.json`)
+รายงานส่งมอบ (E3) · commit ที่ส่งตรวจ: เนื้อหา `ed40d3b804fcfed2cfbfd9b6017efdfa54d76bee` (tag `hw-final` อยู่ที่ commit ถัดไปซึ่งเติมรหัสนี้ลงใน `submission.json` เท่านั้น) · Release: https://github.com/Jukkrapun/cwn-id34-track-a/releases/tag/hw-final (asset `best.pt` sha256 `b19462d9f84d8e9b3b03aadf6968120cc54c7d98c7e67b8126995a373d355f9e` · 19,179,795 ไบต์ ตาม `results/train/model-card.json`)
 
 ## 1. สรุปผู้บริหาร
 
