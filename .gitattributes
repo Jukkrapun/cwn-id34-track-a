@@ -3,3 +3,7 @@
 *.jpg binary
 *.gif binary
 *.mp4 binary
+# GPU results must stay byte-identical to the heartbeat sha256 (no EOL conversion)
+hw/results/train/** -text
+hw/results/quality/** -text
+hw/results/serving/** -text
