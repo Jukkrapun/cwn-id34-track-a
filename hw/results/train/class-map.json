@@ -1,0 +1,69 @@
+{
+  "tag": "hw-34a-5rrb19",
+  "source": "Francesco/vehicles-q0x2v",
+  "field": "objects.category",
+  "classes": {
+    "car": {
+      "train_id": 0,
+      "categories": [
+        5
+      ],
+      "category_names": [
+        "car"
+      ]
+    },
+    "bus": {
+      "train_id": 1,
+      "categories": [
+        1,
+        3,
+        4,
+        7
+      ],
+      "category_names": [
+        "big bus",
+        "bus-l-",
+        "bus-s-",
+        "small bus"
+      ]
+    },
+    "truck": {
+      "train_id": 2,
+      "categories": [
+        2,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "category_names": [
+        "big truck",
+        "mid truck",
+        "small truck",
+        "truck-l-",
+        "truck-m-",
+        "truck-s-",
+        "truck-xl-"
+      ]
+    }
+  },
+  "category_to_class": {
+    "1": "bus",
+    "2": "truck",
+    "3": "bus",
+    "4": "bus",
+    "5": "car",
+    "6": "truck",
+    "7": "bus",
+    "8": "truck",
+    "9": "truck",
+    "10": "truck",
+    "11": "truck",
+    "12": "truck"
+  },
+  "not_mapped": {
+    "0": "vehicles"
+  }
+}
