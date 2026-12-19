@@ -48,7 +48,11 @@ def load_model():
         raise RuntimeError("CUDA unavailable")
     model = YOLO(weights)
     dummy = np.zeros((imgsz, imgsz, 3), dtype=np.uint8)
-    for n in sorted({1, limit}):
+    # WARM_BATCH (default max(MAX_BATCH, 8)) only sizes the warm-up: the CUDA caching allocator keeps
+    # that memory reserved, so a c1 worker (MAX_BATCH=1) still shows >= 500 MB in nvidia-smi (K4).
+    # Requests are still batched up to MAX_BATCH only.
+    warm = int(os.getenv("WARM_BATCH", max(limit, 8)))
+    for n in sorted({1, limit, warm}):
         predict(model, [dummy] * n)
     return model
 
