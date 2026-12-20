@@ -1,0 +1,32 @@
+{
+  "tag": "hw-34a-5rrb19",
+  "t0_utc": "2026-12-20T02:36:00.974Z",
+  "stop_utc": "2026-12-20T02:36:31.001Z",
+  "restart_utc": "2026-12-20T02:37:31.933Z",
+  "stopped_upstreams": [
+    "127.0.0.1:8201",
+    "127.0.0.1:8202",
+    "127.0.0.1:8203",
+    "127.0.0.1:8204"
+  ],
+  "n_users": 96,
+  "capacity_c3": 192,
+  "run": 1,
+  "duration_s": 90,
+  "stop_offset_s": 30.027,
+  "stop_cmd": "bash /root/hw/app/ai/serve/cluster.sh kill-gpu1",
+  "stop_cmd_rc": 0,
+  "nginx_error_lines_within_10s": 126,
+  "nginx_error_first_lines": [
+    "2026/12/20 02:36:31 [error] 15786#15786: *10377 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8203/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/20 02:36:31 [warn] 15786#15786: *10377 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8203/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/20 02:36:31 [error] 15788#15788: *10362 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8203/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/20 02:36:31 [warn] 15788#15788: *10362 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8203/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/20 02:36:31 [error] 15787#15787: *10154 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8203/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/20 02:36:31 [warn] 15787#15787: *10154 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8203/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/20 02:36:31 [error] 15785#15785: *10190 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8203/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/20 02:36:31 [error] 15786#15786: *10216 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8203/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/20 02:36:31 [warn] 15785#15785: *10190 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8203/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/20 02:36:31 [warn] 15786#15786: *10216 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8203/v1/detect\", host: \"127.0.0.1:8080\""
+  ]
+}

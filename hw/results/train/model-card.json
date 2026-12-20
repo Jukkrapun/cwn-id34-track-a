@@ -1,0 +1,25 @@
+{
+  "tag": "hw-34a-5rrb19",
+  "base_model": "yolo11s.pt",
+  "train_seconds": 788.5,
+  "best_epoch": 49,
+  "selected_checkpoint": "epoch19",
+  "files": [
+    {
+      "name": "best.pt",
+      "sha256": "cc2ed7c0fc145c5e9b3f0fe7ca9d16d3a1193f23da109869967694098f33df41",
+      "bytes": 19174483
+    }
+  ],
+  "best_val_mAP50": 0.78644,
+  "method": "finetune",
+  "seed": 808996918,
+  "image_size": 640,
+  "conf_threshold": 0.23,
+  "classes": [
+    "car",
+    "bus",
+    "truck"
+  ],
+  "epochs_completed": 60
+}

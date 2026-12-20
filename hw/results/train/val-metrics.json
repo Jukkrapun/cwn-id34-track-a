@@ -1,0 +1,67 @@
+{
+  "tag": "hw-34a-5rrb19",
+  "file": "/root/hw/results/train/val_predictions.jsonl",
+  "conf_threshold": 0.23,
+  "models": {
+    "baseline": {
+      "n": 458,
+      "status_match": 271,
+      "status_agreement": 59.2,
+      "wape_car": 38.7,
+      "wape_bus": 395.3,
+      "wape_truck": 58.5,
+      "errors": 0,
+      "conf_threshold": [
+        0.23
+      ],
+      "status_confusion_truth_x_pred": {
+        "OK": {
+          "OK": 144,
+          "WARN": 41,
+          "ALERT": 3
+        },
+        "WARN": {
+          "OK": 86,
+          "WARN": 126,
+          "ALERT": 2
+        },
+        "ALERT": {
+          "OK": 26,
+          "WARN": 29,
+          "ALERT": 1
+        }
+      },
+      "problems": []
+    },
+    "trained": {
+      "n": 458,
+      "status_match": 332,
+      "status_agreement": 72.5,
+      "wape_car": 25.9,
+      "wape_bus": 63.1,
+      "wape_truck": 22.5,
+      "errors": 0,
+      "conf_threshold": [
+        0.23
+      ],
+      "status_confusion_truth_x_pred": {
+        "OK": {
+          "OK": 149,
+          "WARN": 37,
+          "ALERT": 2
+        },
+        "WARN": {
+          "OK": 55,
+          "WARN": 147,
+          "ALERT": 12
+        },
+        "ALERT": {
+          "OK": 1,
+          "WARN": 19,
+          "ALERT": 36
+        }
+      },
+      "problems": []
+    }
+  }
+}
