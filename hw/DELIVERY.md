@@ -1,6 +1,6 @@
 # DELIVERY · RoadCount (แทร็ก A ข้อ 1) · `hw-34a-5rrb19`
 
-รายงานส่งมอบ (E3) · ผลบน GPU ทั้งหมดในเอกสารนี้มาจาก **รอบที่ 2** (Vast.ai instance `66869483` · 2026-12-20) · commit ที่ส่งตรวจ: `<hw_final_commit>` (tag `hw-final`) · Release: `<release_url>` (asset `best.pt` sha256 `cc2ed7c0fc145c5e9b3f0fe7ca9d16d3a1193f23da109869967694098f33df41` · 19,174,483 ไบต์ ตาม `results/train/model-card.json` · sha256 นี้อยู่ใน heartbeat ตั้งแต่ 01:51:19Z ช่วง `eval` ก่อน `teardown`)
+รายงานส่งมอบ (E3) · ผลบน GPU ทั้งหมดในเอกสารนี้มาจาก **รอบที่ 2** (Vast.ai instance `66869483` · 2026-12-20) · commit ที่ส่งตรวจ: เนื้อหา `bc4ab416b866658c7ff1305f9f6f0232e11b49a1` (tag `hw-final` อยู่ที่ commit ถัดไปซึ่งเติมรหัสนี้ลงใน `submission.json` เท่านั้น) · Release: https://github.com/Jukkrapun/cwn-id34-track-a/releases/tag/hw-final (asset `best.pt` sha256 `cc2ed7c0fc145c5e9b3f0fe7ca9d16d3a1193f23da109869967694098f33df41` · 19,174,483 ไบต์ ตาม `results/train/model-card.json` · sha256 นี้อยู่ใน heartbeat ตั้งแต่ 01:51:19Z ช่วง `eval` ก่อน `teardown`)
 
 ## 1. สรุปผู้บริหาร
 
