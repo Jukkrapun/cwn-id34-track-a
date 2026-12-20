@@ -19,6 +19,7 @@ import argparse
 import json
 import subprocess
 import sys
+import threading
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -100,6 +101,22 @@ def ssh_opts(args):
     if args.ssh_key:
         o += ["-i", str(Path(args.ssh_key).expanduser())]
     return o
+
+
+_PUSH_LOCK = threading.Lock()
+
+
+def push_async(args, path):
+    """scp in a background thread (one at a time) so a slow link never delays the 20 s frame schedule (K15)."""
+    def run():
+        with _PUSH_LOCK:
+            try:
+                msg = push(args, path)
+            except Exception as exc:  # noqa: BLE001
+                msg = f"scp failed {type(exc).__name__}"
+            print(f"[capture] {utc_now()}   upload {path.name}: {msg}", flush=True)
+    threading.Thread(target=run, daemon=True).start()
+    return "upload queued"
 
 
 def push(args, path):
@@ -189,7 +206,7 @@ def main():
                 dash.screenshot(path=str(path), type="jpeg", quality=args.quality, clip={"x": 0, "y": 0, **view})
                 size = path.stat().st_size
                 warn = f" WARNING {size // 1024} KB > 150 KB" if size > MAX_FRAME_BYTES else ""
-                print(f"[capture] {utc_now()} {path.name} {size // 1024} KB{warn} · {vs} · {push(args, path)}",
+                print(f"[capture] {utc_now()} {path.name} {size // 1024} KB{warn} · {vs} · {push_async(args, path)}",
                       flush=True)
             else:
                 print(f"[capture] {utc_now()} phase={phase}: no frame · {vs}", flush=True)
